@@ -81,7 +81,7 @@ if tech:
 with zipfile.ZipFile(OUT / "voicepress-engine.zip", "w", zipfile.ZIP_DEFLATED) as z:
     for f in glob.glob("voicepress/*.py") + ["voicepress/craft.md", "README.md"]:
         z.write(f)
-    for f in glob.glob("voices/voice-a/**/*", recursive=True) + glob.glob("voices/_template/**/*", recursive=True):
+    for f in glob.glob("voices/**/*", recursive=True):
         if Path(f).is_file() and "/inspired/" not in f and not f.endswith(".pyc"):
             z.write(f)
 print("ok")

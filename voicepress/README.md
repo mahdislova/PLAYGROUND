@@ -103,3 +103,13 @@ and a report for each) land in `book/runs/`.
 - Voice B's text isn't stored here or sent to the model; only the techniques distilled from it
   (in `bible.md`) are.
 - Publishing platforms' AI-disclosure rules (e.g. Amazon KDP) apply to text made this way.
+
+## Use it as a skill in a new session
+
+- **Claude Code on this repo:** the project skill at `.claude/skills/voicepress/SKILL.md` loads
+  automatically. Type `/voicepress write the next Erro chapter: Hugh arrives at Lesnoy` (or just ask
+  for a chapter; the skill triggers on chapter-writing requests).
+- **claude.ai, any session:** run `python3 handoff/build_skill.py` and upload
+  `handoff/voicepress-skill.zip` under Settings > Capabilities > Skills. It carries the bibles, the
+  benchmark, the craft library, the checks and the engine.
+- **ChatGPT:** use `handoff/voicepress-chatgpt-relaxed.zip` (see its 00-README).

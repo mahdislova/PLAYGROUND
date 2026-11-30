@@ -1,9 +1,9 @@
-# THE NEW COMMUNION
+# ALL WHO ENTER
 
-### A Novel
+### Book One of The New Communion
 
-**by Patrick**
+**by Hakeem Emi**
 
-*DRAFT — October 2026*
+*Open Gate Press · Draft edition, November 2026*
 
-*For mature audiences only.*
+*For adult readers (18+).*

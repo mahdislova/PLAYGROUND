@@ -5,7 +5,7 @@ set -euo pipefail
 cd "$(dirname "$0")/.."
 fmt="${1:-docx}"
 mkdir -p exports
-out="exports/The_New_Communion.$fmt"
+out="exports/All_Who_Enter.$fmt"
 # Join chapters with blank lines so headings stay separate.
 for f in manuscript/*.md; do cat "$f"; printf '\n\n'; done > exports/.combined.md
 if [ "$fmt" = epub ]; then

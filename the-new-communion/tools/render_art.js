@@ -16,6 +16,8 @@ const jobs = {
   'chapter-head': [900, true],
   cover: [1600, false],
   map: [2400, false],
+  'cover-aww': [1600, false],
+  'logo-gate': [900, true],
 };
 
 const fontCss = `

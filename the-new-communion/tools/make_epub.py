@@ -1,8 +1,8 @@
-"""Build a finished EPUB 3 of The New Communion from the manuscript folder.
+"""Build a finished EPUB 3 of All Who Enter (The New Communion, Book One) from the manuscript folder.
 
 Usage: python3 tools/make_epub.py
 Needs: pandoc on PATH, the rendered art in design/images (node tools/render_art.js).
-Output: exports/The_New_Communion.epub
+Output: exports/All_Who_Enter.epub
 """
 import datetime
 import html
@@ -18,13 +18,17 @@ from PIL import Image
 ROOT = Path(__file__).resolve().parent.parent
 MS = ROOT / "manuscript"
 DESIGN = ROOT / "design"
-OUT = ROOT / "exports" / "The_New_Communion.epub"
+OUT = ROOT / "exports" / "All_Who_Enter.epub"
 
-TITLE = "The New Communion"
-AUTHOR = "Patrick"
-IMPRINT = "Red Lamp Books"
+TITLE = "All Who Enter"
+SERIES = "The New Communion"
+SERIES_NO = 1
+AUTHOR = "Hakeem Emi"
+IMPRINT = "Open Gate Press"
+# Parts: (first chapter number, label, title)
+PARTS = [(1, "Part One", "The Wrong Side of the Gate"), (6, "Part Two", "Entanglements"), (12, "Part Three", "The Job")]
 LANG = "en"
-BOOK_ID = "urn:uuid:" + str(uuid.uuid5(uuid.NAMESPACE_URL, "red-lamp-books/the-new-communion"))
+BOOK_ID = "urn:uuid:" + str(uuid.uuid5(uuid.NAMESPACE_URL, "open-gate-press/all-who-enter"))
 MODIFIED = datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
 
 FONTS = [
@@ -89,6 +93,12 @@ ol.toc .n { font-family: "Cinzel", serif; font-size: 0.78em; letter-spacing: 0.1
 .endpage p { text-indent: 0; text-align: center; }
 .endpage .big { font-family: "Cinzel Decorative", serif; font-size: 1.4em; margin: 0.6em 0; }
 .about p { text-indent: 0; margin: 0 0 0.9em 0; }
+.part { text-align: center; margin-top: 30%; page-break-before: always; }
+.part .orn { width: 40%; max-width: 13em; margin: 0 auto 1.2em auto; display: block; }
+.part .p-num { font-family: "Cinzel", serif; font-size: 0.9em; letter-spacing: 0.4em; text-transform: uppercase; color: #8a5a2b; text-indent: 0; text-align: center; margin: 0 0 0.6em 0; }
+.part h1 { font-family: "Cinzel Decorative", "Cinzel", serif; font-weight: 700; font-size: 1.55em; line-height: 1.25; margin: 0 6%; }
+ol.toc li.part-row { margin: 1.3em 0 0.6em 0; font-family: "Cinzel", serif; font-size: 0.85em; letter-spacing: 0.18em; color: #8a5a2b; text-transform: uppercase; }
+.titlepage .series { font-family: "Cinzel", serif; font-size: 0.75em; letter-spacing: 0.3em; text-align: center; text-indent: 0; color: #8a5a2b; margin: 0.4em 0 2.2em 0; }
 """
 
 
@@ -182,33 +192,33 @@ def main():
         im.save(b, "JPEG", quality=q, optimize=True, progressive=True)
         return b.getvalue()
 
-    add("cover-image", "images/cover.jpg", "image/jpeg", jpeg("cover.png"), props="cover-image")
+    add("cover-image", "images/cover.jpg", "image/jpeg", jpeg("cover-aww.png", 1600, 90), props="cover-image")
     add("map-image", "images/map.jpg", "image/jpeg", jpeg("map.png", 2400, 90))
     add("fleuron", "images/fleuron.png", "image/png", (DESIGN / "images" / "fleuron.png").read_bytes())
-    add("logo", "images/logo.png", "image/png", (DESIGN / "images" / "logo.png").read_bytes())
+    add("logo", "images/logo.png", "image/png", (DESIGN / "images" / "logo-gate.png").read_bytes())
 
     # front matter
     add("cover", "text/cover.xhtml", "application/xhtml+xml",
-        xhtml("Cover", '<div class="fullimage" epub:type="cover"><img src="../images/cover.jpg" alt="The New Communion, by Patrick"/></div>'), in_spine=True)
+        xhtml("Cover", '<div class="fullimage" epub:type="cover"><img src="../images/cover.jpg" alt="All Who Enter, by Hakeem Emi. Book One of The New Communion."/></div>'), in_spine=True)
     add("halftitle", "text/halftitle.xhtml", "application/xhtml+xml",
-        xhtml("Half title", '<p class="halftitle">THE NEW COMMUNION</p>', epub_type="frontmatter"), in_spine=True)
+        xhtml("Half title", '<p class="halftitle">ALL WHO ENTER</p>', epub_type="frontmatter"), in_spine=True)
     add("titlepage", "text/title.xhtml", "application/xhtml+xml", xhtml("Title page", f"""<section class="titlepage" epub:type="titlepage">
-<p class="t1">THE NEW</p>
-<p class="t2">Communion</p>
+<p class="t1">ALL WHO</p>
+<p class="t2">Enter</p>
 <div class="center"><img class="orn" src="../images/fleuron.png" alt=""/></div>
-<p class="sub">A Novel</p>
+<p class="series">Book One of {SERIES}</p>
 <p class="author">{AUTHOR.upper()}</p>
 <div class="center"><img class="logo" src="../images/logo.png" alt="{IMPRINT}"/></div>
 <p class="imprint">{IMPRINT.upper()}</p>
 </section>""", epub_type="frontmatter"), in_spine=True)
     year = datetime.date.today().year
     add("copyright", "text/copyright.xhtml", "application/xhtml+xml", xhtml("Copyright", f"""<section class="copyright" epub:type="copyright-page">
-<p><em>The New Communion</em></p>
+<p><em>All Who Enter</em><br/>Book One of <em>{SERIES}</em></p>
 <p>Copyright © {year} by {AUTHOR}. All rights reserved.</p>
 <p>No part of this book may be reproduced, stored in a retrieval system, or transmitted in any form or by any means, electronic, mechanical, photocopying, recording or otherwise, without the prior written permission of the author, except for brief quotations in reviews.</p>
 <p>This is a work of fiction. Names, characters, places and incidents are products of the author’s imagination or are used fictitiously. Any resemblance to actual persons, living or dead, events or locales is entirely coincidental.</p>
 <p><strong>For adult readers (18+).</strong> This book contains explicit sexual content, depictions of slavery and human trafficking, violence and strong language. All characters depicted in sexual situations are adults.</p>
-<p>Cover, map and ornaments by {IMPRINT}. Typeset in EB Garamond and Cinzel, used under the SIL Open Font License 1.1.</p>
+<p>Cover typography, map and ornaments by {IMPRINT}. Typeset in EB Garamond and Cinzel, used under the SIL Open Font License 1.1.</p>
 <p>ISBN: to be assigned</p>
 <p>Draft edition, {datetime.date.today().strftime('%B %Y')}</p>
 <p>Published by {IMPRINT}</p>
@@ -225,13 +235,31 @@ def main():
 
     # chapters
     chap_meta = []
+    part_meta = []  # (first chapter idx, label, title, href)
     for i, p in enumerate(chapters, 1):
+        for start, plabel, ptitle in PARTS:
+            if start == i:
+                phref = f"text/part{len(part_meta) + 1}.xhtml"
+                add(f"part{len(part_meta) + 1}", phref, "application/xhtml+xml", xhtml(f"{plabel}: {ptitle}", f"""<section class="part" epub:type="part" role="doc-part">
+<img class="orn" src="../images/fleuron.png" alt=""/>
+<p class="p-num">{plabel}</p>
+<h1>{html.escape(ptitle)}</h1>
+</section>""", epub_type="bodymatter"), in_spine=True)
+                part_meta.append((i, plabel, ptitle, phref))
         numword, ctitle, doc = chapter(p, i)
         href = f"text/ch{i:02d}.xhtml"
         add(f"ch{i:02d}", href, "application/xhtml+xml", doc, in_spine=True)
         chap_meta.append((i, numword, ctitle, href))
 
-    toc_items = "\n".join(f'<li><a href="../{h}"><span class="n">{i}</span> {html.escape(t)}</a></li>' for i, _, t, h in chap_meta)
+    def part_at(i):
+        return next((pm for pm in part_meta if pm[0] == i), None)
+    toc_rows = []
+    for i, _, t, h in chap_meta:
+        pm = part_at(i)
+        if pm:
+            toc_rows.append(f'<li class="part-row"><a href="../{pm[3]}">{pm[1]} · {html.escape(pm[2])}</a></li>')
+        toc_rows.append(f'<li><a href="../{h}"><span class="n">{i}</span> {html.escape(t)}</a></li>')
+    toc_items = "\n".join(toc_rows)
     contents = xhtml("Contents", f"""<section epub:type="toc">
 <h2 class="section">Contents</h2>
 <ol class="toc">
@@ -248,18 +276,23 @@ def main():
 
     add("continues", "text/continues.xhtml", "application/xhtml+xml", xhtml("The Story Continues", """<section class="endpage" epub:type="backmatter">
 <div class="center"><img class="orn" style="width:40%" src="../images/fleuron.png" alt=""/></div>
-<p>Here ends Act Three.</p>
+<p>Here ends Part Three.</p>
 <p class="big">Tamber</p>
 <p><em>The story continues.</em></p>
 </section>"""), in_spine=True)
     add("about", "text/about.xhtml", "application/xhtml+xml", xhtml("About the Author", f"""<section class="about" epub:type="backmatter">
 <h2 class="section">About the Author</h2>
-<p>{AUTHOR} writes gaslamp fantasy for adult readers. <em>The New Communion</em> is a work in progress.</p>
+<p>{AUTHOR} writes gaslamp fantasy for adult readers. <em>All Who Enter</em> is the first book of <em>{SERIES}</em>, and it is still being written.</p>
 <div class="center"><img style="width:20%;max-width:5em;margin-top:2em" src="../images/logo.png" alt="{IMPRINT}"/></div>
 </section>"""), in_spine=True)
 
     # navigation
-    nav_list = "\n".join(f'<li><a href="{h[5:]}">Chapter {i}: {html.escape(t)}</a></li>' for i, _, t, h in chap_meta)
+    nav_rows = []
+    for k, (start, plabel, ptitle, phref) in enumerate(part_meta):
+        end = part_meta[k + 1][0] if k + 1 < len(part_meta) else len(chap_meta) + 1
+        inner = "\n".join(f'<li><a href="{h[5:]}">Chapter {i}: {html.escape(t)}</a></li>' for i, _, t, h in chap_meta if start <= i < end)
+        nav_rows.append(f'<li><a href="{phref[5:]}">{plabel}: {html.escape(ptitle)}</a>\n<ol>\n{inner}\n</ol></li>')
+    nav_list = "\n".join(nav_rows)
     nav = f"""<?xml version="1.0" encoding="utf-8"?>
 <!DOCTYPE html>
 <html xmlns="http://www.w3.org/1999/xhtml" xmlns:epub="http://www.idpf.org/2007/ops" lang="{LANG}" xml:lang="{LANG}">
@@ -276,15 +309,20 @@ def main():
 <li><a epub:type="cover" href="cover.xhtml">Cover</a></li>
 <li><a epub:type="titlepage" href="title.xhtml">Title Page</a></li>
 <li><a epub:type="toc" href="contents.xhtml">Contents</a></li>
-<li><a epub:type="bodymatter" href="ch01.xhtml">Begin Reading</a></li>
+<li><a epub:type="bodymatter" href="part1.xhtml">Begin Reading</a></li>
 </ol></nav>
 </body></html>
 """
     files["text/nav.xhtml"] = nav
     manifest.append(("nav", "text/nav.xhtml", "application/xhtml+xml", "nav"))
 
-    ncx_points = [("map", "Map of Veranesse", "text/map.xhtml")] + [(f"ch{i:02d}", f"Chapter {i}: {t}", h) for i, _, t, h in chap_meta] + \
-                 [("continues", "The Story Continues", "text/continues.xhtml"), ("about", "About the Author", "text/about.xhtml")]
+    ncx_points = [("map", "Map of Veranesse", "text/map.xhtml")]
+    for i, _, t, h in chap_meta:
+        pm = part_at(i)
+        if pm:
+            ncx_points.append((f"part{part_meta.index(pm) + 1}", f"{pm[1]}: {pm[2]}", pm[3]))
+        ncx_points.append((f"ch{i:02d}", f"Chapter {i}: {t}", h))
+    ncx_points += [("continues", "The Story Continues", "text/continues.xhtml"), ("about", "About the Author", "text/about.xhtml")]
     ncx = f"""<?xml version="1.0" encoding="utf-8"?>
 <ncx xmlns="http://www.daisy.org/z3986/2005/ncx/" version="2005-1" xml:lang="{LANG}">
 <head><meta name="dtb:uid" content="{BOOK_ID}"/><meta name="dtb:depth" content="1"/><meta name="dtb:totalPageCount" content="0"/><meta name="dtb:maxPageNumber" content="0"/></head>
@@ -301,7 +339,13 @@ def main():
 <package xmlns="http://www.idpf.org/2007/opf" version="3.0" unique-identifier="bookid" xml:lang="{LANG}">
 <metadata xmlns:dc="http://purl.org/dc/elements/1.1/">
 <dc:identifier id="bookid">{BOOK_ID}</dc:identifier>
-<dc:title>{TITLE}</dc:title>
+<dc:title id="title">{TITLE}</dc:title>
+<meta refines="#title" property="title-type">main</meta>
+<meta property="belongs-to-collection" id="series">{SERIES}</meta>
+<meta refines="#series" property="collection-type">series</meta>
+<meta refines="#series" property="group-position">{SERIES_NO}</meta>
+<meta name="calibre:series" content="{SERIES}"/>
+<meta name="calibre:series_index" content="{SERIES_NO}"/>
 <dc:creator id="author">{AUTHOR}</dc:creator>
 <meta refines="#author" property="role" scheme="marc:relators">aut</meta>
 <dc:language>{LANG}</dc:language>
@@ -309,7 +353,7 @@ def main():
 <dc:subject>Fantasy</dc:subject>
 <dc:subject>Gaslamp Fantasy</dc:subject>
 <dc:subject>Adult Fiction</dc:subject>
-<dc:description>A gaslamp fantasy for adult readers. An ironworker lands in Veranesse with eleven coppers, and the city that promised sovereignty for all turns out to be selling people in its own coal cars.</dc:description>
+<dc:description>Book One of The New Communion. A gaslamp fantasy for adult readers. An ironworker lands in Veranesse with eleven coppers, and the city that promised sovereignty for all turns out to be selling people in its own coal cars.</dc:description>
 <dc:rights>Copyright © {datetime.date.today().year} {AUTHOR}. All rights reserved.</dc:rights>
 <meta property="dcterms:modified">{MODIFIED}</meta>
 <meta name="cover" content="cover-image"/>
@@ -327,7 +371,7 @@ def main():
 <spine toc="ncx">
 {spine_xml}
 </spine>
-<guide><reference type="cover" title="Cover" href="text/cover.xhtml"/><reference type="toc" title="Contents" href="text/contents.xhtml"/><reference type="text" title="Begin Reading" href="text/ch01.xhtml"/></guide>
+<guide><reference type="cover" title="Cover" href="text/cover.xhtml"/><reference type="toc" title="Contents" href="text/contents.xhtml"/><reference type="text" title="Begin Reading" href="text/part1.xhtml"/></guide>
 </package>
 """
     files["content.opf"] = opf

@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 600 600" width="600" height="600">
+  <!-- Open Gate Press: a wrought-iron gate standing ajar, dawn light through the gap, inside an iron ring. -->
+  <defs>
+    <path id="topArc" d="M 110 300 A 190 190 0 0 1 490 300"/>
+    <path id="botArc" d="M 92 300 A 208 208 0 0 0 508 300"/>
+    <radialGradient id="dawn" cx="50%" cy="62%" r="45%">
+      <stop offset="0" stop-color="#f2c46b" stop-opacity="0.95"/><stop offset="0.5" stop-color="#d9974f" stop-opacity="0.45"/><stop offset="1" stop-color="#d9974f" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <circle cx="300" cy="300" r="262" fill="none" stroke="#8a5a2b" stroke-width="10"/>
+  <circle cx="300" cy="300" r="244" fill="none" stroke="#8a5a2b" stroke-width="3"/>
+  <circle cx="300" cy="300" r="150" fill="none" stroke="#8a5a2b" stroke-width="3"/>
+  <text font-family="Cinzel" font-weight="700" font-size="48" fill="#8a5a2b" letter-spacing="10"><textPath xlink:href="#topArc" startOffset="50%" text-anchor="middle">OPEN GATE</textPath></text>
+  <text font-family="Cinzel" font-weight="700" font-size="40" fill="#8a5a2b" letter-spacing="14"><textPath xlink:href="#botArc" startOffset="50%" text-anchor="middle" dominant-baseline="hanging">PRESS</textPath></text>
+  <g fill="#8a5a2b"><circle cx="92" cy="300" r="7"/><circle cx="508" cy="300" r="7"/></g>
+  <circle cx="300" cy="330" r="130" fill="url(#dawn)"/>
+  <!-- sunburst through the gap -->
+  <g stroke="#d9974f" stroke-width="4" stroke-linecap="round" opacity="0.9">
+    <line x1="300" y1="350" x2="300" y2="200"/><line x1="300" y1="350" x2="260" y2="212"/><line x1="300" y1="350" x2="340" y2="212"/>
+    <line x1="300" y1="350" x2="228" y2="240"/><line x1="300" y1="350" x2="372" y2="240"/>
+  </g>
+  <circle cx="300" cy="352" r="22" fill="#f2c46b"/>
+  <g stroke="#2b2118" stroke-width="7" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <!-- gate posts -->
+    <line x1="196" y1="180" x2="196" y2="420"/><line x1="404" y1="180" x2="404" y2="420"/>
+    <circle cx="196" cy="170" r="10"/><circle cx="404" cy="170" r="10"/>
+    <!-- left leaf, closed against its post -->
+    <path d="M196 220 L280 236 L280 410 L196 410"/>
+    <line x1="224" y1="226" x2="224" y2="410"/><line x1="252" y1="231" x2="252" y2="410"/>
+    <path d="M196 300 L280 300"/>
+    <path d="M210 270 C 222 254, 240 256, 238 270 C 236 282, 222 280, 226 270"/>
+    <!-- right leaf, swung open toward the viewer (foreshortened) -->
+    <path d="M404 220 L372 250 L372 432 L404 410"/>
+    <line x1="388" y1="236" x2="388" y2="421"/>
+    <path d="M404 300 L372 312"/>
+  </g>
+  <line x1="180" y1="422" x2="420" y2="422" stroke="#2b2118" stroke-width="6" stroke-linecap="round"/>
+</svg>

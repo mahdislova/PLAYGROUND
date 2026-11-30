@@ -20,11 +20,11 @@ She poured. They drank. The gin was warm and smooth and burned in exactly the ri
 
 “The watch alone is worth ten silvers,” Mary said, turning it over in her fingers, the candlelight catching the gold. “The ring — depends on the stone, but eight, maybe twelve. The cigarette case, three to five. The billfold, obviously, that’s straight coin. The snuff box…” She held it up, squinting at the enamel work — a pastoral scene, shepherds and sheep, painted in tiny brushstrokes on a lacquered lid. “Fifteen. Maybe twenty if I take it to the right buyer. Jonah, this is —” She did the math. Her eyes widened. “This is forty silvers. Minimum. Maybe fifty.”
 
-“I need a hundred and fifty.”
+“I need fifteen.”
 
-“What?”
+“Fifteen what?”
 
-“The cat-girl. In the Underbelly. The Khett wants fifteen silvers. I need one-fifty in coppers, or fifteen in silver. I’ve got enough.”
+“Silvers. The cat-girl. In the Underbelly. The Khett wants fifteen silvers by the end of the week, and that’s enough.”
 
 Mary set the snuff box down carefully, like it might explode. “You’re telling me you robbed the Harvest Concord Ball — the single most insane, suicidal, brilliant piece of thievery I have ever been adjacent to — for a *Felinara*?”
 
@@ -56,7 +56,7 @@ They looked at each other across the candle flame. Mary’s green eyes were doin
 
 “I didn’t do anything.”
 
-“You met a woman. A Crescent woman. A *noble* woman.” Mary threw her head back and laughed — not the ghost-smile, not the smirk, but a full-throated, head-back, barking laugh that shook her narrow frame. “*Hhhaaa!* You walked into the most dangerous building in Veranesse, robbed them blind, and caught *feelings*? On the *job*?”
+“You met a woman. A Crescent woman. A *noble* woman.” Mary threw her head back and laughed — not the ghost-smile, not the smirk, but a full-throated, head-back, barking laugh that shook her narrow frame. “You walked into the most dangerous building in Veranesse, robbed them blind, and caught *feelings*? On the *job*?”
 
 “I didn’t catch anything. We talked for two minutes.”
 
@@ -96,7 +96,7 @@ The Khett took the pouch, opened it, counted. His scarred fingers were fast and 
 
 “She’s yours. Hold still.”
 
-He walked to the third cage, produced a key from a chain around his neck, and unlocked the iron door. It swung open with a *screeeeee* that set Jonah’s teeth on edge.
+He walked to the third cage, produced a key from a chain around his neck, and unlocked the iron door. It swung open with a shriek that set Jonah’s teeth on edge.
 
 The girl inside didn’t move.
 
@@ -104,7 +104,7 @@ She was exactly as he remembered — small, copper-haired, ears flat, eyes burni
 
 “Out,” the Khett said. “You’re bought.”
 
-She came out slowly. Not compliant — cautious. Each step deliberate, her bare feet silent on the stone, her weight balanced on the balls of her feet like she was ready to bolt. She stood up straight for the first time and she was exactly as small as he’d estimated — five-two, barely, with a frame that was all wire and sinew and the particular leanness of someone who had been underfed for a long time. The rough-spun shift hung on her like a sack. Her legs were scratched. Her feet were filthy. Her hands — small, human-looking except for the nails, which curved faintly to points — were clenched at her sides.
+She came out slowly. Not compliant. Cautious, her weight on the balls of her feet like she was ready to bolt. Standing, she was as small as he’d guessed, all wire and sinew, the leanness of somebody underfed for a long time. The shift hung on her like a sack. Her legs were scratched and her hands were clenched at her sides.
 
 She looked at Jonah. Up at him — she barely reached his chest. Her eyes were huge in her angular face, the slit pupils widening in the dim light until they were almost round.
 
@@ -150,7 +150,7 @@ Most of that was true.
 
 Silence. The brazier crackled. Somewhere in the cistern, a vendor was arguing with a buyer in Khett, their voices echoing off the domed ceiling.
 
-The girl stared at him. Her pupils dilating and contracting as she processed — not just his words but his face, his posture, his scent probably, because Felinara could smell things humans couldn’t, and whatever she smelled, it made her head tilt sideways the way a cat’s does when it encounters something genuinely novel.
+The girl stared at him. Her pupils widened and narrowed as she took him in: his words, his face, his smell probably, because Felinara could smell things humans couldn’t. Whatever she smelled made her tilt her head, the way a cat does at something new.
 
 “You spent fifteen silvers,” she said slowly, “to free a Felinara you don’t know.”
 
@@ -198,11 +198,11 @@ She walked past him toward the tunnel entrance, bare feet slapping the stone, an
 
 “I just spent fifteen silvers on you. I’d like to know what to call you.”
 
-She glanced over her shoulder. Her eyes caught the lantern light and throwing it back at him in bright coins of reflected gold.
+She glanced over her shoulder. Her eyes caught the lantern light and threw it back at him in bright coins of gold.
 
 “Sable,” she said. “And you didn’t spend fifteen silvers *on* me. You spent fifteen silvers on your own conscience. There’s a difference.”
 
-She turned back around and kept walking, and Jonah followed her through the dripping tunnel and up through the rusted grate and out into the Veranesse night, where the stars hung cold and the rail trestles hummed overhead and the city sprawled dark and indifferent below them, and he was suddenly aware — in the bone-deep, un-ignorable way you become aware of weather changing — that his life had just gotten significantly more complicated.
+She turned back around and kept walking, and Jonah followed her through the dripping tunnel and up through the rusted grate and out into the Veranesse night, and he was suddenly aware, the way you become aware of the weather changing, that his life had just got a great deal more complicated.
 
 Sable walked ahead, barefoot, thin, ears twitching at every sound, tail low, chin up, heading toward Bent Street like she already owned it.
 

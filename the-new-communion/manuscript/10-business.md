@@ -12,9 +12,9 @@ Things had not gone well. But not because of the job.
 
 Mary didn’t look up when Jonah approached the table. She was studying a hand-drawn map spread across the surface — charcoal on brown paper, detailed, showing what looked like the interior layout of a building. Rail station, maybe. Or a warehouse. Her dark auburn hair was tied back in the usual messy knot, the bent nail glinting dull in the lamplight. She wore the man’s shirt. The corset. The cut-off trousers. Same as always. As if nothing had changed. As if there hadn’t been a tent and a storm and her mouth on his cock and her voice saying *I want to be the one you think about.*
 
-Brander looked up. The cigarillo glowed orange as he inhaled. *Fffhhhh.* Smoke curled from his nostrils.
+Brander looked up. The cigarillo glowed orange as he inhaled, and smoke curled out of his nostrils.
 
-“Wren.” His voice was deep enough to register as seismic activity. A bass rumble that came from somewhere in his chest cavity and arrived at your ears having traveled through several geological layers. “Sit.”
+“Wren,” he said. “Sit.”
 
 Jonah sat. The bench creaked under even his weight, which meant it was performing a daily miracle holding Brander.
 
@@ -66,9 +66,9 @@ Those green eyes hit him like a slap. If she'd been angry he could have handled 
 
 She looked back down at the map.
 
-Jonah sat through the next forty-five minutes of operational planning with his jaw clenched so tight his molars ached. Brander walked them through the building — guard rotations, shift changes, the seventy-two-hour window, the rail schedules that determined when the platform was empty. Mary asked precise, clinical questions about lock types, vault specifications, and exit routes. She didn’t look at Jonah once. She addressed her comments to Brander, to the map, to the cigarillo smoke drifting through the yellow light. Jonah might as well have been the bench he was sitting on.
+Jonah sat through the next forty-five minutes of planning and said almost nothing. Brander walked them through the building — guard rotations, shift changes, the seventy-two-hour window, the rail schedules that determined when the platform was empty. Mary asked precise, clinical questions about lock types, vault specifications, and exit routes. She didn’t look at Jonah once. She addressed her comments to Brander, to the map, to the cigarillo smoke drifting through the yellow light. Jonah might as well have been the bench he was sitting on.
 
-When it was over, Brander rolled the map, tucked it inside his coat — it disappeared into the black leather like a mouse into a hole — and stood. The booth exhaled with relief. He dropped two coppers on the table for his gin, nodded at Mary, nodded at Jonah, and walked out, the walking stick tapping against the floorboards with each step, the crowd parting for him the way water parts for a ship’s hull.
+When it was over, Brander rolled the map, tucked it inside his coat — it disappeared into the black leather like a mouse into a hole — and stood. The booth exhaled with relief. He dropped two coppers on the table for his gin, nodded at Mary, nodded at Jonah, and walked out, the walking stick tapping on the floorboards, the crowd getting out of his way without being asked.
 
 The door closed. The gin house murmured. The bartender wiped a glass.
 
@@ -112,7 +112,7 @@ Not a question. A fact. Delivered with the precision of a knife placed on a tabl
 
 “Noon. The Kettle. You *said*. I sat in that booth for an hour and a half with my back to the wall watching the door like a girl waiting to be asked to dance.” Her voice was steady. Her hands were not — they were balled at her sides, knuckles white, nails cutting into her palms. “Then I went round to Bent Street like a fool, and your cat-girl told me through the door you’d gone out at ten with a note from Ferris’s boy.”
 
-The silence that followed was the loudest thing Jonah had ever heard.
+Jonah didn’t have an answer ready.
 
 “Sable told you,” he said.
 
@@ -132,7 +132,7 @@ Actual shame. The kind that sits in your stomach like a stone and doesn’t move
 
 “Mary —”
 
-“It *won’t happen again*.” Each word placed like a brick. Building the wall back up. He could see it going up in real time — the mortar setting, the bricks locking into place, the drawbridge raising. “We work together. Brander has a job. It’s a big job and the payout is real and I’m not going to let whatever *this* was —” She gestured between them, a sharp, dismissive flick of the wrist. ” — compromise a four-thousand-mark score. So. We’re professionals. We’re partners. And what happened in the tent stays in the tent. Dead and buried.”
+“It *won’t happen again*.” Each word placed like a brick. He could watch the wall going back up. “We work together. Brander has a job. It’s a big job and the payout is real and I’m not going to let whatever *this* was —” She gestured between them, a sharp, dismissive flick of the wrist. ” — compromise a four-thousand-mark score. So. We’re professionals. We’re partners. And what happened in the tent stays in the tent. Dead and buried.”
 
 “And if I don’t want it dead and buried?”
 
@@ -144,13 +144,13 @@ Jonah stood in the alley. The cat crept back onto the crates. The gaslights hiss
 
 *Then you should have come to me this morning.*
 
-She was right. She was always right. He hated that about her. He hated it more right now because the rightness of it was sitting on his chest like an anvil, and the worst part — the part that made the shame metastasize from his stomach into his throat — was that even now, even standing in this alley with her words still ringing off the bricks, a part of his brain was already wondering when he’d see Jessamine again.
+She was right. She was always right. He hated that about her. He hated it more right now because the rightness of it was sitting on his chest like an anvil, and the worst part was that even now, even standing in this alley with her words still ringing off the bricks, a part of his brain was already wondering when he’d see Jessamine again.
 
-He walked home. The Lowers swallowed him the way they swallowed everything — without interest, without judgment, without the faintest suggestion that the city gave a shit about one more man who’d fucked up the only good thing that had happened to him since he’d stepped off a boat with eleven coppers and no plan.
+He walked home the long way, past the fish market, where they were sluicing down the slabs for the night.
 
 Sable was awake when he got back. Cross-legged by the door. Eating an apple — where she kept finding apples, he had no idea. She watched him collapse onto the mattress.
 
-“The angry one came back,” she said. “While you were at the gin house. Stood outside for six minutes this time. Then she left.”
+“The angry one came by again,” she said. “Just now, before you. Stood outside for six minutes this time. Then she left.”
 
 “Six minutes.”
 

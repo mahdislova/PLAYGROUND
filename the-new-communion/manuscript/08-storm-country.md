@@ -8,7 +8,7 @@ Simple.
 
 What Mary hadn’t accounted for — what nobody had accounted for, except a Felinara everybody had laughed at — was the storm.
 
-It came out of the northwest like the sky had a grudge. One hour they were crouched in the bracken beside the switching station, watching the sky for the locomotive’s smoke trail. The next, the sky was black as a bruise from horizon to horizon and the wind was shaking the trees so hard the branches sounded like bones breaking. *CRACK. CRACK. CRACK.* Then the rain — not rain, not really, more like the ocean had been picked up and dropped sideways — sheets of water so dense you couldn’t see ten feet, hammering the canopy above them in a roar that swallowed every other sound.
+It came out of the northwest like the sky had a grudge. One hour they were crouched in the bracken beside the switching station, watching the sky for the locomotive’s smoke trail. The next, the sky was black as a bruise from horizon to horizon and the wind was shaking the trees so hard the branches sounded like bones breaking. Then the rain — not rain, not really, more like the ocean had been picked up and dropped sideways — sheets of water so dense you couldn’t see ten feet, hammering the canopy above them in a roar that swallowed every other sound.
 
 “WE NEED TO MOVE!” Mary screamed, two feet from his ear, and he could barely hear her.
 

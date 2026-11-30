@@ -28,6 +28,14 @@ She stared at him.
 
 The Meridian Exchange was bigger in daylight than on Brander's map, and uglier. Somebody had been told to build a temple to rail and had done their best with the money. There were columns along the front that didn't hold anything up, and over the doors a big iron relief of a locomotive with wings, which Jonah looked at for a while because he wanted to know who'd cast it. He found the maker's mark eventually, half hidden by pigeon muck. Carrow & Sons, Harwick. Second-rate. The left wing had a bubble in it the size of a thumb.
 
+The Ashburn carriage was already drawn up at the kerb, empty, and a lady’s maid in Ashburn grey was waiting beside it with Jessamine’s wrap over her arm. She stepped forward as Jessamine got down. Short black hair under the maid’s cap. A single gold ring in one ear. As she settled the wrap on Jessamine’s shoulders the warm air off her brought a breath of orange-flower oil, and Jonah, getting out of the cab behind them, missed the step and caught himself on the door.
+
+The maid looked at him over Jessamine’s shoulder. Her face didn’t change at all. Then, very slowly, she winked.
+
+“Annet,” Jessamine said, without looking round, “we won’t need you till four.”
+
+“Miss,” said Annet, and went back to the carriage, and Jonah stood on the pavement with his heart going like a hammer and his spectacles crooked.
+
 Thorne was on the steps.
 
 He was in dress uniform again with a fresh haircut, and he came down the steps to hand Jessamine out of the cab with the face of a man doing something he'd been doing for years and meant to keep doing. Jonah got out the other side on his own.

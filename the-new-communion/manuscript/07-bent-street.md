@@ -131,3 +131,85 @@ He read that twice. Sable watched him read it. Then she held her hand out for th
 "It's going to rain," she said. "On Thursday. Big rain. I can smell it coming off the hills."
 
 Jonah told Mary that the next morning. Mary said the sky was clear as glass and cats didn't know anything about weather.
+
+* * *
+
+The night before the job, Arno said a man shouldn't go into the forest to steal silk smelling of crates, and that he knew a place, and that it was half price after ten.
+
+"It's a bath, Furnace," he said, when Jonah looked at him. "Hot water. You get in it. I'll show you the trick."
+
+The place was the Rope Street baths. Calleni-built, Arno said, back when the Calleni had money, with a domed roof and three pools under it going from warm to scalding, all tiled in green that the steam had turned the colour of pond scum. After ten the men's side and the women's side shared the big hall because the stokers went home and it cost too much to heat both. Nobody looked, Arno said. Everybody looked. That was Veranesse.
+
+Arno bet him a copper he couldn't stay five minutes in the hot pool. Arno lasted two himself, swore, climbed out the colour of a boiled crab, and went off to argue with the attendant about whether a towel with a hole in it counted as a towel. Jonah stayed. Foundry men didn't feel heat the way other men did. He sat in the far corner of the hottest pool with his arms along the tiles and the water up to his chest and the steam so thick the lamps were just smears, and for the first time in a week he didn't think about Mary, or the cage, or the job, or the girl on the balcony. He thought about nothing. It was wonderful.
+
+Somebody else got into the pool.
+
+He heard it before he saw it, the water moving, and then she came out of the steam along the opposite wall: a woman in a linen bathing shift gone transparent at the shoulders, her black hair cropped short as a boy's, a single gold ring in one ear. She sat down across the pool from him, which in that pool was about four feet, and looked at him. Frankly. The way you'd look at a horse you were thinking of buying.
+
+"You've been burned," she said.
+
+He looked down at his own chest, the old pour-scars on his ribs gone pink in the heat. "Foundry."
+
+"I didn't think it was a woman." She tipped her head back against the tiles. "Nobody stays in this pool. I've been coming here two years and I'm the only one who can stand it. And now you."
+
+"I'm used to it."
+
+"So am I." She closed her eyes. "I spend all day at somebody else's fire. Curling irons. Hot water for the bath. Warming pans." She said it lightly, but she opened her eyes after and looked at the steam above them as if there was something written on it. "Tonight's mine. Every second Wednesday. Midnight to one, I'm nobody's anything."
+
+"What are you the rest of the time?"
+
+"In service," she said. "Up the hill. You'd think I'd have had enough of baths." She smiled at him, slowly. "What's your name, foundry?"
+
+"Jonah."
+
+"Nettie," she said, which he was fairly sure was a lie, and didn't care.
+
+She moved. He thought she was getting out. Instead she came across the pool, unhurried, the water rising up the linen and the linen going clear as glass over the rest of her, and stopped in front of him, close enough that he could see the steam beading on her eyelashes.
+
+"Can I?" she asked.
+
+He didn't know exactly what she was asking. He said yes anyway.
+
+She sat in his lap. Facing him, her knees on the tiled bench either side of his hips, the water lapping at her collarbones and the soaked shift clinging to her like a second skin, so that he could see the dark of her nipples through it and the curve of her waist and nothing about her was hidden at all except her eyes, which were laughing at him. She smelled of steam and orange-flower oil. Her hands were strong, small, and very sure; they were the hands of somebody who did a great deal of work with them, and she put them flat on his chest and ran them down, slowly, over the scars.
+
+"Hells," he said, which wasn't a word so much as a noise.
+
+"Shh." She found him under the water.
+
+He was already hard. He'd been hard since she crossed the pool. Her fingers closed round him in the heat, and stroked once, root to tip, slow, the water making it slick and strange and impossibly gentle, and his whole body went tight from his heels to his teeth. She did it again. And again, the rhythm lazy, like she had all night, like she was thinking about something else, except she wasn't, she was watching his face the whole time with her lips parted, and every time he breathed out hard her smile got a little wider.
+
+"There," she murmured. "That's what I wanted to see."
+
+His hands had gone to her hips without asking. She let them stay. She rocked forward in his lap, just once, just enough that he felt the heat of her through the wet linen pressing against the back of her own hand, and her breath caught, and for the first time she stopped smiling. Her eyes went dark and unfocused and she leaned in and put her mouth on his jaw, under the ear, and he felt her teeth.
+
+"Nettie —"
+
+"Mm."
+
+He was close. He was so close it was stupid, a week of sleeping six feet from a girl who'd take his eyes out, and Mary's shoulder against his on Rosso's step with the gin going round, all of it climbing up his spine at once — and she felt it, he knew she felt it, because her hand slowed to almost nothing and her teeth let go of his jaw and she sat back in his lap and looked at him.
+
+Then she took her hand away.
+
+"Midnight to one," she said, a little breathless, and stood up. The water streamed off her. The shift stuck to every inch. She wrung out her short hair with both hands like a woman who had somewhere to be. "That was mine, that was. What *I* wanted. Not what you wanted." She leaned down, kissed him once on the mouth, hard and quick, and straightened. "They lock the area door at one. Goodnight, foundry."
+
+She went back into the steam and was gone, and he sat in the hot pool with the water lapping at his chest and his cock aching like a bruise and his hands still shaped round hips that weren't there.
+
+Arno came back a minute later with a towel that had a hole in it.
+
+"You lost," he said, peering at Jonah's face through the steam. "You look like a man who lost."
+
+"I'm not getting out yet."
+
+Arno looked at him a while longer and began to grin. "A copper says you're not getting out for a *good* while, Furnace."
+
+"Give me the towel," Jonah said.
+
+* * *
+
+He walked home with his collar up and his blood still loud. Sable was awake by the door. She lifted her head as he came in, and her nose went to work, and her ears went slowly flat.
+
+"Orange-flower oil," she said. "Expensive. The kind they use on hair up the hill." She looked at him a long moment. "And you didn't finish. I can smell that too."
+
+He lay down on the mattress with his arm over his eyes.
+
+"Go to sleep, human," Sable said, not unkindly. "You've got a job in the morning."

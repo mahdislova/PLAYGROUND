@@ -2,6 +2,8 @@
 
 The job was supposed to be simple. Mary’s word, not his. *Simple.*
 
+He’d slept about two hours. It wasn’t the job that kept him up. Rope Street had followed him home, and every time he closed his eyes there was steam and orange-flower oil and a small sure hand under the water, stopping.
+
 A cargo intercept on the northern rail line — a shipment of Khett silk coming down from the mountain passes, rerouted through a switching station twelve miles outside Veranesse where the security was light and the terrain was dense forest. Mary had a buyer. Jonah had the muscle. Get in, crack the cargo hold, take four bolts of silk worth six silvers each, disappear into the treeline before the next rail-coach passed.
 
 Simple.

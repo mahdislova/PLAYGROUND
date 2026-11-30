@@ -146,3 +146,11 @@ Lina, Della, Bruno and the Burnt Rose are gone from the book. Ch 2 is now "The P
 - **Arno (Ch 12):** walks Jonah to the posters; calls him "Furnace"; bets with Prue the gutting woman about rain (eleven losses in a row); reads slowly, finger under the line; **owes Fat Dossie eleven silvers** (her nephew's been round). He looked at the twenty-silver reward a beat too long. Planted temptation.
 - **Osric (Ch 14):** chasing Clause, who escaped into Ferris's cellar and ate Mary's bread ("He's a Leveller. He believes in redistribution"). Arrives in a nightshirt and one shoe. Sable: "ink, onions, lonely." **The vine mark:** the *Sold north* margin notes in the Registry rolls are initialled with a Khett locksmith's guild mark, a curling vine. Jonah connects it to the strongroom lock in Ch 15. Ch 17: Jonah knows Osric would print the ledger, which would leave Jess nothing to bargain with.
 - **Habits added:** Jonah planes Rosso's sticking door (Ch 7), wedges Ferris's table (Ch 14), works the rusted slipway winch (Ch 13); Mary lifts one of Jess's hairpins (Ch 14); Thorne adjusts his cuffs before being rude (Ch 15).
+
+## Annet Vey (added Dec 2026)
+- Jess's lady's maid, about 26, daughter of Jess's old nurse, raised alongside her ("with me since I was six"). Jess pays her wages from the gown money; Annet doesn't know (Ch 6).
+- Short black hair cropped like a boy's (practical under a cap), olive-brown skin, a single gold ring in one ear, small strong hands (does hair and baths all day). Smells of **orange-flower oil**, the Crescent hair oil.
+- Her nights off are every second Wednesday, midnight to one; she bathes at the **Rope Street baths** (mixed after ten, half price). She can stand the hottest pool.
+- **Ch 7:** gives the false name "Nettie." Asks "Can I?", sits in Jonah's lap in the hot pool and strokes him under the water, stops before he finishes: "That was mine. What *I* wanted. Not what you wanted." Kisses him once and leaves. Arno: "You look like a man who lost." Sable smells the orange-flower oil.
+- **Ch 8:** Jonah slept two hours; Rope Street followed him into the storm job.
+- **Ch 15:** waiting by the Ashburn carriage at the Exchange; settles Jess's wrap; winks at Jonah. Jess: "Annet, we won't need you till four." Annet knows Jonah's face, and that he's no ordinary guest of her mistress.

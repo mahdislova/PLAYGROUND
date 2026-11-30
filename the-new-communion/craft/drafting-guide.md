@@ -50,3 +50,20 @@ Check in this order, worst problems first:
 6. Repeated emotional explanation; interchangeable dialogue; unearned competence; ornamental metaphors.
 
 Then score the chapter 1–5, with one example each, on: orientation, causality, viewpoint, emotional logic, dialogue, consequence, prose control, originality, restraint. These scores are aids, not verdicts.
+
+## Lessons from Mike Truk (two chapters studied, Dec 2026)
+
+What his chapters do better than ours, as rules. These rank above the human-register skill wherever the two conflict: **reader experience first, detector-avoidance second.**
+
+1. **A scene goal in the first lines.** By the third paragraph the reader knows what Jonah wants right now.
+2. **Three or four turns per chapter.** Snark, then reveal, then warning, then choice, then refusal, then folding. Each scene ends "yes, but" or "no, and."
+3. **Quote the conversations that matter.** Report only logistics. Backstory comes in the speaker's own voice, interrupted, with Jonah reacting.
+4. **Jonah's inner voice is plain and his own.** Doubt, jokes, want, in free indirect style ("Who was he to say no to a Lord of the Communion?"). Backstory in a single line, exactly when it's relevant.
+5. **Introduce people by wound and want, then one physical detail.**
+6. **One public stand per act.** Jonah says the thing in a room, sometimes loses or folds, and pays it off later.
+7. **"Who do we need?"** The crew's makeup is a running conversation, not a single scene.
+8. **One moment of wonder per act.** Not everything is grime.
+9. **At least one load-bearing heat scene per act.** Sex that pays a price, moves the plot, and leaves consequences (people stand apart afterwards; someone thinks less of someone). **Always the woman's choice.** The danger comes from outside the bed, never from Jonah. Our theme is choice; the contrast with coercion is the point.
+10. **Full-team setpieces.** Everyone shines at the thing only they can do, and the women spar with each other, not just with Jonah.
+11. **Let him be ridiculous.** Embarrassment, stage fright, "not my best moment." The fantasy works because the hero is human.
+12. **Short paragraphs in dialogue and action.** White space is pace.

@@ -128,3 +128,10 @@ Jonah stops reacting. Every chapter is a "yes, but" or a "no, and."
 - **Arno: betrays, then redeems.** He sells Mary's hiding place to Thorne for the 20s reward to clear his debt to Fat Dossie (Ch 25 off-page; confessed Ch 27), then uses his sergeant's knowledge of the Greystone night guard to help break her out (Ch 29). His forgiveness is not automatic; Mary's is the hardest.
 - **Series: book one with a closed ending and a hook.** Ch 30–32 close every thread of this book; Ch 33 opens the Parliament / vine-mark thread for book two.
 - **Ysolde won't be rescued.** She has built a life at Tamber and has a second daughter there. She refuses Sable in Ch 23 and comes south only at the end, by her own choice (Ch 26 or later). Sable has to see her mother as a person.
+
+## Additions after the Truk study (Dec 2026)
+- **New character: Annet Vey.** Jess's lady's maid, about 26, daughter of Jess's old nurse, raised alongside her; Jess pays her wages out of the gown money. On her nights off she's wild and nobody's servant.
+  - **Ch 7:** she teases Jonah at the Rope Street baths, giving a false name ("Nettie"), and leaves him wanting. It's the slow-burn build before Ch 8.
+  - **Ch 15:** at the Exchange she's holding Jess's cloak. Jonah recognises her and she winks.
+  - **Act IV:** she knows things about Jonah's body Jess doesn't, and things about Jess's family Jonah needs. A fourth woman, or Jess's dangerous confidante, to be decided.
+- **Full-team setpieces:** Ch 24 (Tamber's house: Corvane demands a public "discipline"; refusing fails; Sable negotiates a third way she chooses herself, a heat scene that pays a price), Ch 29 (the Greystone), Ch 31 (the gate).

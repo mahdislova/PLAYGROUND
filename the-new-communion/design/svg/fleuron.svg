@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 90" width="600" height="90">
+  <!-- Scene-break fleuron: a gaslamp flame in a diamond, flanked by wrought-iron scrolls. -->
+  <g fill="none" stroke="#8a5a2b" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round">
+    <!-- left ironwork -->
+    <path d="M262 45 C 230 45, 214 45, 196 45"/>
+    <path d="M196 45 C 176 45, 168 30, 178 22 C 188 14, 202 24, 194 32 C 189 37, 182 33, 185 28"/>
+    <path d="M196 45 C 176 45, 168 60, 178 68 C 188 76, 202 66, 194 58 C 189 53, 182 57, 185 62"/>
+    <path d="M178 45 C 140 45, 120 38, 96 45 C 78 50, 66 45, 60 40"/>
+    <path d="M60 40 C 52 34, 40 38, 44 46 C 47 52, 55 50, 54 45"/>
+    <path d="M150 42 C 140 30, 124 30, 122 38"/>
+    <path d="M150 48 C 140 60, 124 60, 122 52"/>
+    <!-- right ironwork (mirror) -->
+    <path d="M338 45 C 370 45, 386 45, 404 45"/>
+    <path d="M404 45 C 424 45, 432 30, 422 22 C 412 14, 398 24, 406 32 C 411 37, 418 33, 415 28"/>
+    <path d="M404 45 C 424 45, 432 60, 422 68 C 412 76, 398 66, 406 58 C 411 53, 418 57, 415 62"/>
+    <path d="M422 45 C 460 45, 480 38, 504 45 C 522 50, 534 45, 540 40"/>
+    <path d="M540 40 C 548 34, 560 38, 556 46 C 553 52, 545 50, 546 45"/>
+    <path d="M450 42 C 460 30, 476 30, 478 38"/>
+    <path d="M450 48 C 460 60, 476 60, 478 52"/>
+    <!-- diamond frame -->
+    <path d="M300 8 L 338 45 L 300 82 L 262 45 Z"/>
+    <path d="M300 18 L 328 45 L 300 72 L 272 45 Z" stroke-width="1.6"/>
+  </g>
+  <!-- flame -->
+  <path d="M300 26 C 309 37, 313 45, 310 53 C 307 61, 293 61, 290 53 C 287 45, 292 37, 300 26 Z" fill="#a8322a"/>
+  <path d="M300 38 C 304 44, 306 48, 304 53 C 302 57, 298 57, 296 53 C 294 48, 296 44, 300 38 Z" fill="#e0a148"/>
+  <circle cx="44" cy="45" r="3" fill="#8a5a2b"/><circle cx="556" cy="45" r="3" fill="#8a5a2b"/>
+</svg>

@@ -11,6 +11,9 @@
 | `craft/story-plan.md` | Whole-book review: theme, the control ledger for sex scenes, revisions to Ch 1–9, the five-act shape. |
 | `craft/drafting-guide.md` | How chapters get written: scene brief → draft → revision pass. |
 | `original/` | The untouched .docx you uploaded (October 2026 draft). Never edited. |
+| `design/` | Book design: SVG sources (cover, map, logo, fleuron), rendered images, embedded fonts (SIL OFL). |
+| `tools/make_epub.py` | Builds the finished EPUB (cover, front matter, map, styled chapter openers, scene-break ornaments). Run via `tools/build.sh epub`. |
+| `tools/gen_art.py`, `tools/render_art.js` | Regenerate the cover/map SVGs and render all art to PNG. |
 | `tools/build.sh` | Rebuilds the whole book: `tools/build.sh docx` (or `epub`, `md`). Output goes to `exports/`. |
 
 ## Conventions

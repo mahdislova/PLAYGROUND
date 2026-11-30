@@ -8,6 +8,11 @@ mkdir -p exports
 out="exports/The_New_Communion.$fmt"
 # Join chapters with blank lines so headings stay separate.
 for f in manuscript/*.md; do cat "$f"; printf '\n\n'; done > exports/.combined.md
+if [ "$fmt" = epub ]; then
+  rm -f exports/.combined.md
+  python3 -I tools/make_epub.py
+  exit 0
+fi
 case "$fmt" in
   md)   mv exports/.combined.md "$out" ;;
   docx|epub) pandoc exports/.combined.md -f markdown-smart -o "$out"; rm exports/.combined.md ;;

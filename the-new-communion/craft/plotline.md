@@ -121,3 +121,10 @@ Jonah stops reacting. Every chapter is a "yes, but" or a "no, and."
 5. **Jonah belonging in Veranesse (Milieu)** closes in Ch 32: the Open Gate is home.
 
 **Promise check:** the book opened on *ALL WHO ENTER ARE SOVEREIGN*, with the salt eating the gold. It ends with that sentence made true in one house, and the Parliament on notice that it isn't true anywhere else.
+
+---
+
+## Decisions locked (Dec 2026)
+- **Arno: betrays, then redeems.** He sells Mary's hiding place to Thorne for the 20s reward to clear his debt to Fat Dossie (Ch 25 off-page; confessed Ch 27), then uses his sergeant's knowledge of the Greystone night guard to help break her out (Ch 29). His forgiveness is not automatic; Mary's is the hardest.
+- **Series: book one with a closed ending and a hook.** Ch 30–32 close every thread of this book; Ch 33 opens the Parliament / vine-mark thread for book two.
+- **Ysolde won't be rescued.** She has built a life at Tamber and has a second daughter there. She refuses Sable in Ch 23 and comes south only at the end, by her own choice (Ch 26 or later). Sable has to see her mother as a person.

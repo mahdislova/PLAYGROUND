@@ -4,17 +4,17 @@ Tick `[x]` when fixed. Refer to items by ID ("fix C-6").
 
 ## P0: Must fix before anyone else reads it
 - [ ] **C-1 Sable's age and youth-coding.** State her adult age early (cage scene, Ch 3). Remove "leverage of a child" (Ch 9), "runt stock," and "She's young." Recast the "so small / slight" passages as petite-adult. Consider giving the heat scene (Ch 9) explicit sober consent. (Ch 3, 5, 9)
-- [ ] **C-2 Lina's line** "since I was old enough to charge for it" (Ch 2). Reword it.
+- [x] **C-2 Lina's line** "since I was old enough to charge for it" (Ch 2). Reword it.
 
 ## P1: Continuity
-- [ ] **C-3** Ch 4: "a hundred and fifty silvers to steal" should be 15 silvers, or 150 coppers.
+- [x] **C-3** Ch 4: "a hundred and fifty silvers to steal" should be 15 silvers, or 150 coppers.
 - [ ] **C-4** Ball haul: Mary's estimate (40–50s) / her return (22s) / Marks's figure ("42s after her cut") (Ch 5, 8). Pick one set of numbers.
 - [ ] **C-5** Real-world leaks: "Atlantic" (Ch 6), Jesus/Christ/God oaths (×12), metric vs imperial units. Choose an in-world oath set and one unit system.
 - [ ] **C-6** Currency: "copper marks" (Ch 1) vs coppers/silvers/golds vs "40,000 marks" (Ch 8). Define the coins, and rename either the currency or Marks the gangster.
-- [ ] **C-7** Ch 7: Jonah walks home in "the midnight blue suit" after the forest job. Use his work clothes instead.
+- [x] **C-7** Ch 7: Jonah walks home in "the midnight blue suit" after the forest job. Use his work clothes instead.
 - [ ] **C-8** Ch 9: Sable heard the table at Lina's "through the building" from two streets away. Cut it, or have her smell it instead. Ch 8: Mary says "Sable told me…", but they never spoke on the page. Add a beat or change the line.
 - [ ] **C-9** Three auburn heroines (Mary, Jess, Sable). Recolour Jess or Sable. Jess's cedar perfume also clashes with Mary's cedar scent.
-- [ ] **C-10** Sable's shift: "colorless" (Ch 3) vs "cream" (Ch 9).
+- [x] **C-10** Sable's shift: "colorless" (Ch 3) vs "cream" (Ch 9).
 
 ## P2: Structure and plot
 - [ ] **S-1** Bring Jess back by the next chapter; the impersonation should have consequences.

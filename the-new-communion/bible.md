@@ -21,7 +21,7 @@ Canon as it stands in the October 2026 draft. Entries marked **⚠** conflict wi
 
 ### Lina — courtesan at the Burnt Rose
 - 5'9". Dark brown skin with copper undertones, black wavy hair, heavy-lidded brown eyes. Brevish accent.
-- Tastes of clove and gin. Room 4. Keeps wigs. ⚠ Says she started "since I was old enough to charge for it"; reword (see issues).
+- Tastes of clove and gin. Room 4. Keeps wigs. Has worked for eleven years.
 
 ### Sable — Felinara (cat-blood)
 - ⚠ **AGE NOT STATED. Must be established as an adult** (see issue C-1).
@@ -30,7 +30,7 @@ Canon as it stands in the October 2026 draft. Entries marked **⚠** conflict wi
 - Bought for 15 silvers from the Khett in Ch 5. Sleeps by the door. Always eating apples.
 - Her mother was a trained courtesan in the old empire who escaped; her fate is hinted at, not told.
 - Canon traits: heat every ~3 months, lasting 3 days (Day 2 is the peak), accelerated by proximity to males; heals fast; purrs involuntarily; "secondary soft palate" (the Scorpion).
-- ⚠ Shift: "colorless" in Ch 3, "cream" in Ch 9.
+- Wears a rough-spun, colorless shift.
 
 ### Jessamine ("Jess")
 - 5'7"–5'8". Pale, with freckles on her collarbone and shoulder blades. ⚠ **Auburn/mahogany hair**, the third auburn lead (see issue C-9).

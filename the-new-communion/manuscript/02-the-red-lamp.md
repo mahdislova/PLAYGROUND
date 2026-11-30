@@ -159,7 +159,7 @@ Lina set the cup down. Her expression shifted — not shock, not offense. Profes
 
 Lina smiled. Not the performance smile. Something sharper. Genuine. A craftswoman being asked to demonstrate a skill she was proud of.
 
-“Sweetheart, I’ve been doing this since I was old enough to charge for it. Nothing you want is a problem. It’s a question of whether you can handle what you’re asking for.” She slid off the bed and stood in front of him, that tall frame backlit by candlelight, shadows pooling in every curve. “Most men who want to control a woman’s mouth last about thirty seconds once they’re actually doing it. The sensation’s different. More intense. You feel *everything* — the heat, the pressure, the way her throat works when she —” She made a small swallowing motion, deliberate, and his cock twitched like it had been poked with a stick. ” — adjusts. It’s overwhelming. You sure you want that after three months of nothing? You’ll blow in a minute.”
+“Sweetheart, I’ve been doing this for eleven years. Nothing you want is a problem. It’s a question of whether you can handle what you’re asking for.” She slid off the bed and stood in front of him, that tall frame backlit by candlelight, shadows pooling in every curve. “Most men who want to control a woman’s mouth last about thirty seconds once they’re actually doing it. The sensation’s different. More intense. You feel *everything* — the heat, the pressure, the way her throat works when she —” She made a small swallowing motion, deliberate, and his cock twitched like it had been poked with a stick. ” — adjusts. It’s overwhelming. You sure you want that after three months of nothing? You’ll blow in a minute.”
 
 “I’ll take my chances.”
 

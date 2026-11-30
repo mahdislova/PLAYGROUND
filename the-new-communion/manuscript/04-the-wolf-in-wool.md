@@ -116,7 +116,7 @@ Jonah drained his champagne. Set the glass on the nearest surface.
 
 The coatrooms could wait.
 
-He straightened the borrowed cravat, adjusted the counterfeit cufflinks, and walked into the crowd after her — a wolf in Calleni wool, eight coppers of forgery between him and exposure, with a hundred and fifty silvers to steal and a name that wasn’t his and the lingering, inconvenient, absolutely unhelpful image of dark blue eyes and freckled collarbone burning in the front of his skull like a brand.
+He straightened the borrowed cravat, adjusted the counterfeit cufflinks, and walked into the crowd after her — a wolf in Calleni wool, eight coppers of forgery between him and exposure, with fifteen silvers to steal and a name that wasn’t his and the lingering, inconvenient, absolutely unhelpful image of dark blue eyes and freckled collarbone burning in the front of his skull like a brand.
 
 The orchestra swelled into a waltz. The chandeliers blazed. And Jonah Wren — *Lord Ashmore Vell* — crossed the marble floor toward the most dangerous woman in the room with the dim awareness that he was no longer entirely sure what he was there to steal.
 

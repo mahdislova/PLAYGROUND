@@ -200,7 +200,7 @@ Jonah finished the water. Set the cup on the floor. The daylight through the shu
 
 He left a silver on the nightstand. Overpayment. Lina had earned it.
 
-He walked back to Bent Street in the noon sun, the midnight blue suit wrinkled and rank, his body finally — *finally* — quiet, the animal in his chest fed and sleeping. Sable was awake when he got back, sitting cross-legged by the door, chewing on something she’d scavenged — bread, it looked like — her amber eyes tracking him as he collapsed onto the mattress.
+He walked back to Bent Street in the noon sun, his work clothes still damp from the storm and rank with it, his body finally — *finally* — quiet, the animal in his chest fed and sleeping. Sable was awake when he got back, sitting cross-legged by the door, chewing on something she’d scavenged — bread, it looked like — her amber eyes tracking him as he collapsed onto the mattress.
 
 “You smell like a brothel,” she said flatly. Her ears rotated backward. Disapproval, apparently, had a specific ear position.
 

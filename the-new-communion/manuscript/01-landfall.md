@@ -1,5 +1,31 @@
 # Chapter One: Landfall
 
+The Sereshi trader had been dying for most of the crossing, according to himself, and had told Jonah so every night since the Brevish coast dropped out of sight. His name was Hadrin Sul. He was somewhere past seventy and had two fingers missing off his left hand, which he said a Khett had taken over a matter of weights and measures, and he smoked cloves in a clay pipe in the hold after lamps-out, which was against the rules, and nobody stopped him because nobody wanted to be the man who took a dying man's pipe.
+
+"Tomorrow," Hadrin said. "Veranesse."
+
+Jonah was lying in his hammock with his arm over his eyes. Two hundred people were asleep around them or pretending to be, and the hold smelled the way it had smelled for ninety-one days, of piss and wet wool and the bilge. Somebody's child was coughing up near the bow.
+
+"You getting off?"
+
+"No. Seresh. Another month." Hadrin knocked his pipe out on the hammock post. "I'll die there instead. Better weather for it."
+
+He'd told a lot of stories over the crossing and most of them had been lies, or at least had changed shape between tellings. The sea monster off the Burnt Coast had been forty feet long in the first week and sixty by the second. The pleasure houses of the Jade Provinces had come up more than once, late, when the young men in the hammocks around them were listening. There was a thing the courtesans there did with the mouth, Hadrin said, where the woman kept perfectly still and the man did all of it, and the trick of it was in her throat and her breathing and took years to learn. He'd described it in a lot of detail. Jonah had lain awake afterward and been angry with himself for lying awake.
+
+"They'll make you sign the Articles," Hadrin said now. "First thing. Before you're off the quay."
+
+"What are the Articles?"
+
+"Paper." Hadrin laughed, which turned into coughing. "Very fine paper. They'll give you a brass token and tell you you're free, and you'll walk out of the hall feeling like a man in a new coat. Enjoy it. It lasts about a day." He pointed the stem of the pipe at Jonah in the dark. "Two things. Don't owe anybody. And if a Khett offers you a drink, he's selling something, and it's probably you."
+
+"I've got eleven coppers. Nobody's selling me."
+
+"Everybody's for sale in Veranesse, boy. That's what the Articles are for. So they can pretend otherwise." He settled back. "Go to sleep. You're going to need your face tomorrow."
+
+Jonah didn't sleep much. In the morning when he looked for Hadrin to say goodbye the old man's hammock was empty and his pack was gone, and a deckhand said he'd paid to be rowed across to the Seresh packet before dawn. He'd left the pipe on the post. Jonah didn't take it. He thought about it.
+
+* * *
+
 The *Harren’s Wake* groaned against the moorings like a drunk leaning on a stranger. Three months of open sea had turned the timber black with salt crust, and the rigging hung limp and frayed, barely worth the rope it was knotted from. Jonah Wren stood at the port rail with everything he owned in a canvas bag slung across one shoulder — two shirts, a razor, a tintype of a woman he no longer loved, and eleven copper marks that wouldn’t buy him a week in whatever shithole waited past the gangplank.
 
 He was twenty-six. Looked thirty. Six-one with the kind of build that came from labor, not vanity — wide across the shoulders, thick through the forearms, hands scarred white at the knuckles from a decade of ironwork. His jaw was sharp under three weeks of stubble, dark hair cropped short and uneven where he’d done it himself with the razor sometime mid-crossing. His eyes were the pale grey of river stones, set deep beneath a heavy brow that made him look like he was perpetually deciding whether to hit something. He wasn’t. Most of the time.
@@ -22,66 +48,62 @@ He walked down the gangplank with his bag over his shoulder and his jaw set.
 
 The docks hit him like a wall. Noise — *thwack-thwack-thwack* of fish being gutted on stone slabs, the screech of rail brakes somewhere above, a steamhorn bellowing from a barge in the inner harbor. The smell was worse — brine, offal, coal, and underneath all of it, the sweet-rot tang of fruit going bad in the heat. Veranesse in summer. Wonderful.
 
-He made it fourteen steps onto solid ground before someone robbed him.
+The Registry of Sovereignty was the first building off the quay, which Jonah supposed was the point. You couldn't get into the city without walking through it. It was a long hall of pale stone that had been a customs house once, you could still see the old crest chiselled off over the door, and somebody had painted ALL WHO ENTER ARE SOVEREIGN across the lintel in gold letters that the salt was already eating.
 
-He felt it — a whisper of pressure against his left hip, fingers quick and practiced sliding under the flap of his coat toward the inner pocket where the eleven coppers sat in a leather fold. Fast. Professional. The kind of touch that came from years of practice on men who weren’t paying attention.
+The line went down the length of the hall and back up the other side. Jonah stood in it for two hours behind a Calleni family with five children and a goat. The goat was not allowed in. There was a long argument about the goat. In the end a clerk came out from behind the desks and wrote something on a slip of paper, and the goat was taken away by a boy, and the Calleni mother cried and Jonah never found out what happened to it.
 
-Jonah was paying attention.
+There were two doors at the far end. One said CITIZENS OF THE COMMUNION. The other said BEAST-KIN REGISTRATION and had a guard on it, and the queue for it was shorter and quieter. A Lupara family stood in it, a big grey-furred man and a woman and a half-grown girl, all three looking at the floor. The man had his hat in his hands and was turning it round and round by the brim.
 
-His hand closed around a wrist — thin, warm, surprisingly strong — and he pivoted hard, dragging the thief around in front of him.
+When Jonah got to the front a clerk with ink on his cuffs asked him his name and his trade and where he'd come from.
 
-“The fuck do you think —”
+"Jonah Wren. Ironworker. Aldworth."
 
-He stopped.
+The clerk stopped writing. "Aldworth." He looked up. "Leveller country."
 
-She was small. Five-three, maybe five-four in the heeled boots she wore, and built like a whip — lean, narrow-waisted, with the kind of tight, compact frame that came from running more than eating. Her face was angular, sharp-featured, a pointed chin beneath a wide mouth that was currently twisted in a snarl. Her skin was tanned deep brown by sun and dockside living, and her hair — dark auburn, almost black in the shadow — was pulled back in a messy knot held together by what looked like a bent nail. She wore a man’s linen shirt three sizes too big, sleeves rolled to the elbows, tucked into a leather corset that had been repaired so many times it looked like a patchwork map. Trousers — actual trousers, not skirts — cut off below the knee, and those heeled boots, scuffed down to bare leather at the toes.
+"Foundry country."
 
-Her eyes were green. Not poetic green, not emerald or jade or any of that horseshit — green like glass bottles, like harbor water where the light caught it. And they were furious.
+"Were you in the Reclamation?"
 
-“Let go of me,” she said. Low voice. Dockside accent, vowels flattened and hard.
+"I put out fires," Jonah said.
 
-“You had your hand in my coat.”
+The clerk looked at him a while longer and then wrote something down that took longer to write than *ironworker*. He pushed a printed sheet across the desk and a pen with it. The sheet was close type, two columns, a lot of numbered sections, and at the top in larger letters: THE ARTICLES OF THE NEW COMMUNION. ARTICLE THE FIRST. *Every soul within the Communion is sovereign over itself, and no person shall be held as property by another.*
 
-“I was steadying myself. The plank’s wet.”
+"Sign at the bottom. Or make your mark."
 
-“You were four yards from the plank.”
+Jonah signed. The clerk blotted it and dropped a brass token in his palm, about the size of a copper, stamped with a sunburst on one side and a number on the other. 40,117.
 
-She tried to twist free. He held. She was strong for her size but he had sixty pounds on her and the leverage of a man who’d spent his twenties pulling molten iron.
+"Keep that on you. Lose it and you're unregistered. You don't want to be unregistered." He was already looking past Jonah. "Next."
 
-“I’ve got eleven coppers,” he said. “Total. That’s everything I own that isn’t cloth or steel. You really want to be the person who takes that from a man on his first day?”
+Over at the other door the Lupara man had got to the front. The clerk there was holding his wrist and doing something to the inside of his forearm with a small iron stamp, and the man was holding very still while it was done, and nobody in the hall was looking at it except a thin man in a long ink-stained coat who was standing on a bench at the back, reading aloud from a printed sheet in a voice like a crow's.
 
-Something shifted in her face. Not guilt — she didn’t have the machinery for guilt, he could tell — but calculation. Reassessment. She stopped pulling.
+"—*Article the Fourth, section two. No mark, brand, or token of ownership shall be set upon the body of any sovereign person*—"
 
-“Eleven coppers won’t last you three days here,” she said.
+"Fell," said the guard on the beast-kin door, without much interest. "Get down."
 
-“Then they’re not worth stealing.”
+"—*on pain of*—"
 
-“Everything’s worth stealing. Some things just aren’t worth getting caught for.”
+"Get down off the bench, Fell, or I'll put you in the harbour again."
 
-He let go of her wrist. She stepped back, rubbing the spot where his grip had been, those green eyes taking his measure the way a merchant weighs coin — quick, practiced, and utterly without sentiment.
+The thin man got down. He did it with a lot of dignity and then nearly fell over the end of the bench, and caught himself on Jonah's arm, and held on. He had one clouded eye and one very sharp grey one, and he smelled of lampblack and linseed oil, and something in the deep pocket of his coat was moving.
 
-“Mary,” she said. Not an introduction. A concession.
+"Fourth Article," he said to Jonah, as if they'd been talking for some time. "Section two. It's the stamp. It isn't a brand, you see, legally, because it's ink. It's a registration mark. The Parliament spent three weeks on the difference." He let go of Jonah's arm and looked at his hand instead. Turned it over. Looked at the white scars on the knuckles and the burns. "Ironwork."
 
-“Jonah.”
+"Yes."
 
-“Jonah.” She said it like she was tasting it. Deciding if it was worth remembering. “You just off the *Wake*?”
+"Foundry? Smith?"
 
-“No, I swam.”
+"Foundry. Ten years."
 
-The corner of her mouth twitched. Not a smile. The ghost of one. The possibility that a smile might, under different circumstances, consider visiting.
+"Can you mend a platen screw?"
 
-“You need work,” she said. It wasn’t a question.
+Jonah didn't know what a platen was. He said so. The thin man seemed delighted by that, as if it were the right answer.
 
-“I need a lot of things.”
+"It's a big flat iron plate that presses down on a lot of little letters," he said. "Mine has a screw that has stopped going round. I have two hundred copies of the Fourth Article that need printing before the Assembly sits on Thursday, and no money, and a floor you could sleep on, and soup. Some soup. It's mostly onion." He put out his hand. "Osric Fell. I copied the Articles. The real ones. By hand, in the Parliament House, three years ago, when they were new and everybody meant them. They dismissed me for it. Well. For what I said about it afterward."
 
-“Work first. Everything else follows. I know people.”
+The thing in his pocket put its head out. It was a tortoise, about the size of a man's fist, with a chipped shell.
 
-“Thieves.”
+"That's Clause," Osric said. "Don't touch him, he bites. Are you coming or not?"
 
-“People who *know* things. There’s a difference.” She tilted her head, that sharp chin angling upward. “Eleven coppers. Three days. After that, you’re sleeping on the quay and eating fish guts. Or you walk with me and have a roof by sundown.”
+Jonah looked at the hall, and at the gold letters going green over the door, and at the Lupara man rolling his sleeve back down over the fresh black mark on his arm without looking at it.
 
-The steamhorn blared again from the harbor. Gulls screamed. Somewhere up the hill, a rail-coach clattered past on its iron trestle, trailing white smoke into the yellowing sky.
-
-Jonah picked up his bag.
-
-Mary turned and walked into Veranesse without looking back, her heeled boots clicking a quick *tak-tak-tak* against the wet stone, and he followed her into the noise and the heat and the stink of the city that was supposed to be his second chance.
+He went.

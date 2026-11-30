@@ -25,7 +25,6 @@ It's already in the text, and it isn't being used yet:
 | Character | Relation to ownership |
 |---|---|
 | Jonah | Grew up among indentured men; "I don't keep people" — yet he has *paid* for or bought every woman so far except Mary and Jess |
-| Lina | Sells her hours. (Proposed: also in debt to Della, so not free to stop.) |
 | Mary | Owns nothing and is owed favours by everyone. Ownership by debt, the other way round |
 | Sable | Literally bought |
 | Jess | For sale in marriage; "I've been for sale since I was eighteen" |
@@ -42,9 +41,8 @@ The repetition problem (four of the original seven scenes are throat-focused) go
 
 | Scene | Who holds control | What it means |
 |---|---|---|
-| Ch 2 and Ch 6, Lina | Lina sets the rules (tap twice); Jonah drives the act | A professional transaction; control is rented |
 | Ch 8, Mary (tent) | Mary demands, then can't give what she offered | Mary can't hand over control, and hates that |
-| Ch 9, Lina as Mary | Jonah takes it in anger | **His low point**: using a person as a stand-in |
+| Ch 9, the hill (no sex) | Jonah chooses Jess's errand the morning after Mary | **His low point**: choosing the easier woman |
 | Ch 11, Sable (heat) | Sable *chooses* to be used | Reclaiming want from the people who bred her for it |
 | Ch 11, the Scorpion | Sable controls *through* submission ("controls a man's pleasure, controls the man") | Her mother's lesson: power from inside the cage |
 | Ch 15, Jess | **Jess** takes full control; Jonah's hands only where she puts them | The first thing she has ever decided |
@@ -53,7 +51,6 @@ The repetition problem (four of the original seven scenes are throat-focused) go
 - **Mary, the payoff.** The only woman who hasn't had a scene on her own terms. Her scene should be *shared* control: neither leads, both see each other. It's the scene where "I want to be the one you think about" pays off. Build to it. Don't hurry it.
 - **Jess, the second time.** She decided once. Next she has to *let go* of control and trust it, which is harder for her.
 - **Sable at Tamber.** In public, Jonah has to play her owner. In private, what does that do to them? This is the most dangerous and most interesting scene in the book.
-- **Lina, off the clock.** The first time she isn't paid. What that means to her matters more than what it means to him.
 - **The group.** If the genre wants it, it comes *after* the women's alliances are real on the page. Earned, not assumed.
 
 ---
@@ -87,10 +84,7 @@ Harem readers stay for the group. Right now the web is thin:
 |---|---|---|
 | Mary – Sable | Strong (Ch 13, 17) | Something they do without Jonah |
 | Mary – Jess | Started; hostile respect (Ch 14) | Forced to work as a pair at the hardest moment |
-| Mary – Lina | Lina gossips to Mary; they share a past at the Rose | One real scene; they've known each other for years |
 | Sable – Jess | One scene (Ch 12) | Jess has never met a free Felinara. Sable has never been treated as a lady's equal |
-| Jess – Lina | **Never met** | The two women most *sold*, from opposite ends of the city. A great scene waiting |
-| Sable – Lina | Never met | Sable smelled Lina on Jonah. A funny, awkward first meeting |
 
 **Give them a home.** With the heist money they can rent a house: *the household*. It's a deliberate mirror of Hargrieve's "private household" that buys people. Jonah's household is free people who chose to be there. It gives you domestic scenes, friction and group dynamics, and the theme in one image.
 
@@ -110,7 +104,7 @@ Harem readers stay for the group. Right now the web is thin:
 - Sable has to *play* owned while hunting her mother.
 - Mary is back in the city, running the Jess end and dodging Thorne.
 - Jess has to decide about the ledger without Jonah there.
-- Lina could be the link between the city and Tamber (Hargrieve's men visit the Rose?).
+- Osric's press could be the link: the Registry rolls, and whatever Tamber's ledger means for the Fourth Article.
 
 ---
 
@@ -126,3 +120,7 @@ Harem readers stay for the group. Right now the web is thin:
 
 ## Status (Dec 2026)
 Section 4's plants and inserts are done in the restructure, except the Jess interlude, which was replaced at Patrick's request by Ch 6 "Pins": no Jess point of view, but a Jess-and-Jonah storyline at Ferris's (mutual secrets, Peter, Hetty). The book is now 17 chapters, about 53,600 words. Next: Act IV.
+
+
+## Update (Dec 2026): Lina removed
+Lina and the Burnt Rose are out of the book. References to them above are superseded; see `bible.md`, "Lina removed." The book now opens on the ship with Hadrin Sul and on Osric Fell at the Registry, and the first sex is Mary in the storm.

@@ -210,6 +210,6 @@ He still had seven silvers left. Rent was covered. Food could be managed. Work s
 
 Three women in his orbit now — a thief, a noble, and a Felinara with a mouth like a razor and claws to match — and he was broke again, exhausted, and standing in the dark outside a tannery at one in the morning with absolutely no plan for what came next.
 
-The squeeze-box from the Burnt Rose drifted faintly up from the waterfront, wheezing its drunken waltz into the salt air.
+Somewhere down on the waterfront a squeeze-box was wheezing a drunken waltz into the salt air.
 
 Jonah adjusted the eight-copper suit that had already paid for itself ten times over, and walked home.

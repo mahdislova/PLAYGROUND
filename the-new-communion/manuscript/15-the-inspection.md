@@ -194,7 +194,7 @@ There was a leather chair behind the desk. Her father's. He sat in it. She stood
 
 There were a lot of layers and then there weren't. She was wearing silk stockings tied above the knee and above that she was bare and warm, and when his fingers found her she made a sound in her throat that he didn't think she'd meant to make. She guided him. She kept her hand round his wrist the whole time and moved it where she wanted it, slow, then a bit to the left, then harder, and he let her. He'd never let anybody do that. He found he liked it more than he'd have guessed.
 
-She was very wet. She leaned forward and put her free hand on the back of the chair by his head to hold herself up. Her face was close to his. She kept her eyes open. That was the thing he remembered after. Mary had shut her eyes, Lina had watched the ceiling, Sable had looked at him like she wanted to eat him. Jessamine looked at him like she was checking he was really there.
+She was very wet. She leaned forward and put her free hand on the back of the chair by his head to hold herself up. Her face was close to his. She kept her eyes open. That was the thing he remembered after. Mary had shut her eyes. Sable had looked at him like she wanted to eat him. Jessamine looked at him like she was checking he was really there.
 
 "There," she said, very quietly. "Yes. Don't — stay there."
 

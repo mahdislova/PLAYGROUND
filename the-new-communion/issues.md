@@ -4,7 +4,7 @@ Tick `[x]` when fixed. Refer to items by ID ("fix C-6").
 
 ## P0: Must fix before anyone else reads it
 - [x] **C-1 Sable's age and youth-coding.** State her adult age early (cage scene, Ch 3). Remove "leverage of a child" (Ch 11), "runt stock," and "She's young." Recast the "so small / slight" passages as petite-adult. (Ch 3, 5, 11) *Done: Sable is 22, stated twice; child comparisons removed. Drunk-consent beat fixed in the restructure: Sable makes him drink water first.*
-- [x] **C-2 Lina's line** "since I was old enough to charge for it" (Ch 2). Reword it.
+- [x] ~~**C-2 Lina's line**~~ *(obsolete: Lina removed)* "since I was old enough to charge for it" (Ch 2). Reword it.
 
 ## P1: Continuity
 - [x] **C-3** Ch 4: "a hundred and fifty silvers to steal" should be 15 silvers, or 150 coppers.
@@ -49,7 +49,7 @@ Tick `[x]` when fixed. Refer to items by ID ("fix C-6").
 - [ ] **A-3 Thought-verb tic.** "He thought about…", "He didn't know…", "Jonah didn't say anything" recur across Ch 12–17. Rotate or cut.
 - [ ] **A-4 Ch 17 ending leans resonant** (Mary rebuttoning Sable's shirt). It's an action, but a tender, callback-shaped one. Consider stopping a beat earlier or on something blunter.
 - [ ] **A-5 Supporting characters as fuel.** Ysolde and the captive Felinara in the sewer risk existing only to drive Sable's arc. When Ysolde appears, give her her own objective, and possibly one that conflicts with being rescued.
-- [x] **A-6 Lina has no agenda of her own** since Ch 9. Give her a scene where she wants something.
+- [x] ~~**A-6 Lina has no agenda of her own** since Ch 9. Give her a scene where she wants something.~~ *(obsolete: Lina removed)*
 - [ ] **A-7 Jonah follows plans more than he makes them** (Ch 16 is Mary's plan). His decisions so far are the ledger deal, the drilling, "take what's open", and Tamber. Tamber is where his rule ("I don't keep people") gets tested. Make him choose under that pressure.
 
 ## Restructure pass (Dec 2026): done
@@ -57,3 +57,11 @@ Tick `[x]` when fixed. Refer to items by ID ("fix C-6").
 - [x] Plants: the Tamber buyer (Ch 3); Jonah's guilt over Tam Rook (Ch 5, 7); Lina's paper (Ch 6); Mary's room with a lock (Ch 7); Brander avoiding the Khett (Ch 7); Ashburn's late visitor (Ch 15); the Corvis as a Khett route (Ch 17); Hetty is Peter's sister (Ch 6, 16).
 - [x] Cut the repeated "three/four women" chapter-end tallies in Ch 8, 10 and 11 (Ch 5's first instance kept).
 - [ ] Prose pass on Ch 1–5 and 8–11 (P-1 to P-7) still to do. I kept your text untouched apart from surgical edits, deliberately.
+
+## Lina removed: done (Dec 2026)
+- [x] Ch 1 rebuilt: Hadrin Sul on the ship; the Registry of Sovereignty; Osric Fell. Mary no longer on page one.
+- [x] Ch 2 "The Press" replaces "The Red Lamp": Jonah mends Osric's press, learns the city; Mary's pickpocket scene moved here.
+- [x] Ch 6: Lina's half replaced with Osric's night press and the Registry rolls (*Sold north*); a warning that a footman will hang.
+- [x] Ch 9 "The Hill" replaces "Substitution": Peter arrested; Jonah goes to Jess; Moss bribed; Mary stood up at the Kettle.
+- [x] Ch 8, 10, 11, 13, 15 rewired; male cast added (Osric, Hadrin, Arno, Moss).
+- [ ] Consider giving Arno and Osric scenes in Act III and IV, and a male rival or ally inside the crew.

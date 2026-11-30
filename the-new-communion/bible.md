@@ -10,6 +10,8 @@ Canon as it stands in the October 2026 draft. Entries marked **⚠** conflict wi
 - Arrives on the *Harren's Wake* after a 92-day crossing with 11 coppers. Lodges above Rosso's chandler shop, Bent Street (2 coppers a week; the window faces a slaughterhouse).
 - Day job: Fenwick & Sallow warehouse, inner docks. Foreman Goss (one-eyed Rekker), 4 coppers a shift.
 - **Guilt (Ch 7):** at Aldworth, **Tam Rook** was chained to the number two furnace for a debt his grandfather took on a stud bull that died. The night the Levellers came, Tam asked Jonah to leave the yard gate unbarred. Jonah barred it on Rennick's order, then carried buckets for the masters, putting out the Levellers' fires. He doesn't know if the chained men got out. His Ch 5 speech is the public version ("Most of that was true").
+- Registered at the Registry of Sovereignty on landing: brass token no. 40,117. Told the clerk "I put out fires." Can read (Rennick taught him his letters on foundry dockets).
+- Money after Ch 9: about 4 silvers (he put 2 of his own into Moss's bribe for Peter).
 - Alias: Lord Ashmore Vell (burned; Thorne's posters, Ch 12). From Ch 13 he's growing a beard and will wear Ferris's spectacles.
 - Skill: cast Harrow-pattern vault doors at Aldworth for six years. Knows the bronze-slug pour port (see Heist).
 
@@ -19,16 +21,12 @@ Canon as it stands in the October 2026 draft. Entries marked **⚠** conflict wi
 - Wears an oversized man's linen shirt, a patched leather corset, trousers cut off below the knee, heeled boots. Keeps a knife in her boot.
 - Scent: cedar, smoke and steel. Sleeps in four places (a storage room above a sail-maker's, a boathouse hammock, a back pew of a seventh-tier chapel, plus one unnamed).
 - **Her stake (Ch 7):** a room in the merchant quarter with a lock that's hers and her name on the landlord's paper (about 20s a year, and they want a reference nobody will give her).
+- Ch 2: meets Jonah at Osric's shop (she sells Osric stolen books) and lifts at his coat. Ch 3: on Rosso's step over turpentine gin, Jonah drunkenly told her Hadrin Sul's stories, including the Jade courtesans. That's where she learned of the "eastern thing."
+- Ch 9–10: asked Jonah to meet her at the Kettle at noon the morning after the tent; waited an hour and a half; he'd gone up the hill for Jess. The alley: "You went to her… You still *chose*."
 - Has had three previous partners (oral only, "none past my teeth").
 - Status at the end of Ch 10: has cut Jonah off ("it won't happen again").
 - Ch 14: met Jess and told Jonah "I don't like her"; is going to be scrupulously fair to her anyway. Put her knife away. Counts things when nervous (buttons, hairpins, steps).
 - Ch 13: accepts Jonah's apology without forgiving him; back on the job. Fenced Thorne's ring through Pell, who has given Thorne her name. Now sleeping on Ferris's cutting table. Wants to meet Jess at Ferris's workroom.
-
-### Lina — courtesan at the Burnt Rose
-- 5'9". Dark brown skin with copper undertones, black wavy hair, heavy-lidded brown eyes. Brevish accent.
-- Tastes of clove and gin. Room 4. Keeps wigs. Reads paper-covered books.
-- **Her paper (Ch 6):** Della bought her contract off a man in Brevish port when she was 19. It's a 15-year paper; she has served 11 (so she's about 30) and has 4 left, "if I don't get sick and nobody cuts my face." She has no plan for after, and won't let Jonah buy her out ("You've got that look like you want to buy something").
-- Knows the Ch 6 session was "for somebody else" (Jess, unnamed), and in Ch 9 notes that the target has changed ("Last time it was somebody else. Somebody with money").
 
 ### Sable — Felinara (cat-blood)
 - **22.** Stated by the Khett (Ch 3, "by her teeth") and by Sable herself (Ch 5). Always describe her as petite-adult; never compare her to a child.
@@ -47,6 +45,7 @@ Canon as it stands in the October 2026 draft. Entries marked **⚠** conflict wi
 - 5'7"–5'8". Pale, with freckles on her collarbone and shoulder blades. **Blonde: pale honey shading to ash.**
 - Dark navy eyes with grey flecks. Perfume: bergamot and orris. (Cedar belongs to Mary only.)
 - Wore an emerald silk gown at the Harvest Concord Ball. Has a mother (and possibly an aunt); escorted by Captain Aldric Thorne. Mother is pushing a "Hargrieve introduction."
+- **Ch 9:** after Peter's arrest she sent for Jonah via Ferris's boy ("Please. J."). She funded Moss's bribe with 9s of the gown money (kept 2 back for Annet's wages). Waited in a cab at Tanner's Cross. Saw Mary's bite and scratches on Jonah and asked, "Is she kind to you?" ("She's honest.") Dropped him at the second trestle. "I'll owe you, and I hate owing people."
 - **Ch 6, at Ferris's:** caught selling the emerald gown (Ferris copies it; the original goes for 11s through a woman on Copper Walk; her mother paid 19s). Mutual secrets: she knows Jonah robbed the cloakroom, he knows she's broke. She hasn't told Thorne ("then I'd have had to explain the balcony"). She called her own mother "the hostess" to hide that the ball was at her house. Has a small white curved scar low on her back, left side. Maid: **Annet**, with her since she was six, paid from the gown money. Gave Jonah Hetty's address. Told him not to come to the Crescent again; neither of them believed it.
 - Ch 7: in the *Courant* society column, "in Mr. Edmund Hargrieve's box at the Lyceum… in a gown of green silk" (the copy).
 - Daughter of **Lord Corwin Ashburn**, Comptroller of the Communion Rail Authority; the ball was at her family's house. The family is quietly broke: Ferris copies her gowns and she sells the originals (her mother thinks they're at the cleaner's). Speaks Calleni.
@@ -57,7 +56,10 @@ Canon as it stands in the October 2026 draft. Entries marked **⚠** conflict wi
 - Ch 15: first intimacy with Jonah, in her father's office at the Exchange. **She leads**: "Not your hands. Not yet… I want to decide something." She guides his hand under her skirts, keeps her eyes open, comes silently. Jonah doesn't finish. Afterwards she's not sorry. She suspects her father's after-dark creditors and admits she chose not to know.
 
 ### Supporting cast
-- **Della**: runs the Burnt Rose bar. Mid-fifties, grey hair. **Bruno**: her bouncer.
+- **Osric Fell**: thin, ink-stained, one clouded eye and one sharp grey one; smells of lampblack and linseed. A former Parliament copyist who hand-copied the Articles three years ago and was dismissed for what he said afterward. Runs **Fell's Lending Library & Job Printing**, three doors from Ferris on Chandler's Row: illegal Leveller pamphlets, a lending ledger nobody signs. Wrote *On Fire and Freedom* (asking the Levellers not to burn). Prints at night. Heckles the Registry from a bench (quotes the Articles by number). Owns a copy of part of the Registry rolls, with margin notes: *Sold north.* Knows the beast-kin are sold on "forty-year employment contracts" to coal-country households. Jonah mended his press (a jammed platen screw) in Ch 2. Friction: he's a Leveller sympathiser, and the Levellers burned Aldworth.
+- **Clause**: Osric's fist-sized tortoise with a chipped shell. Bites. Sleeps in the box for capital Ms.
+- **Hadrin Sul**: Sereshi trader, past seventy, two fingers missing ("a Khett, over weights and measures"), smokes cloves in the hold. Told stories on the *Wake*, including the Jade courtesans' practice. Stayed aboard for Seresh, left his pipe behind. Advice: "Don't owe anybody. If a Khett offers you a drink, he's selling something, and it's probably you."
+- **Arno Vesk**: Rekker, Jonah's age, half a head shorter; former sergeant in the provincial levies. Works Jonah's gang at Fenwick & Sallow. Gambles, borrowed a copper and paid it back unasked. Also "put out fires" in the Reclamation. Argues with Goss four times a day.
 - **Rosso**: fat Calleni chandler and Jonah's landlord; owes Mary something.
 - **Ferris**: Calleni tailor-forger on Chandler's Row, about 60, bald, wears spectacles. Made the midnight-blue suit for 8 coppers.
 - **Goss**: warehouse foreman.
@@ -68,7 +70,8 @@ Canon as it stands in the October 2026 draft. Entries marked **⚠** conflict wi
 - **Edmund Hargrieve**: 61, red-faced, white moustache, smells of camphor. A kind, clock-obsessed man (the Pellam clock at Aldworth Market ran four minutes slow in summer). Owns a small foundry at Tamber (colliery winding gear) and offered Jonah a position. He isn't a villain.
 - **Sergeant Corley**: basement watch; bad knee; started the 2 a.m. hot-gin toddy. **Dobbs**: Corley's partner, picks his nose. A big Rekker guard (unnamed).
 - **Private Fenn**: about 19, Authority Guard, temperance (white ribbon; took the pledge at a chapel on Nether Street). Didn't drink the toddy. Terrified of beast-kin ("my mother said"). Helped Jonah turn the vault wheel under Sable's threat, then lay back down "asleep." A loose end: he saw Sable.
-- **Peter**: Ashburn footman of nine years, dismissed without a character over the cloakroom theft. They took his buttons, which belonged to the household.
+- **Peter**: Ashburn footman of nine years. He was the cloakroom attendant pulled to the champagne at the ball. Dismissed without a character; they took his buttons. **Ch 9:** arrested by the Authority guard; freed at Tanner's Cross when the clerk Moss "lost" the charge sheet (bribed by Jonah with Jess's money). The case is only *put back* to a later sitting, so it can return.
+- **Moss**: fat clerk with a cold at the Tanner's Cross magistrate's court; takes money to lose charge sheets (the Assembly papers have printed it twice).
 - **Hetty**: Peter's sister, about 20, square-built, with kitchen burns on her forearms. Lives up a ladder behind a cobbler on Furnace Lane; their mother is ill. Exchange night kitchen at 1½c a night. Took Jonah's silver (Ch 6) and told him she hoped the Crescent choked. Later Mary paid her 8s to put poppy syrup (from a Calleni apothecary on Lantern Street) in the toddy.
 - **Khaddar**: Khett, doesn't drink, Ashburn's partner. Visited the vault on the night of the heist.
 - **Rennick**: Jonah's old foundry master at Aldworth; slapped the back of his head instead of saying well done.
@@ -92,7 +95,8 @@ Canon as it stands in the October 2026 draft. Entries marked **⚠** conflict wi
 - **Distant places**: the Jade Provinces, the Burnt Coast, the Calleni Straits.
 - **The Khett in daily life:** Brander won't talk business within earshot of Khett (Ch 7, the Kettle); Mary: "Don't ever ask him why." The Corvis culvert is a known Khett night route (Ch 17).
 - **Brander's office**: the back of a cooperage on Tallow Lane. **Mary's boathouse**: the old Harbour Rowing Society house, half the roof gone, a racing shell named GLORIA hanging from the beams.
-- **Places in town**: the Burnt Rose (red lamp, two streets east of Bent Street), the Kettle (gin house, three streets south), the Sow's Ear, the Ashburn Estate (where the ball is held), the Greystone (prison; five-year minimum for impersonating a lord), the Meridian Exchange (heist target).
+- **The Registry of Sovereignty**: the first building off the quay, a former customs house with ALL WHO ENTER ARE SOVEREIGN in gold over the door. Newcomers sign the Articles and get a numbered brass token (sunburst on one side). A separate door for BEAST-KIN REGISTRATION, where beast-kin get an ink stamp on the inner forearm (legally "a registration mark," not a brand: Article IV §2).
+- **Places in town**: Fell's press (Chandler's Row), Tanner's Cross magistrate's court (over a chandlery), the Kettle (gin house, three streets south), the Sow's Ear, the Ashburn Estate (where the ball is held), the Greystone (prison; five-year minimum for impersonating a lord), the Meridian Exchange (heist target).
 - **Oaths** (no real-world religion): *hells*, *damned*, *saints* / *saints and furnaces*, *every saint in the calendar*, *Liberty's tits* (Lowers and Leveller slang).
 - **Units**: imperial only (feet, yards, inches, pounds). No metric.
 - The ocean Jonah crossed is still unnamed. Name it if it's ever needed; never use "Atlantic."
@@ -105,13 +109,13 @@ Canon as it stands in the October 2026 draft. Entries marked **⚠** conflict wi
 - Ball haul: about 40s in goods; Mary fences it and Jonah nets 22s after her cut, which leaves 7s after buying Sable.
 
 ## Timeline (draft)
-- Day 1: landfall; Lina (Ch 1–2).
+- Day 1: Hadrin's last night aboard; landfall; the Registry; Osric; the press mended; Mary at the shop; the room at Rosso's (Ch 1–2).
 - Day 2: starts at the warehouse.
 - Night 3: Mary tells him about the Underbelly. Night 4: he visits it and has until the end of the week to pay.
 - Day 4: (originally met Brander; now first met in Ch 7, at the Kettle).
 - About 3 nights later: the ball. That same night: buys Sable (Ch 4–5).
 - About a week in: the storm job and the tent (Ch 8).
-- Next morning: Lina as substitute (Ch 9). Noon: Mary talks to Sable through the door while Jonah sleeps. That evening: the Kettle briefing and the alley (Ch 10).
+- Next morning: the walk back; Mary sets noon at the Kettle; Jess's note; Tanner's Cross; Peter freed; Mary waits, then asks Sable through the door (Ch 9). That evening: the Kettle briefing and the alley (Ch 10).
 - 3 days later: Sable's heat, Day 1 (Ch 11). Next afternoon: Day 2.
 - About 4 days after the heat breaks: posters go up; Jess visits Bent Street; the boathouse that night (Ch 12–13). Next day: the cooperage meeting (Ch 13).
 
@@ -131,6 +135,8 @@ Canon as it stands in the October 2026 draft. Entries marked **⚠** conflict wi
 - **Shares were reduced to match the partial haul; exact figures are still to be settled.** Originally: Jonah 4,000s; Sable 1,000s plus desk finds; Mary raised (amount unstated); Brander's share unstated. The ledger goes to Jess.
 
 ## Restructure (Dec 2026)
-- The old Ch 2 "Round Two" moved into the new **Ch 6 "Pins"** (two days after the ball, paid with ball money).
 - New **Ch 7 "Bent Street"** covers about days 9–14. The storm job is about day 14, so "two weeks" in the tent.
 - Ch 8–17 are the old Ch 6–15. Ashburn told a clerk at the inspection (Ch 15) he'd be in late on the 11th with "a gentleman who wants to see the strongroom".
+
+## Lina removed (Dec 2026)
+Lina, Della, Bruno and the Burnt Rose are gone from the book. Ch 2 is now "The Press" (Osric). Ch 9 is now "The Hill": Jonah's failure is choosing Jess's errand over Mary the morning after the tent. The throat-play thread now comes from Hadrin Sul's stories, told to Mary on Rosso's step. There are no courtesans on the page; Sable's mother's training is slavery backstory only. New men: Osric, Hadrin, Arno, Moss.

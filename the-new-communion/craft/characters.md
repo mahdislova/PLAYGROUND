@@ -9,7 +9,7 @@ Each point-of-view character has habitual priorities, a typical misreading, and 
 ### Jonah
 - **Notices first:** how things are made and where they'll fail (hinges, casting bubbles, load), people's hands and what work made them, how much he can carry and how far.
 - **Misreads:** women's anger as being about what he *did*, when it's about not being *seen* (the alley with Mary). He also assumes being useful earns forgiveness.
-- **Won't look at:** that he likes being the rescuer, and that he likes control. Both are in the text (the cage, the irrumatio, the Lina substitution) and he hasn't admitted either.
+- **Won't look at:** that he likes being the rescuer, and that he likes control. Both are in the text (the cage, the irrumatio, choosing the hill over Mary in Ch 9) and he hasn't admitted either.
 - **Changing:** with money and enemies, his eye is starting to price rooms the way Mary's does. Let that creep in, and let it bother him.
 
 ### Mary
@@ -59,5 +59,13 @@ The study's strongest structural lesson (Ch 12 against Ch 43): bring a character
 | Jonah buys Sable from a cage (Ch 3/5) | Tamber, where Jonah must play her owner, or faces Ysolde's cage | Whether "I don't keep people" survives having to pretend |
 | Jess on the balcony: "You should leave" (Ch 4) | Jess has to warn him again, or he has to warn her | Who protects whom has flipped |
 | Jonah grabs Mary's wrist on the docks (Ch 1) | Mary's hand in somebody else's coat, with Jonah watching, or Jonah letting her take | Trust and partnership |
-| Lina dressed as Mary (Ch 9) | Someone offers to stand in for someone else again | Whether Jonah will use a substitute now |
+| Jonah chooses Jess's errand over Mary (Ch 9) | Two women need him in two places again | Whether he tells both and chooses in the open this time |
 | Sable spares Fenn (Ch 16) | Fenn turns up again, as witness or ally | The cost or reward of mercy |
+
+## The men
+
+Jonah needs men who aren't just obstacles or bosses:
+- **Osric Fell**: mentor and conscience. Teaches him the city and the law. Friction: a Leveller sympathiser. *Doctrine:* a law nobody enforces is decoration. *Need:* to be proved right about the Articles. *Attachment:* his press, and maybe Jonah.
+- **Arno Vesk**: a friend on the docks, with ordinary friendship and banter, and the same Reclamation guilt ("put out fires"). Possible later role: crew muscle, or the man Thorne leans on.
+- **Hadrin Sul**: gone after Ch 1, but his stories and his advice keep coming back.
+- **Ferris, Brander, Peter, Fenn, Hargrieve**: already in place.

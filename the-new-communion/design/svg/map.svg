@@ -927,14 +927,14 @@
 <text x="1560" y="910" text-anchor="middle" font-family="EB Garamond" font-size="28" font-weight="400" letter-spacing="0" font-style="italic" fill="none" stroke="#eadcbc" stroke-width="7" stroke-linejoin="round">Mercer Steps</text>
 <text x="1560" y="910" text-anchor="middle" font-family="EB Garamond" font-size="28" font-weight="400" letter-spacing="0" font-style="italic" fill="#3b2a1a">Mercer Steps</text>
 <circle cx="740" cy="980" r="8" fill="#a8322a" stroke="#3b2a1a" stroke-width="2.5"/>
-<text x="740" y="960" text-anchor="middle" font-family="EB Garamond" font-size="28" font-weight="400" letter-spacing="0" font-style="italic" fill="none" stroke="#eadcbc" stroke-width="7" stroke-linejoin="round">Chandler's Row</text>
-<text x="740" y="960" text-anchor="middle" font-family="EB Garamond" font-size="28" font-weight="400" letter-spacing="0" font-style="italic" fill="#3b2a1a">Chandler's Row</text>
+<text x="740" y="960" text-anchor="middle" font-family="EB Garamond" font-size="28" font-weight="400" letter-spacing="0" font-style="italic" fill="none" stroke="#eadcbc" stroke-width="7" stroke-linejoin="round">Chandler's Row · Fell's Press</text>
+<text x="740" y="960" text-anchor="middle" font-family="EB Garamond" font-size="28" font-weight="400" letter-spacing="0" font-style="italic" fill="#3b2a1a">Chandler's Row · Fell's Press</text>
 <circle cx="880" cy="1070" r="8" fill="#a8322a" stroke="#3b2a1a" stroke-width="2.5"/>
 <text x="866" y="1076" text-anchor="end" font-family="EB Garamond" font-size="28" font-weight="400" letter-spacing="0" font-style="italic" fill="none" stroke="#eadcbc" stroke-width="7" stroke-linejoin="round">Bent Street</text>
 <text x="866" y="1076" text-anchor="end" font-family="EB Garamond" font-size="28" font-weight="400" letter-spacing="0" font-style="italic" fill="#3b2a1a">Bent Street</text>
-<path d="M980 1064 C 989 1074, 990 1082, 986 1088 C 983 1092, 977 1092, 974 1088 C 970 1082, 971 1074, 980 1064 Z" fill="#a8322a" stroke="#3b2a1a" stroke-width="2"/>
-<text x="994" y="1086" text-anchor="start" font-family="EB Garamond" font-size="28" font-weight="400" letter-spacing="0" font-style="italic" fill="none" stroke="#eadcbc" stroke-width="7" stroke-linejoin="round">The Burnt Rose</text>
-<text x="994" y="1086" text-anchor="start" font-family="EB Garamond" font-size="28" font-weight="400" letter-spacing="0" font-style="italic" fill="#3b2a1a">The Burnt Rose</text>
+<rect x="899" y="1232" width="52" height="36" fill="#d9c49a" stroke="#3b2a1a" stroke-width="4"/><path d="M895 1232 L925 1210 L955 1232 Z" fill="#3b2a1a"/>
+<text x="1015" y="1306" text-anchor="end" font-family="EB Garamond" font-size="28" font-weight="400" letter-spacing="0" font-style="italic" fill="none" stroke="#eadcbc" stroke-width="7" stroke-linejoin="round">Registry of Sovereignty</text>
+<text x="1015" y="1306" text-anchor="end" font-family="EB Garamond" font-size="28" font-weight="400" letter-spacing="0" font-style="italic" fill="#3b2a1a">Registry of Sovereignty</text>
 <circle cx="900" cy="1180" r="8" fill="#a8322a" stroke="#3b2a1a" stroke-width="2.5"/>
 <text x="886" y="1188" text-anchor="end" font-family="EB Garamond" font-size="28" font-weight="400" letter-spacing="0" font-style="italic" fill="none" stroke="#eadcbc" stroke-width="7" stroke-linejoin="round">The Kettle</text>
 <text x="886" y="1188" text-anchor="end" font-family="EB Garamond" font-size="28" font-weight="400" letter-spacing="0" font-style="italic" fill="#3b2a1a">The Kettle</text>

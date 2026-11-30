@@ -4,6 +4,8 @@ Three days in Veranesse and Jonah had already learned the city’s essential geo
 
 Mary found him work on the second morning — hauling crates at the Fenwick & Sallow warehouse on the inner docks, twelve hours a day, four coppers per shift. Backbreaking, mind-numbing, honest labor. The kind of work that turned your hands into leather and your thoughts into white noise. He’d done worse. The foreman was a one-eyed Rekker named Goss who didn’t give a shit where you came from as long as you could lift eighty pounds without complaining. Jonah could lift eighty pounds in his sleep.
 
+He worked the same gang as a Rekker called Arno Vesk, who was about his age and half a head shorter and had been a sergeant in the provincial levies until the Reclamation made the provincial levies a thing nobody admitted to. Arno talked through the whole shift about horses he'd bet on and women he'd nearly married and a dog he'd had as a boy. He lost the first two days' wages at dice in the warehouse yard and borrowed a copper off Jonah for supper on the second night and paid it back on the third without being asked, which Jonah decided was the most important thing he knew about him. On the third day, hauling a crate of Brevish crockery between them, Arno asked what Jonah had been in the Reclamation, and Jonah said a man who put out fires, and Arno laughed and said so had he, and they didn't talk about it again.
+
 By the end of day three, he had his nine coppers back plus change. Rent paid. Food — if you could call dockside stew food — in his gut. A routine forming. Wake, work, eat, sleep. The bones of a life.
 
 But Veranesse had other bones. Older ones. Darker.
@@ -20,7 +22,7 @@ Mary told him about the Underbelly on the third night, sitting on the steps of t
 
 “Felinara. Lupara. The beast-kin.” She said it the way you’d say *cockroaches* — not with hatred, but with the resigned familiarity of someone who’d grown up in a world where the distinction between person and property was drawn along species lines. “Cat-bloods, dog-bloods. The old continent used them as labor stock for centuries. Field work, mining, dock hauling. Bred them for it. Big ones for heavy lifting, small ones for tight spaces. The Communion says they’re free now.” She laughed, short and bitter. “Free to do what? No one hires them. Can’t own property. Can’t enter the Crescent. So they end up back in the markets, sold under the table to anyone with coin and a use for something that doesn’t complain.”
 
-Jonah stared at the bottle in his hand. The gin tasted worse with context.
+Jonah stared at the bottle in his hand. Osric had said the same thing with longer words and a law number. The gin tasted worse with context.
 
 “Where’s the entrance?”
 
@@ -35,6 +37,8 @@ Mary looked at him sideways. Those green glass-bottle eyes, calculating.
 “What look?”
 
 “The one that means you’re about to do something stupid and expensive.” She sighed and took the bottle back. “Storm drain behind the old tannery on Corvis Street. Iron grate, usually unlocked after dark. Follow the left channel until you hit the lanterns. Don’t touch anything, don’t stare at anyone, and for fuck’s sake, don’t start a fight. The Khett don’t play by Communion rules down there.”
+
+They finished the bottle on the step. Somewhere near the bottom of it he told her about Hadrin Sul and the hold and the old man's stories, more of them than he'd meant to, including the one about the Jade courtesans. Mary listened with her chin on her knees and didn't laugh, which surprised him. In the morning he couldn't remember exactly what he'd said, and she didn't mention it.
 
 He went the next night.
 

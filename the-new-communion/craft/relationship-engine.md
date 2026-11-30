@@ -15,14 +15,13 @@ Every relationship moves through the same four beats, at a different speed for e
 3. **The act of seeing.** He does one concrete thing that costs him and that only someone who saw her would do. *(No speeches. An act.)*
 4. **The opening.** She lets him in further, in a way specific to her: a confession, a touch, a choice.
 
-Then the engine repeats one level deeper. The most important part: **he has to fail once** (Ch 9, the Lina substitution) so that the next time he sees her, it matters more.
+Then the engine repeats one level deeper. The most important part: **he has to fail once** (Ch 9, choosing the hill over Mary) so that the next time he sees her, it matters more.
 
 | | Wound | Her misread of him | Seen so far | The next act of seeing (to write) | Her tell |
 |---|---|---|---|---|---|
 | **Mary** | Unseen. Useful but never *wanted* ("like I'm furniture") | He'll take what she gives and go elsewhere (and in Ch 9 he did) | Ch 13 apology, owned plainly | He chooses *her* plan over his own instinct in front of the crew. Then he gives her the room with the lock, with **her name** on the lease and not his | Counts things; goes red to the ears; "shut up" when she has no answer |
 | **Sable** | Owned. Bred to want, handled without choosing | Every man is working toward owning her | Freed her; the unlatched door (Ch 7); sobered up before the heat (Ch 11) | At Tamber he has to *play* her owner. He refuses one public act of ownership even though it risks the cover | Ears and tail; purring she can't control; eats when frightened |
 | **Jess** | Priced. "For sale since I was eighteen" | Everyone wants her father, or her marriage value | Held the lamp and looked at the floor (Ch 6); let her lead in the office (Ch 15) | When the ledger could save or destroy her family, he gives *her* the choice and doesn't make it for her | Her neck flushes; she smooths a glove; the silence trick |
-| **Lina** | Papered. Four years left on a contract | Every man wants to buy something, including her | Ch 6: he asked "and then what?" | He *doesn't* buy her paper. Instead he helps her make the money herself, so she frees herself (her terms) | Reads paper-covered books; asks for the heel of the loaf |
 
 **Rule:** the act of seeing has to **cost** Jonah something: money, the cover, his pride, or a plan he wanted. If it's free, it's just flattery.
 
@@ -40,11 +39,10 @@ It's a mirror of Hargrieve's "private household," which *buys* people. Nobody in
 | **Mary** | The plan; fencing; who owes whom; the Lowers' map in her head | The room with the lock; to be *wanted*, not just needed | Jess: class, and jealousy she won't name |
 | **Sable** | Getting in: climbing, vents, scent, reading people by smell | Her mother, Ysolde | Impatience; she'll go alone if they're slow |
 | **Jess** | The Crescent: access, manners, ledgers, what the rich say over fish | To decide her own life; and, she finds out, to make the ledger *mean* something | Mary; her own family; she's never had to share |
-| **Lina** | The Rose: every man's secret, said in bed ("the girls all talk") | Her paper paid off by her own hand | Nobody's sure if she's crew or a friend of the crew, including her |
 | *Around them* | Ferris (disguise), Hetty (inside the Exchange), Brander (money and boats, never Khett), Fenn (a guard who owes Sable) | | |
 
 **Team rules** (from *Prestige*, adapted):
-- **The women matter to each other, not just to Jonah.** Each pair gets at least one scene *without him*. *(Done: Mary and Sable at the boathouse; Mary and Jess at Ferris's. To come: Jess and Lina; Sable and Lina; Sable and Jess.)*
+- **The women matter to each other, not just to Jonah.** Each pair gets at least one scene *without him*. *(Done: Mary and Sable at the boathouse; Mary and Jess at Ferris's. To come: Sable and Jess.)*
 - **Plans get built out loud, as a crew.** Everyone contributes the thing only she can do (Ch 13 is the model).
 - **Jonah is the centre, not the boss.** Mary plans; he decides when it's a matter of conscience.
 - **Rivalry, not cattiness.** They compete over being *useful* and over being *seen*, never by tearing each other down to him.
@@ -67,13 +65,13 @@ Not every chapter needs one, and quiet chapters earn the big ones. But a reader 
 
 | Ch | Payoff | Strength |
 |---|---|---|
-| 2 | Heat (Lina) | ●●● |
+| 2 | Competence + world (mending Osric's press; the city explained) | ●● |
 | 4 | Competence + win (the ball, Jess spots him) | ●●● |
 | 5 | Win (Sable freed) | ●● |
-| 6 | Seen (Jess, the lamp) + heat as reward (Lina) | ●●● |
+| 6 | Seen (Jess, the lamp) + reveal (the Registry rolls: *Sold north*) | ●●● |
 | 7 | *Quiet* (the unlatched door, a small seen beat) | ● |
 | 8 | Heat (Mary) | ●●● |
-| 9 | *Anti-reward*: Jonah fails | (on purpose) |
+| 9 | *Anti-reward*: Jonah fails (the hill), though Peter walks free | (on purpose) |
 | 10 | *Fallout* | — |
 | 11 | Heat + seen (Sable chooses) | ●●● |
 | 12 | Reveal (Jess's deal) | ●● |
@@ -91,10 +89,8 @@ Not every chapter needs one, and quiet chapters earn the big ones. But a reader 
 |---|---|---|
 | **The Open Gate founded** | Team + win | Heist money and a rented house. Everyone picks a room. Mary's has a lock with her name on the lease. Early in Act IV, as a breather before Tamber |
 | **Mary, the payoff** | Heat + seen | Shared control: neither leads. Comes *after* he chooses her plan in front of the crew. The book's biggest emotional reward |
-| **Jess meets Lina** | Team + reveal | The two most-sold women. Lina has had Crescent men in her bed, and Jess's father's creditors among them |
 | **Jonah refuses to "own" Sable at Tamber** | Seen + justice | It costs the cover; Sable's response is the reward |
 | **Ysolde** | Reveal + anti-reward | She may not want rescuing. The engine fails on purpose; Sable has to *see* her mother |
-| **Lina pays her own paper** | Win + justice | With money she made through the crew, on her terms |
 | **Jess decides the ledger** | Seen + reveal | Jonah gives her the choice. What she chooses is the Act V turn |
 | **Thorne loses something he owns** | Justice | Readers have wanted this since the poster |
 
@@ -108,3 +104,9 @@ When drafting, ask:
 - Is anyone *competent* on the page?
 - How long has it been since the last payoff? If three chapters, this one pays.
 - Does the act of seeing cost Jonah something?
+
+
+## The men around the crew
+- **Osric's press** is the crew's voice: when the ledger comes out, it's the press that can make it public.
+- **Arno** is Jonah's friend outside the women. Give him at least one scene per act, and one where he needs Jonah.
+- **Peter and Hetty**: Peter's case was only *put back*, so it can come back. Hetty has reasons to join.

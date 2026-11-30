@@ -197,7 +197,7 @@ They looked at each other. The orchestra drifted through the glass doors behind 
 
 She was close enough that he could smell her perfume — not the heavy floral assault most of the women inside were wearing, but something lighter, sharper. Bergamot and orris and something warm underneath, like skin that had been in the sun. Close enough that he could see the faint pulse in her throat, just above the collarbone, and the way her chest rose and fell with each breath, the emerald silk shifting over her breasts like water disturbed by a stone beneath the surface.
 
-He wanted to touch her. The wanting was so immediate and so specific that it startled him — not the generalized hunger he’d taken to Lina, not the animal need of three months at sea, but something pointed. He wanted to put his thumb on that pulse point in her throat and feel her heartbeat. He wanted to know if her skin was as warm as it looked.
+He wanted to touch her. The wanting was so immediate and so specific that it startled him — not the animal need of three months at sea, but something pointed. He wanted to put his thumb on that pulse point in her throat and feel her heartbeat. He wanted to know if her skin was as warm as it looked.
 
 He didn’t move. Couldn’t. There was a wall between them — not physical, not even social, but something more fundamental. She was looking at him from the other side of a distance that had nothing to do with the three feet of balcony stone between them and everything to do with the thousand invisible gradients of birth and money and name that separated a man who hauled crates from a woman who wore diamonds. He could feel it like a change in air pressure. She could too. He saw it in the way her fingers tightened fractionally on the champagne glass, the way her weight shifted backward by half an inch — not retreating, not exactly, but *holding position*. Maintaining the line.
 
@@ -263,6 +263,6 @@ He loosened the cravat as he walked. Unbuttoned the top of the shirt. The night 
 
 *Jessamine.*
 
-He said it once, under his breath, to nobody. Tasted it the way Lina had tasted his name. Then he put it away, in the same locked compartment where he kept every other thing he wanted and couldn’t have, and walked faster toward Bent Street, where Mary would be waiting with the gin and the questions and the math of turning stolen silver into a girl in an iron cage who needed saving more than he needed whatever had just happened on that balcony.
+He said it once, under his breath, to nobody. Tasted it the way Mary had tasted his on the docks. Then he put it away, in the same locked compartment where he kept every other thing he wanted and couldn’t have, and walked faster toward Bent Street, where Mary would be waiting with the gin and the questions and the math of turning stolen silver into a girl in an iron cage who needed saving more than he needed whatever had just happened on that balcony.
 
 His boots hit the cobblestones in a hard, fast rhythm — *tak-tak-tak-tak* — and the city swallowed the sound the way it swallowed everything.

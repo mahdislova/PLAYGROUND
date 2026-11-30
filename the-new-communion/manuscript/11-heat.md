@@ -38,7 +38,7 @@ The room was dark except for moonlight through the cracked window — cold blue-
 
 He didn’t answer. The arm across his face was doing important work — blocking the moonlight, blocking Sable’s gaze, blocking the world in general from seeing whatever was on his face right now.
 
-“It’s about the angry one,” Sable confirmed. “And the noble. And the woman at the brothel. All three of them. You’re drinking because you’ve made a mess with every woman you’ve touched since you got here and you don’t know how to fix any of it and your solution is to poison yourself with dock gin until the problem goes away.” A pause. “The problem won’t go away. It’ll just have a headache tomorrow.”
+“It’s about the angry one,” Sable confirmed. “And the noble. Both of them. You’re drinking because you’ve made a mess with every woman you’ve touched since you got here and you don’t know how to fix any of it and your solution is to poison yourself with dock gin until the problem goes away.” A pause. “The problem won’t go away. It’ll just have a headache tomorrow.”
 
 “Sable.”
 
@@ -88,7 +88,7 @@ Jonah blinked. The spinning ceiling paused. “You’re —”
 
 Her voice broke. Not tears. Something more structural. A load-bearing wall giving way.
 
-“I want you to use me,” she whispered. “Roughly. The way you used the woman at the brothel. I could *smell* it on you when you came home — the sex, the aggression, the — you were *rough* with her, weren’t you? I could smell the — on your hands, the —” Her nostrils flared. Her pupils blew wide. “I want that. I’ve never had it. I’ve been *touched* — the traders, the handlers, they touch you when they — to check your teeth, your —” She shuddered. A full-body tremor. “But nobody’s ever — I’ve never been with anyone the way I *want* to be with someone. It’s always been hands on me that I didn’t choose.”
+“I want you to use me,” she whispered. “Roughly. Not careful. You came back from that forest smelling of her and of *holding back* — all that holding back, I can smell it on your hands, it’s been coming off you for days —” Her nostrils flared. Her pupils blew wide. “I want that. I’ve never had it. I’ve been *touched* — the traders, the handlers, they touch you when they — to check your teeth, your —” She shuddered. A full-body tremor. “But nobody’s ever — I’ve never been with anyone the way I *want* to be with someone. It’s always been hands on me that I didn’t choose.”
 
 She looked at him with those amber eyes that were wet and blazing.
 
@@ -114,7 +114,7 @@ She smelled different. He couldn’t have articulated it if asked — his human 
 
 “If we do this,” he said, “and you want to stop — at any point —”
 
-“I tap twice. I heard you tell Lina.” A flicker of the old sarcasm. The ghost of the brat he knew. “The walls in this building are *very* thin, Jonah. I’ve heard a lot of things.”
+“I tap twice. Mary told me about that too, through the door. She told me a great deal.” A flicker of the old sarcasm. The ghost of the brat he knew. “And the walls in this building are *very* thin, Jonah. I’ve heard a lot of things.”
 
 “You’ve been —”
 
@@ -154,7 +154,7 @@ Petite. Not fragile — hers was a grown woman’s body, wire and sinew, lean mu
 
 Her tail unwound from her wrist and swayed behind her — slow, sinuous, the kind of movement she couldn’t fake.
 
-“Don’t be gentle,” she said. Her voice was shaking, but the words were steel. “I know you can be gentle. I’ve seen it. I don’t want gentle. I want —” Her pupils were fully dilated now, round as coins, the amber almost swallowed by black. “I want what you gave *her*. Lina. I want to feel like someone *wants* me, not like someone’s being careful with me.”
+“Don’t be gentle,” she said. Her voice was shaking, but the words were steel. “I know you can be gentle. I’ve seen it. I don’t want gentle. I want —” Her pupils were fully dilated now, round as coins, the amber almost swallowed by black. “I want what you didn’t give *her*. In the tent. You held back. I want to feel like someone *wants* me, not like someone’s being careful with me.”
 
 “You’re sure.”
 
@@ -180,7 +180,7 @@ He settled onto her. Not his full weight — he’d crush her — but enough tha
 
 He undid his trousers. She reached down and helped — her small clawed fingers working the buttons with surprising dexterity, pulling the fabric aside, and her hand closed around him, those curved nails pressing lightly against the shaft — a threat and a caress simultaneously — and she stroked him once, base to tip, her grip tight, her thumb smearing the wetness at the tip, and a sound came out of him that was embarrassing and involuntary and he didn’t care.
 
-“Big,” she murmured. Not a compliment. An observation. The same tone Lina had used. But where Lina’s assessment had been professional, Sable’s was — nervous. Calculating. Her amber eyes flicked down, measuring, and he felt her thighs tighten around him, her body tensing with the instinctive caution of a small creature confronting something larger than expected.
+“Big,” she murmured. Not a compliment. An observation. A nervous one. Calculating. Her amber eyes flicked down, measuring, and he felt her thighs tighten around him, her body tensing with the instinctive caution of a small creature confronting something larger than expected.
 
 “We can go slow —”
 
@@ -188,7 +188,7 @@ He undid his trousers. She reached down and helped — her small clawed fingers 
 
 He pushed in.
 
-Her whole body arched off the mattress. Her mouth opened in a silent scream — no sound, just air, her lungs emptying — and her claws sank into his back, all ten points, and she was *tight* — tighter than Mary, tighter than Lina, an almost painful grip that clenched and released in rhythmic waves that were involuntary, muscular, her body’s heat-cycle response to being filled.
+Her whole body arched off the mattress. Her mouth opened in a silent scream — no sound, just air, her lungs emptying — and her claws sank into his back, all ten points, and she was *tight* — tighter than Mary, an almost painful grip that clenched and released in rhythmic waves that were involuntary, muscular, her body’s heat-cycle response to being filled.
 
 “*Ah — AH —*” Sound coming back now, sharp, staccato. “*F-fuck — oh fuck — that’s —*”
 
@@ -232,7 +232,7 @@ Stunned. Like someone who’d been given something they’d stopped believing ex
 
 She pulled him down and kissed him — softer than before, the ferocity banked, replaced by something warm and slow and almost tender — and he tasted apples and copper and the sweet musk of her heat and the salt of his own blood on her lips.
 
-Outside, the slaughterhouse was silent. The gaslights hissed. The moon had moved past the window, leaving the room in warm darkness, and somewhere down on the waterfront the squeeze-box at the Burnt Rose started up again, wheezing its drunk waltz into the night air.
+Outside, the slaughterhouse was silent. The gaslights hissed. The moon had moved past the window, leaving the room in warm darkness, and somewhere down on the waterfront a squeeze-box started up again, wheezing its drunk waltz into the night air.
 
 Sable nestled against his chest. Her ear pressed flat over his heart, listening to it slow. Her purring matched its rhythm — beat for beat, thrum for thrum — as if her body was tuning itself to his.
 
@@ -273,11 +273,11 @@ Jonah rubbed his face. His back was on fire — her claws had left a roadmap of 
 
 “Sable —”
 
-“She tried to do the throat thing. The eastern technique. She couldn’t. She gagged and felt humiliated and you went to Lina because Lina can take it and Mary can’t, and Mary found out and now she hates you.” She bit the apple. *Crunch.* Matter of fact. Like she was reading weather. “The walls are thin. I told you.”
+“She tried to do the throat thing. The eastern technique. She couldn’t. She gagged and felt humiliated, and the next morning you went up the hill to the flower one instead of to her, and now she hates you.” She bit the apple. *Crunch.* Matter of fact. Like she was reading weather. “She talks to me through the door. I told you.”
 
 “You heard —”
 
-“Everything. Every conversation, every argument, every time she sat on the steps outside deciding whether to knock. I hear *everything* that happens near this room, Jonah. These —” She flicked one copper ear. ” — aren’t decorative. And what I can’t hear, I smell. You came back from that forest smelling of her and of not finishing. You came back from Lina’s smelling of a wig and rosewater and a fight you’d had with yourself.” A pause. The tail stopped swaying. “And Mary told me the rest. Through the door, at noon, while you slept. She needed someone to be angry at you with.”
+“Everything. Every conversation, every argument, every time she sat on the steps outside deciding whether to knock. I hear *everything* that happens near this room, Jonah. These —” She flicked one copper ear. ” — aren’t decorative. And what I can’t hear, I smell. You came back from that forest smelling of her and of not finishing. You came back from the hill smelling of bergamot and a courthouse and a fight you’d had with yourself.” A pause. The tail stopped swaying. “And Mary told me the rest. Through the door, the day you went up the hill. She needed someone to be angry at you with.”
 
 He stared at the ceiling. The plaster crack that looked like a coastline. His old friend.
 
@@ -285,7 +285,7 @@ He stared at the ceiling. The plaster crack that looked like a coastline. His ol
 
 Sable set the apple core on the floor. Licked her fingers — a quick, feline motion, her tongue darting between each fingertip. She turned to face him fully, those enormous amber eyes catching the afternoon light and throwing it back in coins of liquid gold.
 
-“Because you don’t have to pay Lina to dress up like someone else anymore.” Her voice was steady. Controlled. But he could see the flush building across her cheekbones — darker, spreading, the tabby marks disappearing into it. “I can do what she does. Better.”
+“Because you don’t have to lie awake over an old man’s story anymore.” Her voice was steady. Controlled. But he could see the flush building across her cheekbones — darker, spreading, the tabby marks disappearing into it. “I can do what those women did. Better.”
 
 “Sable, you don’t have to —”
 
@@ -297,7 +297,7 @@ She stopped between his legs. Knelt. Looked up at him with those slit-pupil eyes
 
 “Your mother taught you —”
 
-“The Scorpion.” She said it like a title. A proper noun. “It’s a throat technique. The eastern method you like — the *irrumatio* — it goes deep, but the woman’s throat fights it. The gag reflex. The tightness. Even Lina — she’s good, but she’s managing the reflex, not eliminating it. She’s fighting her own body to let you in.”
+“The Scorpion.” She said it like a title. A proper noun. “It’s a throat technique. The eastern method you like — the *irrumatio* — it goes deep, but the woman’s throat fights it. The gag reflex. The tightness. Mary tried, and her body fought her. Even the courtesans in your old man’s story — they’re managing the reflex, not getting rid of it. Fighting their own bodies to let you in.”
 
 “And the Scorpion?”
 
@@ -311,7 +311,7 @@ Sable’s tail curled slowly behind her. Her pupils dilated another fraction. Th
 
 She looked up at him. The flush was full now — her cheeks, her neck, her chest, the small pale breasts with their dusky nipples visibly stiffened. The musk of her heat rolled off her in waves that made his head swim. Her pupils were nearly round, the amber reduced to a thin ring of fire around black pools.
 
-“I’m not Mary,” she said softly. “I’m not going to gag and cry and feel humiliated. And I’m not Lina wearing someone else’s hair. I’m *me*. And I can take everything you have.”
+“I’m not Mary,” she said softly. “I’m not going to gag and cry and feel humiliated. And I’m not a story an old man told in the dark. I’m *me*. And I can take everything you have.”
 
 Jonah’s cock was so hard it was pulsing visibly, each heartbeat sending a throb through the shaft that Sable’s eyes tracked with the focused precision of a predator watching prey.
 
@@ -335,7 +335,7 @@ The first two inches were familiar — the wet heat of a mouth, the pressure of 
 
 Then he hit the back of her throat and everything changed.
 
-Instead of tightening — instead of the clench and fight and *GHHK* that he’d felt with Lina and Mary — her throat *opened*. The muscles dilated in a wave, a rippling expansion that pulled him deeper, and the sensation was — his brain short-circuited trying to categorize it. Not just heat. Not just pressure. A *pull*. An active, muscular suction that drew his cock downward — from his perspective — into a channel that was tighter than anything he’d ever felt but *welcoming*, the muscles working with him instead of against him, and he slid deeper — four inches, five, six — until his entire shaft was buried in her throat and his balls pressed against the bridge of her upside-down nose and he could *see* it —
+Instead of tightening — instead of the clench and fight and *GHHK* that he’d felt with Mary — her throat *opened*. The muscles dilated in a wave, a rippling expansion that pulled him deeper, and the sensation was — his brain short-circuited trying to categorize it. Not just heat. Not just pressure. A *pull*. An active, muscular suction that drew his cock downward — from his perspective — into a channel that was tighter than anything he’d ever felt but *welcoming*, the muscles working with him instead of against him, and he slid deeper — four inches, five, six — until his entire shaft was buried in her throat and his balls pressed against the bridge of her upside-down nose and he could *see* it —
 
 The bulge. In her throat. The shape of his cock, visible through the pale skin of her neck, a distension that moved as he moved, and the sight of it — the visual evidence of how deep he was, the physical proof of her body accommodating him — made something snap in his brain.
 
@@ -349,7 +349,7 @@ He grabbed her. Lost it. Every thread of restraint, every careful modulation, ev
 
 Not slow. Not careful. Not measured.
 
-He fucked her throat with the accumulated fury of every frustrated, denied, complicated, shame-soaked moment since he’d stepped off the *Harren’s Wake*. Deep, brutal strokes that pushed the bulge in her throat down toward her chest and pulled it back, and the sounds were inhuman — wet, guttural, a churning *GLRK, GLRK, GLRK* that was louder and wetter and more obscene than anything he’d produced with Lina because this was *deeper*, this was past where human anatomy allowed, this was the full length of him disappearing into a throat that was built — *bred* — for this.
+He fucked her throat with the accumulated fury of every frustrated, denied, complicated, shame-soaked moment since he’d stepped off the *Harren’s Wake*. Deep, brutal strokes that pushed the bulge in her throat down toward her chest and pulled it back, and the sounds were inhuman — wet, guttural, a churning *GLRK, GLRK, GLRK* that was louder and wetter and more obscene than anything he’d known was possible because this was *deeper*, this was past where human anatomy allowed, this was the full length of him disappearing into a throat that was built — *bred* — for this.
 
 Her legs tightened around his head. The scorpion lock — her thighs crushing his ears, her ankles crossed at his nape, pulling him deeper with every thrust. He couldn’t pull out even if he wanted to. She had him. Her heels dug into the base of his skull, her calves flexed against his jaw, and every time he drove in deep, her legs *pulled*, adding force, driving him that last impossible inch until his pelvis slammed against her face with a wet *SMACK* and her throat bulged and her purring vibrated through every inch of buried cock.
 
@@ -369,7 +369,7 @@ Not a reflex. A *technique*. A deliberate, rhythmic, rolling contraction of her 
 
 He came.
 
-Not like the other times. Not like Lina, not like Mary, not like any woman or any hand or any desperate fantasy from the crossing. This was different in *kind* — a full-body seizure that started in his balls and rolled up his spine and out through every extremity simultaneously, his hands locking on her throat, his hips stuttering, his vision whiting out completely as he pulsed — once, twice, three times, four, five — each one a convulsion that emptied him deeper into her throat than he’d known was possible, and she swallowed every pulse, her throat working around him in perfect synchronization, the muscles contracting with each spurt, pulling it down, taking it, *draining* him —
+Not like the other times. Not like Mary, not like any woman or any hand or any desperate fantasy from the crossing. This was different in *kind* — a full-body seizure that started in his balls and rolled up his spine and out through every extremity simultaneously, his hands locking on her throat, his hips stuttering, his vision whiting out completely as he pulsed — once, twice, three times, four, five — each one a convulsion that emptied him deeper into her throat than he’d known was possible, and she swallowed every pulse, her throat working around him in perfect synchronization, the muscles contracting with each spurt, pulling it down, taking it, *draining* him —
 
 “*AHHH — FUCK — FUCK — SABLE — FUUUCK —*”
 
@@ -385,7 +385,7 @@ Sable rolled over on the mattress. Slowly. She was a mess — spit and tears cov
 
 She was smiling. Not the brat’s smirk. Not the defensive snarl. A real smile — exhausted, proud, and *satisfied* in a way that went deeper than the physical.
 
-“So,” she rasped. Her voice was wrecked. Barely there. A whisper scraped across sandpaper. “Still thinking about Lina?”
+“So,” she rasped. Her voice was wrecked. Barely there. A whisper scraped across sandpaper. “Still thinking about that old man’s story?”
 
 He couldn’t answer. He couldn’t form words. His brain was a smoking crater where cognitive function used to live.
 
@@ -401,11 +401,11 @@ She extended one small hand. He took it. She pulled — or tried to, she was hal
 
 “I might not survive tomorrow.”
 
-“You’ll survive. You’re built like a draft horse. Lina was right about that.” She nuzzled deeper into his chest. Her claws kneaded — retracted, gentle, pressing and releasing against his pectoral. “Jonah?”
+“You’ll survive. You’re built like a draft horse.” She nuzzled deeper into his chest. Her claws kneaded — retracted, gentle, pressing and releasing against his pectoral. “Jonah?”
 
 “Mm.”
 
-“Don’t go back to Lina for this. Come to me.” Her purring deepened. “I’ll always take you deeper.”
+“Don’t go looking anywhere else for this. Not up the hill. Come to me.” Her purring deepened. “I’ll always take you deeper.”
 
 He stared at the ceiling. The coastline crack. The afternoon light. The slaughterhouse stink drifting through the window, somehow less offensive than usual, or maybe his nose had finally surrendered.
 

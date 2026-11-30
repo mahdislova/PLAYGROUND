@@ -40,7 +40,7 @@ Mary was quiet a long time. The water knocked on the stones.
 
 It wasn't, and they both knew it wasn't. He'd been carrying the words around for four days, and he'd tried them in several orders, and now none of the orders seemed any good.
 
-"What I did with Lina was a shit thing to do," he said. "I'm sorry. I should have come to you that morning. I was ashamed of how the night went and I went somewhere I didn't have to be ashamed, and I took you with me without asking, and that was worse." He stopped. "That's all. You don't have to say anything."
+"Going up the hill that morning was a shit thing to do," he said. "I'm sorry. I said I'd come to you and I didn't. I was ashamed of how the night went and she sent for me and I went, because going was easier than facing you. It wasn't about her." He stopped. "Some of it was about her. Most of it was me being a coward." "That's all. You don't have to say anything."
 
 "Good," Mary said. "I wasn't going to."
 

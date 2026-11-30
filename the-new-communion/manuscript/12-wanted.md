@@ -8,6 +8,8 @@ Jonah watched. A rat came out from behind the Brevish stack, looked at both pile
 
 "That one's simple," Goss said.
 
+Arno Vesk, on the other end of the crate Jonah was carrying, said the rat was a Rekker rat and had better sense than to eat Calleni anything, and Goss threatened to dock him, and Arno said Goss had been threatening to dock him since spring and he was still waiting. It was the kind of conversation the two of them had four times a day. Jonah had started to rely on it, the way you rely on a clock you can hear from your bed.
+
 It was the fourth day since Sable's heat broke. She'd slept most of the first day off in a ball by the door and woken up starving and in a foul temper about it, as if the whole business had been his idea. His back had scabbed over. The bite on his neck had gone the yellow-green of an old apple, and he wore his collar turned up because Goss had already asked about it once. Jonah had said a dog. Goss had accepted that with a face that said it hadn't been a dog.
 
 They spent the afternoon on tinned fish off a Brevish lighter, eighty-pound crates, and after that a load of roofing slate somebody had packed in straw so wet it had gone to compost. His hands stank of it. At the end of the shift Goss counted four coppers into his palm and held on to the last one a second longer than he needed to.

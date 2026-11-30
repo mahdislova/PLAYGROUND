@@ -118,11 +118,11 @@ She went still.
 
 “What do you want me to say?”
 
-“I want you to say something *honest* for once in your damned life.” She turned in his arms. Rolled over, facing him now, and in the dark he could feel the geometry of her — the smallness, the sharpness, the angry heat of her breath on his collarbone. Her hand was on his chest, palm flat, fingers spread. Not pushing him away. Not pulling him closer. Holding position. “You’ve been here two weeks. Two weeks. And you’ve already fucked a whore, robbed a ball, freed a cat-girl, and fallen for a noble who wouldn’t spit on you if you were on fire. And I’m the one who set all of it up. Every single piece. I found you the room, the work, the fence, the invitation, the contact at the Burnt Rose. Me. Mary. And you look at me like I’m — like I’m *furniture*. Like I’m the table you put things on.”
+“I want you to say something *honest* for once in your damned life.” She turned in his arms. Rolled over, facing him now, and in the dark he could feel the geometry of her — the smallness, the sharpness, the angry heat of her breath on his collarbone. Her hand was on his chest, palm flat, fingers spread. Not pushing him away. Not pulling him closer. Holding position. “You’ve been here two weeks. Two weeks. And you’ve already robbed a ball, freed a cat-girl, and fallen for a noble who wouldn’t spit on you if you were on fire. And I’m the one who set all of it up. Every single piece. I found you the room, the work, the fence, the invitation, Ferris. Me. Mary. And you look at me like I’m — like I’m *furniture*. Like I’m the table you put things on.”
 
 “That’s not how I look at you.”
 
-“Then how? Tell me. Because from where I’m lying — and I’m lying *very* close to you right now, Jonah, in case you hadn’t noticed — from where I’m lying, it seems like I’m good enough to plan your heists and find your contacts and save your ass, but when it comes to anything else, you’d rather pay two coppers at the Burnt Rose.”
+“Then how? Tell me. Because from where I’m lying — and I’m lying *very* close to you right now, Jonah, in case you hadn’t noticed — from where I’m lying, it seems like I’m good enough to plan your heists and find your contacts and save your ass, but when it comes to anything else, you’d rather put on a borrowed suit and go up the hill.”
 
 The rain hammered. Lightning flashed. In the strobe he saw her face — not angry. Not exactly. Something rawer than anger. Something that had been sitting behind the smirks and the ghost-smiles and the stolen apples for longer than two weeks.
 
@@ -130,11 +130,11 @@ The rain hammered. Lightning flashed. In the strobe he saw her face — not angr
 
 “Know what?”
 
-“About your little fetish. The eastern thing. The — what did you call it — *irrumatio*.” She said the word with a precision that made it clear she’d been thinking about it. “Lina talks. The girls at the Rose all talk. Word gets around when a fresh-off-the-boat ironworker walks in and asks for something most Veranesse men haven’t even heard of.” Her fingers curled slightly against his chest. Nails against skin. “You liked being in control. Of her mouth. Of the pace. Of all of it.”
+“About your little fetish. The eastern thing. The — what did your old man on the boat call it — *irrumatio*.” She said the word with a precision that made it clear she’d been thinking about it. “You told me. On Rosso’s step, the night of the turpentine gin, after you’d had most of the bottle. A dying Sereshi described it to a hold full of young men every night for three months, and you were the only one who stopped pretending to be asleep.” Her fingers curled slightly against his chest. Nails against skin. “You want to be in control. Of the mouth. Of the pace. Of all of it.”
 
 “Mary —”
 
-“I’m not judging. I’m *telling* you I know.” Her voice dropped. Lower. Quieter. The anger was still there but it had changed temperature — still hot, but a different kind of hot. “And I’m telling you that if you’d asked *me* — instead of walking into a whorehouse with coins I helped you earn — if you’d asked me, I would have —”
+“I’m not judging. I’m *telling* you I know.” Her voice dropped. Lower. Quieter. The anger was still there but it had changed temperature — still hot, but a different kind of hot. “And I’m telling you that if you’d asked *me* — instead of lying awake over an old man’s stories — if you’d asked me, I would have —”
 
 She stopped. Her breath caught. The sentence hung in the dark between them, unfinished, radioactive.
 
@@ -192,7 +192,7 @@ He yanked her smallclothes down. She kicked them off — one ankle, then the oth
 
 That was both of them. Simultaneously. In stereo.
 
-She was tight — almost painfully so, her body clenching around him in waves of involuntary pressure — and the heat of her after the cold of the rain was like plunging his cock into a furnace. She grabbed his shoulders and started moving — short, grinding rolls of her hips, nothing like the long, theatrical strokes Lina had used — this was urgent, economical, *angry*, like she was trying to extract something from him through sheer friction.
+She was tight — almost painfully so, her body clenching around him in waves of involuntary pressure — and the heat of her after the cold of the rain was like plunging his cock into a furnace. She grabbed his shoulders and started moving — short, grinding rolls of her hips, nothing slow or careful about it — this was urgent, economical, *angry*, like she was trying to extract something from him through sheer friction.
 
 “You’re — *hhh* — you’re an asshole,” she panted, riding him, her nails digging into his shoulders. “You know that? A — *nnh* — complete fucking — *ah* — asshole —”
 
@@ -240,7 +240,7 @@ He kissed her forehead. She let him. For about three seconds. Then she flicked h
 
 “What eastern thing.”
 
-“Don’t play dumb. The mouth thing. The *irrumatio*. Lina says you nearly put her through the wall.” A beat. “I want to see what the fuss is about.”
+“Don’t play dumb. The mouth thing. The *irrumatio*. The thing you lay awake over.” A beat. “I want to see what the fuss is about.”
 
 “Mary —”
 
@@ -269,11 +269,11 @@ At what he estimated was eighteen minutes, she spoke.
 
 “Mary —”
 
-“Don’t *Mary* me. I said I wanted to try it and I meant it. I don’t say things I don’t mean. That’s your department.” Her hand found his chest, pressed flat. Her fingers were warm now. “Tell me what to do. Like you told Lina.”
+“Don’t *Mary* me. I said I wanted to try it and I meant it. I don’t say things I don’t mean. That’s your department.” Her hand found his chest, pressed flat. Her fingers were warm now. “Tell me what to do. You’ve had three months to think about it.”
 
-“I didn’t tell Lina much. She knew what she was doing.”
+“I’ve never done it. I’ve only heard it told.”
 
-“Well I don’t. So teach me.”
+“Then we’ll both be bad at it. Teach me what you heard.”
 
 There was something in her voice — underneath the bravado, underneath the sharp edges and the profanity — something small and fierce and honest. Mary Grieve didn’t ask for help. Mary Grieve didn’t admit she didn’t know things. The fact that she was doing both, here, in the dark, naked against him in a canvas tent with a storm trying to tear the world apart outside — that meant something. He wasn’t stupid enough to waste it.
 
@@ -283,7 +283,7 @@ There was something in her voice — underneath the bravado, underneath the shar
 
 “I know you’re not. But knowing the concept and doing it are different. The reflex is going to hit you — the gag, the tightness in your throat. Your body’s going to tell you to pull back. That’s normal. You breathe through your nose, keep your jaw slack, and if you need me to stop, you tap my thigh. Twice. That’s the signal.”
 
-“Same as Lina’s.”
+“Is that from your old man too?”
 
 “It works.”
 
@@ -305,15 +305,15 @@ He felt her shift lower. Her breath on him first — warm, unsteady, hitting the
 
 “Open,” he said. Gently. As gently as he could manage with his pulse hammering in his ears. “Wider. Jaw slack. Tongue flat.”
 
-She opened. He felt it — the wet heat of her mouth closing around him, lips stretched, tongue pressing flat against the underside. She took maybe two inches. Held there. Breathing hard through her nose — *hhh, hhh, hhh* — fast, nervous. Not the slow, practiced breathing Lina had used. The breathing of a woman doing something for the first time and trying very hard not to fuck it up.
+She opened. He felt it — the wet heat of her mouth closing around him, lips stretched, tongue pressing flat against the underside. She took maybe two inches. Held there. Breathing hard through her nose — *hhh, hhh, hhh* — fast, nervous. The breathing of a woman doing something for the first time and trying very hard not to fuck it up.
 
-He slid his hands into her hair. Wet, tangled, rougher than Lina’s — no silk here, no rosewater, just Mary, rain-soaked and real. He gathered it at the back of her head, both hands, holding loosely.
+He slid his hands into her hair. Wet, tangled, rain-soaked and real. He gathered it at the back of her head, both hands, holding loosely.
 
 “I’m going to move,” he said. “Slow. You tap if you need me to stop.”
 
 She made a sound — *mmh* — which he took as assent.
 
-He pushed forward. Half an inch. An inch. Slow, careful, watching the feel of her mouth the way a locksmith watches tumblers — reading the tension, the resistance, the give. She was tighter than Lina. Her jaw wasn’t as relaxed, the muscles fighting the stretch, and her tongue was stiff instead of pliant, pressing up against the underside of his shaft with an involuntary pressure that was — actually — *fuck* — incredibly intense in a different way. Rougher. Less technique, more friction.
+He pushed forward. Half an inch. An inch. Slow, careful, watching the feel of her mouth the way a locksmith watches tumblers — reading the tension, the resistance, the give. She was tight. Her jaw wasn’t relaxed, the muscles fighting the stretch, and her tongue was stiff instead of pliant, pressing up against the underside of his shaft with an involuntary pressure that was — actually — *fuck* — incredibly intense in a different way. Rougher. Less technique, more friction.
 
 “That’s good,” he said. “You’re doing good. Just — relax the jaw a little more. Let it — yeah. Like that.”
 
@@ -343,7 +343,7 @@ Small sounds. Muffled. Half-distress, half-determination. The sounds of a woman 
 
 “Good,” he breathed. “That’s good. You’re — *nngh* — you feel good, Mary.”
 
-And she did. Different from Lina — less polished, less controlled, but the rawness of it, the *effort* — there was something about knowing this was new for her, that she was doing it because she’d heard about it and wanted to be the one to give it to him, that made his cock throb in her mouth and his fingers tighten in her hair.
+And she did. Unpolished, uncontrolled, but the rawness of it, the *effort* — there was something about knowing this was new for her, that she was doing it because she’d heard about it and wanted to be the one to give it to him, that made his cock throb in her mouth and his fingers tighten in her hair.
 
 He sped up. Just slightly. The strokes lengthened — pulling back further, pushing in a little deeper — and he felt her throat tighten each time he touched the back of her mouth, a reflexive clench she couldn’t control, and he pushed through it once — just barely, just the head of his cock pressing past the resistance into the first ring of her throat —
 
@@ -359,13 +359,13 @@ She pulled off again. Hard. Coughing, gasping, and this time the silence afterwa
 
 “Mary. Listen to me.”
 
-“I’m not *good* at it, okay? Is that what you want to hear? Lina’s a professional and I’m a fucking pickpocket who’s sucked exactly three cocks in her life and none of them went past my *teeth*, so —”
+“I’m not *good* at it, okay? Is that what you want to hear? Your old man’s courtesans trained for *years* and I’m a fucking pickpocket who’s sucked exactly three cocks in her life and none of them went past my *teeth*, so —”
 
 “Mary. *Listen.*”
 
 She went quiet. Breathing. The rain hammered.
 
-“You were good,” he said. “You were. The way you felt — the tightness, the way your tongue — you were good. This takes practice. Lina’s done it a thousand times. This was your first. Nobody’s good the first time.”
+“You were good,” he said. “You were. The way you felt — the tightness, the way your tongue — you were good. This takes practice. The old man said years. This was your first. Nobody’s good the first time.”
 
 “You don’t have to coddle me.”
 
@@ -375,11 +375,11 @@ Silence. A different kind. Wounded.
 
 “Because I’m bad at it.”
 
-“Because it’s late and you’re tired and your throat’s sore and we’re in a tent in a fucking hurricane and this isn’t how I want this to go. Not with you.” He reached out in the dark, found her face. His thumb traced her cheekbone. Wet. Not tears — rain, residual rain — but she flinched at the tenderness like it burned. “Not rushed. Not because you’re trying to compete with a whore from the Burnt Rose.”
+“Because it’s late and you’re tired and your throat’s sore and we’re in a tent in a fucking hurricane and this isn’t how I want this to go. Not with you.” He reached out in the dark, found her face. His thumb traced her cheekbone. Wet. Not tears — rain, residual rain — but she flinched at the tenderness like it burned. “Not rushed. Not because you’re trying to compete with a story.”
 
 “I’m not *competing* —”
 
-“Yeah you are. And you don’t need to. She’s a transaction. You’re —” He stopped. Reconsidered the sentence. Chose a different one. “You’re Mary.”
+“Yeah you are. And you don’t need to. It’s a story. You’re —” He stopped. Reconsidered the sentence. Chose a different one. “You’re Mary.”
 
 “What the fuck does that mean?”
 
@@ -395,7 +395,7 @@ Her hand found his where it rested on her stomach. She interlaced their fingers.
 
 “You don’t have to —”
 
-“I *want* to do it right. I want to be the one who —” She stopped. Swallowed. Her throat clicked — still raw, still sore. “I want to be the one you think about. Not Lina. Not — not *Jessamine*. Me. I want you to close your eyes and see *my* mouth.”
+“I *want* to do it right. I want to be the one who —” She stopped. Swallowed. Her throat clicked — still raw, still sore. “I want to be the one you think about. Not some woman in an old man’s story. Not — not *Jessamine*. Me. I want you to close your eyes and see *my* mouth.”
 
 His cock pulsed against her. She felt it. Made a sound that was almost a laugh.
 

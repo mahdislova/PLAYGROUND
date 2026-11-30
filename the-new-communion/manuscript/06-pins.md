@@ -128,114 +128,30 @@ In the end Hetty kept it. She didn't thank him. She told him the Exchange paid a
 
 He went down the ladder feeling worse than when he'd gone up it, which wasn't how he'd thought giving away money would feel.
 
-He walked. He wasn't going anywhere in particular, and then he was standing under a red lamp.
+He walked. He wasn't going anywhere in particular, and then he was on Chandler's Row, and the light was on in the back of Fell's.
 
 * * *
 
-Della looked at him over the bar and then down at his hand, where he was holding a silver, and said "Well, well." She took it and gave him change he didn't count. She said Lina was free and that he looked like a man who'd been in a fight with his own head and lost.
+Osric was printing. He did it at night, he said, because the Assembly constables were all asleep or drunk by ten, and because the press made a noise like a gallows trap every time the plate came down and the neighbours had stopped complaining after midnight out of exhaustion. He didn't stop when Jonah came in. He nodded at the stool by the type case and kept hauling the bar.
 
-Lina was sitting on the edge of the bed in the blue robe, sipping water from a clay cup like she was at a café. She'd been reading something, a little paper-covered book with a broken spine, and she put it face-down on the blanket to keep her place. She looked him over the way Della had, but slower.
+Jonah sat. Clause was on the type case eating a lettuce leaf with great concentration.
 
-"You came back with money," she said. "Somebody's been robbed."
+"I want to know about the beast-kin law," Jonah said. "All of it."
 
-"Several people."
+Osric let the plate come up and looked at him with the good eye.
 
-"Mm." She put the cup down. "And you've been somewhere since that's got you wound up like a clock. Not the money. Something else." She tilted her head. "Again?" she asked, one eyebrow up.
+"All of it is short," he said. "That's the trouble with it."
 
-"Again. But different."
+He showed him anyway. He had a copy of the Registry rolls, or part of them, a fat bound book with half its pages water-stained, that he said had fallen off a cart outside the Parliament House and he'd been holding for the owner. It listed beast-kin by number and by stamp, and where they lived, and who employed them, and in the margins in a different hand, small, there were notes. *Sold north.* *Sold north.* *Absconded.* *Sold north.*
 
-“Different how?”
+"Sold," Jonah said. "That's illegal."
 
-Jonah leaned against the windowsill and crossed his arms. The shutter was still closed but he could hear the alley below — a cat hissing at something, a drunk singing badly in Calleni, the distant *chuff-chuff-chuff* of a steam engine somewhere on the upper trestles.
+"Oh, very." Osric turned a page. "Nobody's been sold, you understand. They've been given employment contracts of forty years, at a wage of nothing, payable at the end. To houses in the coal country, mostly. Big households upcountry need a great many hands." He shut the book. "It's all in the Fourth Article. If you read it with your eyes half shut."
 
-“On the *Wake*, there was a Sereshi trader. Old man, been everywhere — the Jade Provinces, the Burnt Coast, all the way east past the Calleni Straits. Used to talk at night when nobody could sleep. Most of it was bullshit. Trade routes, sea monsters, the usual. But one night he got into the topic of —” Jonah paused, searching for the right framing. “Eastern customs. Pleasure houses in the Jade Provinces. He said there was a practice the courtesans specialized in. Called it *irrumatio*.”
+Jonah thought about Sable eating everything in his room, and the Khett saying *private household* through the bars.
 
-Lina set the cup down. Her expression shifted — not shock, not offense. Professional interest. The same look a carpenter gets when someone describes an unusual joint.
+"And the theft at the Concord," Osric said, without any change of tone, "will want somebody to hang for it. You know that. A footman, probably. They'll take one who can't afford a lawyer and who had a key to the cloakroom. The Crescent doesn't like a thing being unexplained. It's bad for the silver." He looked at Jonah's face. "I'm not asking. I'm printing. You'll notice I'm printing."
 
-“I know what that is,” she said.
+He went back to the bar. The plate came down. Jonah sat on the stool and watched sheets come off the press one at a time, black and wet, THE FOURTH ARTICLE, AND WHAT IS DONE TO IT, and after a while Osric gave him the job of hanging them on the lines across the ceiling to dry, and he did that until two in the morning without either of them saying much.
 
-“Yeah?”
-
-“Mmhm. The mouth stays still. The man does the work.” She uncrossed her legs and leaned back on her palms, studying him with those heavy-lidded eyes. “Most men who ask for that don’t know what they’re asking for. They think it’s just a rough suck. It’s not. It’s control. You set the pace, the depth, all of it. She takes it.”
-
-“Is that a problem?”
-
-Lina smiled. Not the performance smile. Something sharper. Genuine. A craftswoman being asked to demonstrate a skill she was proud of.
-
-“Sweetheart, I’ve been doing this for eleven years. Nothing you want is a problem. It’s a question of whether you can handle what you’re asking for.” She slid off the bed and stood in front of him, that tall frame backlit by candlelight, shadows pooling in every curve. “Most men who want to control a woman’s mouth last about thirty seconds once they’re actually doing it. The sensation’s different. More intense. You feel *everything* — the heat, the pressure, the way her throat works when she —” She made a small swallowing motion, deliberate, and his cock twitched like it had been poked with a stick. ” — adjusts. It’s overwhelming. You sure you want that, wound up the way you are? You’ll blow in a minute.”
-
-“I’ll take my chances.”
-
-“Your coppers.” She dropped to her knees on the bare floorboards — *thunk* — casual, practiced, like she was kneeling to tie a boot. She looked up at him from the floor and the angle did something to his brain — that face, those eyes, looking up with her lips slightly parted and her hands resting on her thighs. “Come here then.”
-
-He stepped forward. She reached up, hooked her fingers into the waist of his trousers — he hadn’t bothered with the belt — and tugged them down to his thighs. His cock was already hard again, thick and flushed dark, standing straight out at her eye level. She looked at it the way a woman looks at a meal she’s been thinking about.
-
-“Hands in my hair,” she said. “Both of them. You control everything — pace, depth, how long you stay in. I tap your thigh twice if I need air. That’s the only rule.”
-
-He slid both hands into that heavy black hair. It was thick, warm, slightly damp at the temples from the heat of the room. He gathered it at the back of her head, wrapped it around his fist once — not yanking, just holding — and she tilted her face up, opened her mouth, and looked at him with an expression that said *go ahead, use me, that’s what you’re paying for.*
-
-“Fuck,” he muttered. Not an exclamation. A prayer.
-
-He guided himself in. Slow. The head of his cock slid past her lips, over her tongue — hot, wet, impossibly soft — and she held still. Completely still. Mouth open, jaw relaxed, tongue flat, eyes up. Waiting. This was the difference. A regular fuck with the mouth, she’d be moving, bobbing, working him with lips and tongue. This was the opposite. She was terrain. He was the one moving through it.
-
-He pushed deeper. Felt the back of her mouth. Her throat tightened for a second — a reflexive clench — then relaxed, deliberately, muscles letting go one by one like she was unlocking a series of doors. The old Sereshi trader hadn’t lied. The sensation was different. Tighter. Hotter. Every ridge and texture of her mouth amplified because *he* was the one controlling the motion, and his brain was registering every fraction of an inch of movement as deliberate, chosen, his.
-
-He pulled back. Pushed in again. Slow, finding the rhythm. Her hands stayed on her thighs. Her eyes stayed up, locked on his face, and there was something in those eyes — not submission, nothing that passive — more like *partnership*. A woman who was very good at being still in a way that required more skill than movement ever could.
-
-“*Nngh —*” He tightened his grip in her hair. Set a pace. Steady. Not brutal — he wasn’t trying to hurt her — but firm, deliberate, each stroke pushing a little deeper, holding a little longer. The sound of it filled the small room — wet, rhythmic, obscene — *glk… glk… glk…* — punctuated by his breathing, which was already ragged.
-
-She was right. It was overwhelming. Every sensation magnified by the fact that he was choosing it — the speed, the depth, the angle. Her mouth was a furnace. Her throat worked around him each time he pushed deep — a swallowing, rippling pressure that made his toes curl against the floorboards and his thighs tremble like he’d been running.
-
-*Creak* went the floor under his shifting weight. The candle flickered. Downstairs, the squeeze-box had stopped. Someone was laughing. None of it mattered.
-
-He sped up. Couldn’t help it. His hips found a faster rhythm, pulling her head forward to meet each thrust, and she took it — eyes watering now, spit running down her chin, breath coming in quick snorts through her nose — *hhh, hhh, hhh* — but her hands never left her thighs and she never tapped out. She just *held*, rooted there on her knees like an anchor, letting him use her mouth the way a storm uses a coastline.
-
-The old Sereshi had said the courtesans in the Jade Provinces trained for years to master this. Breath control, throat relaxation, the ability to suppress every natural reflex. Lina might not have trained in the Jade Provinces, but she’d trained somewhere, because she was taking everything he gave her without flinching, and the sounds she was making — low, guttural, vibrating around him — *mmh, mmh, mmh* — were either the best performance in Veranesse or genuine enjoyment, and again, he didn’t care about the ratio.
-
-It hit him faster than he expected. She’d warned him. Thirty seconds, she’d said, and he’d lasted longer than that — five minutes, maybe, or ten, time had stopped meaning anything — but when it came, it came all at once, a clenching wave that started in his balls and rolled up through his spine like a detonation.
-
-“*Fuck — I’m —*”
-
-She grabbed his hips. Not tapping out. Pulling him *in*. Deeper. Holding him there. Her throat worked — *glk, glk, glk* — swallowing around him as he came, and the sensation of that — the tight, rhythmic pressure of her throat milking him while his cock pulsed — was so intense that his knees buckled and he had to brace one hand against the wall to keep from going down.
-
-“*Ahhhh — hells —*”
-
-His vision went grey. His ears rang. He was pretty sure he said something else but couldn’t remember what because his brain had temporarily vacated the premises.
-
-When it was over — when the last tremor rolled through him and his legs stopped shaking — Lina pulled back, slow, careful, and sat back on her heels. She wiped her mouth with the back of her hand. Looked up at him with those heavy-lidded eyes, tears streaking her cheeks from the reflex, spit glistening on her chin. She didn’t look damaged. She looked *satisfied*. The way an athlete looks after a hard set.
-
-“The old man on your boat,” she said, her voice slightly hoarse. “He wasn’t lying.”
-
-Jonah slid down the wall until he was sitting on the floor across from her, trousers around his thighs, chest heaving, every muscle in his body turned to warm liquid.
-
-“No,” he managed. “He was not.”
-
-Lina stood, walked to the basin, rinsed her mouth, splashed water on her face. Casual. Professional. A woman clocking out of a shift she was very good at.
-
-“You’ve got an hour left,” she said, toweling off. “Want water? Gin? There’s bread downstairs if you’re hungry.”
-
-“Water.”
-
-She brought it. She sat down on the floor next to him with her back against the bed, close enough that her shoulder touched his, and drank from the same cup after him.
-
-“Who is she?” she said.
-
-“Nobody.”
-
-“Nobody comes in here with that much in him for me, sweetheart. I’m good. I’m not that good.” She didn’t sound hurt about it. She sounded like Ferris checking a seam. “That was for somebody else. It’s fine. Half the men in this house are fucking somebody else.”
-
-He didn’t say anything. She let him not say it.
-
-“How long have you been here?” he asked after a while, mostly to move her off it.
-
-“At the Rose? Eleven years.” She picked at a thread on the robe. “Della bought my paper off a man in Brevish port when I was nineteen. Fifteen years on it, then. Four left. If I don’t get sick and nobody cuts my face.” She said it the way Goss talked about the weather on the docks. “Then I’m my own.”
-
-“And then what?”
-
-“Then I don’t know.” She looked at him sideways. “Nobody’s ever asked me that. Don’t start. I can see you starting. You’ve got that look like you want to buy something.”
-
-“I wasn’t—”
-
-“You were.” She got up, and took the cup off him, and nodded at the door. “Go and get the bread. Della will charge you for it. Bring me the heel.”
-
-He went and got the bread. Della charged him for it.
+Clause finished the lettuce and went to sleep in the type case, in the box for capital Ms.

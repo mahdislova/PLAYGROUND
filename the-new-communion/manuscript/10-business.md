@@ -106,25 +106,25 @@ He caught up. Walked beside her. She didn’t speed up, didn’t slow down, didn
 
 Not a lot. A hairline fracture. But enough. Underneath it, he could see what was actually there — the same thing he’d seen in the tent, except now it had been through a full day of being ignored and abandoned and confirmed in every suspicion she’d had about herself and about him.
 
-“You went to Lina,” she said.
+“You went to her,” she said.
 
 Not a question. A fact. Delivered with the precision of a knife placed on a table.
 
 “Mary —”
 
-“This morning. You didn’t go to work. You didn’t come find me. You walked your blue balls straight to the Burnt Rose and paid two coppers for someone who actually knows how to suck a cock.” Her voice was steady. Her hands were not — they were balled at her sides, knuckles white, nails cutting into her palms. “Did you ask her to wear the shirt again?”
+“Noon. The Kettle. You *said*. I sat in that booth for an hour and a half with my back to the wall watching the door like a girl waiting to be asked to dance.” Her voice was steady. Her hands were not — they were balled at her sides, knuckles white, nails cutting into her palms. “Then I went round to Bent Street like a fool, and your cat-girl told me through the door you’d gone out at ten with a note from Ferris’s boy.”
 
 The silence that followed was the loudest thing Jonah had ever heard.
 
 “Sable told you,” he said.
 
-“I came by at noon while you were sleeping it off. Your cat-girl talked to me through the door. Said you came home smelling like two women and a brothel. I didn’t need the specifics. I’ve got an imagination.” She laughed. Short, hard, the sound of glass breaking. “The shirt. You asked her to wear the shirt. My shirt. The linen. And the wig — auburn, right? Because Lina’s a professional, she’s got wigs, she’s got props, she can be anyone you want her to be for two coppers an hour. So you dressed her up like me and you fucked her face the way you couldn’t fuck mine because I *gagged* —”
+“She didn’t have to tell me much. I’ve got an imagination.” She laughed. Short, hard, the sound of glass breaking. “The morning after. The *morning after*, Jonah. I can still feel you, and you’re up the hill in a cab with her because she wrote you a little note on good paper. Did she say please? I bet she said please.”
 
-“That’s not —”
+“Her footman got arrested. Over the cloakroom. Over what *we* did. I got him out —”
 
-“DON’T.” The word bounced off the alley walls. A cat bolted from a stack of crates. Mary’s chest heaved, the oversized shirt rising and falling, and her eyes were bright — not with tears, Mary Grieve did not cry, but with something hotter than tears, something that burned rather than flowed. “Don’t you *dare* stand there and tell me that’s not what happened. I might not be a Crescent lady and I might not be able to deep-throat a cock like a trained courtesan, but I’m not *stupid*, Jonah. Don’t insult me by pretending I am.”
+“DON’T.” The word bounced off the alley walls. A cat bolted from a stack of crates. Mary’s chest heaved, the oversized shirt rising and falling, and her eyes were bright — not with tears, Mary Grieve did not cry, but with something hotter than tears, something that burned rather than flowed. “Don’t you *dare* make it noble. Maybe you got some poor bastard out of the Greystone. Good. Lovely. You still *chose*. You had two places to be and you picked hers, and you didn’t send so much as a boy to tell me. I might not be a Crescent lady, but I’m not *stupid*, Jonah. Don’t insult me by pretending I am.”
 
-He didn’t say anything. There was nothing to say. She was right. About every word. He had dressed Lina up like her and fucked her as a substitute because Mary’s mouth hadn’t been enough and his patience hadn’t been enough and his own self-control hadn’t been enough, and standing here in this alley with the truth of it hanging between them like smoke, he felt something he hadn’t felt since the foundry burned.
+He didn’t say anything. There was nothing to say. She was right. He could have sent a boy. He could have gone to the Kettle first and told her and gone up the hill after. He hadn’t, because the note had said *please*, and because some part of him had wanted to be in that cab more than it had wanted to sit across a table from Mary and talk about the night before. Standing here in this alley with the truth of it hanging between them like smoke, he felt something he hadn’t felt since the foundry burned.
 
 Shame.
 
@@ -138,7 +138,7 @@ Actual shame. The kind that sits in your stomach like a stone and doesn’t move
 
 “And if I don’t want it dead and buried?”
 
-“Then you should have come to *me* this morning instead of walking to a whorehouse.” Her voice cracked on the last word. Just barely. A fissure in the masonry that sealed itself almost immediately. “Anyway. Forget it.”
+“Then you should have come to *me* this morning instead of going up the hill.” Her voice cracked on the last word. Just barely. A fissure in the masonry that sealed itself almost immediately. “Anyway. Forget it.”
 
 She turned. Walked out of the alley. *Tak-tak-tak-tak.* That rhythm. Those boots. That narrow frame disappearing into the gaslit dusk of the Lowers, shoulders squared, chin up, walking the way she always walked — like she had somewhere to be and you were not invited.
 

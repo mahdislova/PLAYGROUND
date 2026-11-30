@@ -188,7 +188,7 @@ He put his hands on her waist and she said "No," against his mouth, and he stopp
 
 "Sit down."
 
-There was a leather chair behind the desk. Her father's. He sat in it. She stood in front of him a moment with her hands at her sides, looking at him the way she'd looked at him on the balcony, measuring. Then she took one of his hands by the wrist, the way he'd taken Mary's on the docks, and held it.
+There was a leather chair behind the desk. Her father's. He sat in it. She stood in front of him a moment with her hands at her sides, looking at him the way she'd looked at him on the balcony, measuring. Then she took one of his hands by the wrist, the way he'd taken Mary's in Osric's shop, and held it.
 
 "Here," she said, and lifted her skirts with her other hand, and put his hand under them.
 

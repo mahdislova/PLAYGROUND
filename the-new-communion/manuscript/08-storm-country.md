@@ -176,7 +176,7 @@ His hand slid down her stomach, past the waistband of her smallclothes — soake
 
 “How long?” he asked, his fingers moving, slow, deliberate. “How long have you wanted this?”
 
-“Since you — *hhh* — since you grabbed my wrist on the docks. The first — *mmh* — the first minute I met you. Your stupid — *ah* — stupid fucking hands —”
+“Since you — *hhh* — since you grabbed my wrist in Osric’s shop. The first — *mmh* — the first minute I met you. Your stupid — *ah* — stupid fucking hands —”
 
 He pushed a finger inside her and she bit his shoulder — actually *bit* him, teeth sinking into the muscle, muffled cry vibrating against his skin — *“MMHH”* — and her hips bucked forward, riding his hand with the same desperate urgency she brought to everything.
 

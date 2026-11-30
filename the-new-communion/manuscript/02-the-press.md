@@ -52,7 +52,7 @@ His hand closed around a wrist — thin, warm, surprisingly strong — and he pi
 
 He stopped.
 
-She was small. Five-three, maybe five-four in the heeled boots she wore, and built like a whip — lean, narrow-waisted, with the kind of tight, compact frame that came from running more than eating. Her face was angular, sharp-featured, a pointed chin beneath a wide mouth that was currently twisted in a snarl. Her skin was tanned deep brown by sun and dockside living, and her hair — dark auburn, almost black in the shadow — was pulled back in a messy knot held together by what looked like a bent nail. She wore a man’s linen shirt three sizes too big, sleeves rolled to the elbows, tucked into a leather corset that had been repaired so many times it looked like a patchwork map. Trousers — actual trousers, not skirts — cut off below the knee, and those heeled boots, scuffed down to bare leather at the toes.
+She was small, five-three maybe in heeled boots, and built like a whip, the kind of thin that comes from running more than eating. A sharp face, brown from the sun, and a wide mouth twisted into a snarl. Dark auburn hair knotted up at the back and held with what looked like a bent nail. A man’s linen shirt three sizes too big, tucked into a leather corset that had been mended so many times it looked like a map, and trousers cut off below the knee.
 
 Her eyes were green. Not poetic green, not emerald or jade or any of that horseshit — green like glass bottles, like harbor water where the light caught it. And they were furious.
 

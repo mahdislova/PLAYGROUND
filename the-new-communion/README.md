@@ -26,7 +26,9 @@
 
 ## The voice
 
-Close third person, past tense, inside one head at a time. It reads like someone who was there telling it to you over a drink: plain words, profane when the character would be, funny because the people are funny. Each point-of-view character's mind sets the texture: Jonah thinks in iron and work and his body; Mary counts and calculates; Sable notices smells and says the rude true thing. Write the scene the way that person would live it, and let the punctuation fall where the voice puts it. Don't go back afterwards to tune it to a number.
+Close third person, past tense, inside one head at a time. It reads like someone who was there telling it to you over a drink: plain words, profane when the character would be, funny because the people are funny. Each point-of-view character's mind sets the texture: Jonah thinks in iron and work and his body; Mary counts and calculates; Sable notices smells and says the rude true thing. Write the scene the way that person would live it, and let the punctuation fall where the voice puts it.
+
+**Two registers, on purpose.** *Heat and action* run hot: dense, dash-driven, breathless, physical, sounds allowed, sentences that pile up. *Plot, talk and quiet* run plain: spoken, concrete, fewer similes, no narrator hyperbole ("the loudest thing he'd ever heard"), no stacked "Not X. Not Y. Z.", italics only for thought or real stress, characters described a detail at a time rather than head to toe. When a scene turns, from talk to sex or from planning to the fight, the register turns with it. Don't go back afterwards to tune it to a number.
 - Merged "(continued)" chapters keep their old title in a comment at the scene break.
 
 ## How we work

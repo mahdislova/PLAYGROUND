@@ -20,7 +20,7 @@ She took him to a man named Ferris.
 
 Ferris operated out of a basement workshop on Chandler’s Row — not the good end, the end where the gaslights flickered and the buildings leaned together overhead like drunks sharing a secret. The entrance was a side door marked with a chalk symbol Mary said meant *discreet services*. Inside, it smelled like starch, machine oil, and ambition.
 
-Ferris himself was a wiry little Calleni, five-five on a generous day, with a measuring tape permanently draped around his neck and fingers stained black with dye. He was sixty, maybe older, with a bald head that gleamed like a polished doorknob and wire-rimmed spectacles perched on a nose that had been broken at least twice. He wore a waistcoat that was immaculate — charcoal grey, silk-backed, stitched with the kind of precision that made Jonah’s foundry-trained eye twitch with respect. The man’s clothes were better than anything in the Crescent. That was the point. He’d been making forgeries of aristocratic fashion for twenty years — suits that looked like they cost a hundred silvers, built from fabric that cost five.
+Ferris was a wiry little Calleni of sixty or more, bald as a doorknob, with a tape round his neck, dye-black fingers, and spectacles on a nose that had been broken at least twice. His charcoal waistcoat was stitched so precisely that Jonah’s foundry eye twitched with respect. His clothes were better than anything in the Crescent. That was the point. He’d been forging aristocratic fashion for twenty years: suits that looked like a hundred silvers, built from five silvers of cloth.
 
 “Arms out,” Ferris said, not looking up from his workbench. He had the tape around Jonah’s chest before the sentence finished. “Mm. Forty-four. Broad. Soldier?”
 
@@ -34,7 +34,7 @@ Ferris himself was a wiry little Calleni, five-five on a generous day, with a me
 
 “Three nights.”
 
-Ferris sucked air through his teeth. *Tsssss.* “Rush job. Double rate.”
+Ferris sucked air through his teeth. “Rush job. Double rate.”
 
 “How much?” Jonah asked.
 
@@ -46,7 +46,7 @@ Eight coppers. That left Jonah nearly broke again, but you couldn’t rob the ri
 
 Three nights later, Jonah stood in front of the cracked mirror in his room above the chandler’s shop and did not recognize himself.
 
-Ferris was an artist. The suit was midnight blue — not black, because black was common, and common got noticed — with a subtle herringbone weave that caught the light just enough to suggest expense without screaming it. Single-breasted, three-button, cut close through the torso in the continental style that was fashionable among the Crescent’s younger set. The fabric wasn’t real Harwell wool — it was a Calleni blend, half the cost, twice the durability — but the cut disguised it. The lapels were sharp enough to shave with. The trousers broke cleanly over the borrowed shoes — black leather, polished to a mirror shine with pig fat and prayer.
+Ferris was an artist. The suit was midnight blue — not black, because black was common, and common got noticed — with a subtle herringbone weave that caught the light just enough to suggest expense without screaming it. Cut close in the continental style the Crescent’s younger set liked. The fabric wasn’t real Harwell wool — it was a Calleni blend, half the cost, twice the durability — but the cut disguised it. The lapels were sharp enough to shave with. The trousers broke cleanly over the borrowed shoes — black leather, polished to a mirror shine with pig fat and prayer.
 
 The shirt was white cotton, high-collared, with a cravat of dark burgundy silk that Ferris had tied for him because Jonah’s fingers were built for tongs, not textile origami. Cufflinks — brass, but plated in something that looked like silver from three feet away. A pocket square, folded into a style Ferris called *the Aldworth peak*, which was ironic given that the Aldworth Foundry was the reason Jonah was broke in the first place.
 
@@ -80,7 +80,7 @@ The door steward — a rigid specimen in a black tailcoat with a face like a dis
 
 “Lord Vell. Welcome back to Veranesse.”
 
-“Good to be back,” Jonah said, and walked into the mouth of the beast.
+“Good to be back,” Jonah said, and walked in.
 
 The ballroom was enormous. A hundred feet long, fifty wide, with a vaulted ceiling painted in murals of the Revolution — Liberty Leading the Communion, all flowing robes and righteous fury, which was deeply ironic given that the people under that ceiling had done everything possible to ensure Liberty led from a comfortable distance. Crystal chandeliers hung in rows, each one blazing with a hundred candles, throwing prismatic light across the marble floor. An orchestra occupied a raised platform at the far end — strings, brass, a harpsichord — playing something elegant and utterly forgettable. The air smelled like beeswax, champagne, and money.
 
@@ -92,9 +92,7 @@ He was running the angles — timing, exits, what he could carry without bulging
 
 She came down the stairs like the building had been built for this specific moment.
 
-Jess — though he didn’t know her name yet, wouldn’t for another forty minutes — was tall. Five-seven, five-eight. The kind of tall that women either apologize for or weaponize, and she had clearly chosen the latter. She wore a gown of deep emerald silk that fit her body the way water fits a glass — poured on, clinging everywhere it was supposed to, flowing everywhere else. The neckline plunged in a sharp V that stopped just above the navel, held in place by what Jonah could only assume was architectural engineering and sheer aristocratic willpower. Her breasts were pushed up and together by the structure of the bodice — full, pale, the kind that made you forget what you were saying mid-sentence — and the candlelight from the chandeliers caught the dusting of freckles across her collarbone like scattered copper.
-
-Her hair was blonde — pale honey shading to ash, the kind of blonde that came from generations of never working outdoors — swept up in an elaborate arrangement that left her neck bare. Long neck. The kind of neck that portrait painters lost sleep over. Diamond earrings caught the light as she turned her head. Her face was — refined. That was the word. High cheekbones, straight nose, a jaw that was delicate but not weak. Full lips, painted dark red, set in an expression of cultivated boredom that only the truly wealthy could afford to wear. Her eyes were dark blue — navy, almost — wide-set, intelligent, scanning the room with the practiced disinterest of a woman who had been looked at her entire life and had learned to control exactly what people saw when they looked.
+Jess, though he wouldn’t know her name for another forty minutes, was tall, and carried it like a woman who’d decided long ago not to apologize for it. Emerald silk, poured on. A neckline that plunged further than Jonah had known necklines went, held up by what he could only assume was engineering and aristocratic willpower. Freckles across her collarbone like scattered copper. Her hair was blonde, pale honey going to ash, pinned up to leave a long neck bare, and her mouth was painted dark red and set in the kind of boredom only the very rich can afford. Her eyes were navy. They went over the room the way a woman’s eyes do when she’s been looked at all her life and has learned to decide what people see.
 
 She was flanked by two older women in similar finery — mother and aunt, maybe, or chaperones — and trailed by a man in military dress who was either a suitor or a bodyguard. She ignored all of them with the effortless cruelty of someone who’d been ignoring people since birth.
 
@@ -181,7 +179,7 @@ The smart play was to leave. Apologize, mutter something about a misunderstandin
 
 “Originally, Aldworth. The foundry district. Now — yeah. The docks.”
 
-Something shifted in her expression. Not softening — women like this didn’t soften, they recalibrated — but a flicker of something that might have been interest. The way a cat’s ear twitches toward an unfamiliar sound. Not alarmed. Not yet. Just… noting it.
+Something shifted in her expression. Women like this didn’t soften; they recalibrated. Whatever it was, she was noting him.
 
 “A dockworker in a suit that’s pretending to be Harwell wool but isn’t,” she said, “carrying a forged invitation under a stolen name, at the most exclusive event of the social season.” She raised the champagne glass to her lips again. “You’re either very brave or catastrophically stupid.”
 
@@ -195,11 +193,11 @@ Something shifted in her expression. Not softening — women like this didn’t 
 
 They looked at each other. The orchestra drifted through the glass doors behind them — something slower now, a waltz winding down into its final movement. Below, the garden party murmured. A woman laughed. A cork popped. The gaslights along the balustrade hissed softly, their flames dancing in the breeze.
 
-She was close enough that he could smell her perfume — not the heavy floral assault most of the women inside were wearing, but something lighter, sharper. Bergamot and orris and something warm underneath, like skin that had been in the sun. Close enough that he could see the faint pulse in her throat, just above the collarbone, and the way her chest rose and fell with each breath, the emerald silk shifting over her breasts like water disturbed by a stone beneath the surface.
+She was close enough that he could smell her perfume — not the heavy floral assault most of the women inside were wearing, but something lighter, sharper. Bergamot and orris and something warm underneath, like skin that had been in the sun. Close enough that he could see the faint pulse in her throat, just above the collarbone, and the way the emerald silk moved when she breathed.
 
 He wanted to touch her. The wanting was so immediate and so specific that it startled him — not the animal need of three months at sea, but something pointed. He wanted to put his thumb on that pulse point in her throat and feel her heartbeat. He wanted to know if her skin was as warm as it looked.
 
-He didn’t move. Couldn’t. There was a wall between them — not physical, not even social, but something more fundamental. She was looking at him from the other side of a distance that had nothing to do with the three feet of balcony stone between them and everything to do with the thousand invisible gradients of birth and money and name that separated a man who hauled crates from a woman who wore diamonds. He could feel it like a change in air pressure. She could too. He saw it in the way her fingers tightened fractionally on the champagne glass, the way her weight shifted backward by half an inch — not retreating, not exactly, but *holding position*. Maintaining the line.
+He didn’t move. There were three feet of balcony stone between them and a great deal more than that: birth and money and a name, everything that separates a man who hauls crates from a woman who wears diamonds. He could feel it like a change in the weather. So could she. Her fingers tightened on the glass and her weight went back half an inch. Not retreating. Holding the line.
 
 “You should leave,” she said. Quietly. Not a command. A warning. The kind a lighthouse gives.
 
@@ -229,7 +227,7 @@ Thorne looked at Jonah the way a dog looks at another dog near its bowl. Jonah l
 
 “We haven’t,” Jonah said. “Pleasure.”
 
-It was not a pleasure. Everyone on the balcony knew it was not a pleasure. The word hung in the air like a held breath.
+It was not a pleasure. Everyone on the balcony knew it was not a pleasure.
 
 “Jessamine, your mother is asking for you. The Hargrieve introduction.” Thorne extended his arm. Not an invitation. A retrieval.
 
@@ -239,7 +237,7 @@ The doors closed. The balcony was empty. The orchestra started a new piece — s
 
 *Focus.*
 
-He breathed. Let the thing in his chest — whatever it was, whatever she’d stirred up — settle. Pushed it down beneath the operational layer of his brain where the plan lived, where the numbers lived, where a hundred and fifty silvers lived in the form of a girl in a cage with amber eyes.
+He breathed. Let the thing in his chest — whatever it was, whatever she’d stirred up — settle. Pushed it down beneath the operational layer of his brain where the plan lived, where the numbers lived, where fifteen silvers lived in the form of a girl in a cage with amber eyes.
 
 The coatroom. Now. While the waltz was pulling bodies onto the dance floor and the staff was busy pouring champagne.
 
@@ -251,7 +249,7 @@ Rows of coats. Dozens. Fur-lined cloaks, wool greatcoats, a velvet opera cape th
 
 Ninety seconds. Maybe less. His heart was steady. His hands were steady. This wasn’t his first theft — the Reclamation had taught everyone to take what they needed — but it was his first theft from people who could afford to lose it, and there was a specific pleasure in that, a grim satisfaction that sat in his chest like a warm coal.
 
-He checked himself in the small mirror on the coatroom wall. The suit hung clean — no bulges, no tells. Ferris had built the jacket with deep interior pockets, lined with silk to prevent clinking. The man was a genius. A criminal genius, but a genius nonetheless.
+He checked himself in the small mirror on the coatroom wall. The suit hung clean — no bulges, no tells. Ferris had built the jacket with deep interior pockets, lined with silk to prevent clinking. The man was a genius.
 
 Jonah smoothed the cravat. Adjusted the pocket square. Opened the door, stepped back into the service corridor, and walked toward the foyer with the calm, measured stride of Lord Ashmore Vell, recently returned from the eastern provinces, who had attended a lovely ball and was now departing because he had early business in the morning.
 
@@ -263,6 +261,6 @@ He loosened the cravat as he walked. Unbuttoned the top of the shirt. The night 
 
 *Jessamine.*
 
-He said it once, under his breath, to nobody. Tasted it the way Mary had tasted his on the docks. Then he put it away, in the same locked compartment where he kept every other thing he wanted and couldn’t have, and walked faster toward Bent Street, where Mary would be waiting with the gin and the questions and the math of turning stolen silver into a girl in an iron cage who needed saving more than he needed whatever had just happened on that balcony.
+He said it once, under his breath, to nobody. Tasted it the way Mary had tasted his in Osric’s shop. Then he put it away, in the same locked compartment where he kept every other thing he wanted and couldn’t have, and walked faster toward Bent Street, where Mary would be waiting with the gin and the questions and the math of turning stolen silver into a girl in an iron cage who needed saving more than he needed whatever had just happened on that balcony.
 
 He walked fast, and his boots were loud on the cobbles, and a dog barked at him the whole length of Rope Street and then lost interest.

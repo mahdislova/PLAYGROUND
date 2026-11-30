@@ -58,7 +58,7 @@ The study's strongest structural lesson (Ch 12 against Ch 43): bring a character
 |---|---|---|
 | Jonah buys Sable from a cage (Ch 3/5) | Tamber, where Jonah must play her owner, or faces Ysolde's cage | Whether "I don't keep people" survives having to pretend |
 | Jess on the balcony: "You should leave" (Ch 4) | Jess has to warn him again, or he has to warn her | Who protects whom has flipped |
-| Jonah grabs Mary's wrist on the docks (Ch 1) | Mary's hand in somebody else's coat, with Jonah watching, or Jonah letting her take | Trust and partnership |
+| Jonah grabs Mary's wrist in Osric's shop (Ch 2) | Mary's hand in somebody else's coat, with Jonah watching, or Jonah letting her take | Trust and partnership |
 | Jonah chooses Jess's errand over Mary (Ch 9) | Two women need him in two places again | Whether he tells both and chooses in the open this time |
 | Sable spares Fenn (Ch 16) | Fenn turns up again, as witness or ally | The cost or reward of mercy |
 

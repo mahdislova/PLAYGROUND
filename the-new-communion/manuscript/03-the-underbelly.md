@@ -2,13 +2,11 @@
 
 Three days in Veranesse and Jonah had already learned the city’s essential geometry: everything decent happened above the rail line, and everything real happened below it.
 
-Mary found him work on the second morning — hauling crates at the Fenwick & Sallow warehouse on the inner docks, twelve hours a day, four coppers per shift. Backbreaking, mind-numbing, honest labor. The kind of work that turned your hands into leather and your thoughts into white noise. He’d done worse. The foreman was a one-eyed Rekker named Goss who didn’t give a shit where you came from as long as you could lift eighty pounds without complaining. Jonah could lift eighty pounds in his sleep.
+Mary found him work on the second morning — hauling crates at the Fenwick & Sallow warehouse on the inner docks, twelve hours a day, four coppers per shift. Honest labor, the kind that turned your hands to leather and your thoughts to white noise. He’d done worse. The foreman was a one-eyed Rekker named Goss who didn’t give a shit where you came from as long as you could lift eighty pounds without complaining. Jonah could lift eighty pounds in his sleep.
 
 He worked the same gang as a Rekker called Arno Vesk, who was about his age and half a head shorter and had been a sergeant in the provincial levies until the Reclamation made the provincial levies a thing nobody admitted to. Arno talked through the whole shift about horses he'd bet on and women he'd nearly married and a dog he'd had as a boy. He lost the first two days' wages at dice in the warehouse yard and borrowed a copper off Jonah for supper on the second night and paid it back on the third without being asked, which Jonah decided was the most important thing he knew about him. On the third day, hauling a crate of Brevish crockery between them, Arno asked what Jonah had been in the Reclamation, and Jonah said a man who put out fires, and Arno laughed and said so had he, and they didn't talk about it again.
 
 By the end of day three, he had his nine coppers back plus change. Rent paid. Food — if you could call dockside stew food — in his gut. A routine forming. Wake, work, eat, sleep. The bones of a life.
-
-But Veranesse had other bones. Older ones. Darker.
 
 Mary told him about the Underbelly on the third night, sitting on the steps of the chandler’s shop, sharing a bottle of something that was technically gin but tasted like turpentine filtered through a sock.
 
@@ -54,17 +52,17 @@ And at the far end of the cistern, past the weapons and the drugs and the contra
 
 Iron cages. Twelve of them, arranged in two rows of six, each about four feet by six feet. Big enough to sit in. Not big enough to stand.
 
-Jonah’s jaw tightened so hard his molars creaked.
+Jonah had seen men chained to furnaces. He had never seen a cage.
 
 Most of the cages were empty. Three held occupants. In the first, a Lupara male — big, grey-furred, muzzled, sitting with his knees drawn up and his yellow eyes tracking movement with the flat resignation of something that had stopped hoping. In the second, another Lupara, smaller, curled up and sleeping — or pretending to. In the third —
 
 Jonah stopped walking.
 
-She was sitting with her back against the bars, knees pulled to her chest, arms wrapped around her shins. Small. Five-two, maybe five-three. Slight build, narrow shoulders, the kind of frame that looked like it had been designed for speed rather than strength. Her skin was pale — not white, but a warm ivory, like cream left in sunlight — and where her hair should have been, there was a short, thick mane of copper-auburn that fell to her jaw in choppy, uneven layers, like someone had hacked it short with a blade. Two ears sat atop her head — *cat* ears, triangular, furred the same copper-auburn, twitching faintly in the lamplight with a motion that was involuntary, reflexive, the way a cat’s ears rotate toward sound. A thin tail, furred and dark-tipped, curled around her ankles.
+She was sitting with her back against the bars, knees pulled up, arms round her shins. Small and narrow, built for speed. Copper-auburn hair hacked short at the jaw as if somebody had done it with a knife, and out of it two cat’s ears, furred the same copper, turning toward every sound in the cistern without her seeming to know they did it. A thin dark-tipped tail wrapped round her ankles.
 
-Her face was — *human*. That was the thing that hit him. Mostly human. Heart-shaped, fine-boned, with a small nose and a mouth that might have been pretty if it wasn’t pressed into a hard, flat line. Her eyes were large, slightly too large for her face, and the irises were amber — not brown, not gold, but actual amber, the color of old resin, with vertical slit pupils that caught the lamplight and threw it back in bright flashes. She had a scattering of freckle-like markings across her cheekbones and the bridge of her nose, darker than her skin, almost like the ghost of a tabby pattern.
+It was her face that stopped him. It was a human face, mostly. Fine-boned, a small nose, a mouth pressed into a hard flat line. But the eyes were too big for it, amber as old resin, with slit pupils that threw the lamplight back, and across her cheekbones and nose ran a scatter of darker freckles like the ghost of a tabby’s stripes.
 
-She wore a rough-spun shift that hung to mid-thigh — shapeless, colorless, the kind of garment you’d put on livestock to keep the flies off. No shoes. Her feet were bare and dirty, and her toes were — not quite right. Slightly longer than human, with nails that curved faintly downward. Not claws. Almost claws.
+She had on a colorless rough-spun shift, the kind you’d put on livestock to keep the flies off, and nothing on her feet, and her toes were a little too long, with nails that curved down. Almost claws.
 
 She was looking at him.
 
@@ -96,13 +94,13 @@ The girl in the cage hadn’t moved. Her eyes were still fixed on Jonah’s face
 
 “I’ll get the money,” Jonah said.
 
-“End of week. After that —” The Khett drew a finger across his throat. Not a threat to the girl. A gesture of finality. Transaction closed, merchandise moved, nothing personal.
+“End of week. After that —” The Khett drew a finger across his throat. It wasn’t a threat to the girl. It meant the sale would be closed.
 
-Jonah looked at the cage one more time. The girl looked back. Something passed between them — not understanding, not connection, nothing that clean. Something more like mutual recognition. Two creatures in a place neither of them belonged, both calculating odds.
+Jonah looked at the cage one more time. The girl looked back. Something passed between them. Recognition, maybe: two creatures in a place neither of them belonged, both doing sums.
 
 Her ears lifted a fraction of an inch. Not relaxed. *Listening.*
 
-He turned and walked back through the cistern, past the weapons stalls and the drug vendors and the oil lamps throwing shadows on sweating brick, back up the left channel through the dripping dark, out through the rusted grate into the alley behind the tannery where the night air hit him like a slap and the stars hung cold and indifferent above the rooftops of the Lowers.
+He turned and walked back through the cistern, past the weapons stalls and the drug vendors and the oil lamps throwing shadows on sweating brick, back up the left channel through the dripping dark, out through the rusted grate into the alley behind the tannery, where the night air hit him like a slap.
 
 A hundred and fifty coppers. Ten weeks of wages. Or —
 

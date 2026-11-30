@@ -36,8 +36,6 @@ He spat over the rail into water the color of piss.
 
 The port city of Veranesse spread before him like a wound trying to heal. It climbed the hillside in uneven tiers — dockside was all timber warehouses and tarred planking, fish-stink and coal smoke rolling off the water in a yellow haze. Above that, the merchant quarter, redbrick and iron-framed, with rail lines cutting through on elevated trestles that hissed and clanked as steam-coaches rattled past trailing plumes of white vapor. Higher still, visible only as a smear of pale stone and copper roofing, the Crescent — where the old families lived. Where money lived. Where people like Jonah Wren did not go unless they were carrying something heavy for someone else.
 
-*Clank-clank-clank-clank.*
-
 The gangplank dropped. Bodies surged.
 
 Jonah let them go first. Immigrants, most of them — Brevish, Calleni, a handful of Rekkers from the eastern provinces with their wool caps and suspicious eyes. They shuffled down the plank with the hollow enthusiasm of people who’d been promised something they didn’t quite believe in yet. The New Communion. The great experiment. Sovereignty for all, allegedly. Parliament without kings.
@@ -46,7 +44,7 @@ Jonah believed in sovereignty the way he believed in weather — it existed, it 
 
 He walked down the gangplank with his bag over his shoulder and his jaw set.
 
-The docks hit him like a wall. Noise — *thwack-thwack-thwack* of fish being gutted on stone slabs, the screech of rail brakes somewhere above, a steamhorn bellowing from a barge in the inner harbor. The smell was worse — brine, offal, coal, and underneath all of it, the sweet-rot tang of fruit going bad in the heat. Veranesse in summer. Wonderful.
+The docks hit him like a wall. Noise first — fish being gutted on stone slabs, the screech of rail brakes somewhere above, a steamhorn bellowing from a barge in the inner harbor. The smell was worse — brine, offal, coal, and underneath all of it, the sweet-rot tang of fruit going bad in the heat. Veranesse in summer. Wonderful.
 
 The Registry of Sovereignty was the first building off the quay, which Jonah supposed was the point. You couldn't get into the city without walking through it. It was a long hall of pale stone that had been a customs house once, you could still see the old crest chiselled off over the door, and somebody had painted ALL WHO ENTER ARE SOVEREIGN across the lintel in gold letters that the salt was already eating.
 

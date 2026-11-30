@@ -84,13 +84,13 @@ Twenty-two silvers. More money than Jonah had held in his life. More than enough
 
 He went to the Underbelly alone. Mary offered to come. He said no. She called him an idiot again — her third-favorite word, after *copper* and *mine* — and let him go.
 
-The storm drain. The brick tunnel. The dripping dark. *Drip. Drip. Drip.* Left channel. Lanterns. The cistern opened up around him like the belly of a stone whale, and the market was thinner tonight — fewer vendors, fewer buyers, the weapons stalls half-packed, the air thick with smoke from a brazier someone had lit in the corner.
+The storm drain. The brick tunnel. The dripping dark. Left channel. Lanterns. The cistern opened up around him like the belly of a stone whale, and the market was thinner tonight — fewer vendors, fewer buyers, the weapons stalls half-packed, the air thick with smoke from a brazier someone had lit in the corner.
 
 The Khett with the sheet-music scars was still at the rope line. He looked at Jonah the way a shopkeeper looks at a customer who might actually have money this time.
 
 “Back,” the Khett said. Not a question.
 
-“Fifteen silvers.” Jonah held up the pouch. Shook it. The coins sang inside the leather — *chink-chink-chink* — the universal language of transaction.
+“Fifteen silvers.” Jonah held up the pouch. Shook it. The coins chinked inside the leather.
 
 The Khett took the pouch, opened it, counted. His scarred fingers were fast and precise. He bit one coin, checked the edge, nodded.
 
@@ -100,13 +100,13 @@ He walked to the third cage, produced a key from a chain around his neck, and un
 
 The girl inside didn’t move.
 
-She was exactly as he remembered — small, copper-haired, ears flat, amber eyes burning in the lamplight with pupils contracted to black slits. She was crouched in the back of the cage, tail wrapped tight around her ankles, and she was watching the open door the way a cornered animal watches an exit that might be a trap.
+She was exactly as he remembered — small, copper-haired, ears flat, eyes burning in the lamplight with pupils contracted to black slits. She was crouched in the back of the cage, tail wrapped tight around her ankles, and she was watching the open door the way a cornered animal watches an exit that might be a trap.
 
 “Out,” the Khett said. “You’re bought.”
 
 She came out slowly. Not compliant — cautious. Each step deliberate, her bare feet silent on the stone, her weight balanced on the balls of her feet like she was ready to bolt. She stood up straight for the first time and she was exactly as small as he’d estimated — five-two, barely, with a frame that was all wire and sinew and the particular leanness of someone who had been underfed for a long time. The rough-spun shift hung on her like a sack. Her legs were scratched. Her feet were filthy. Her hands — small, human-looking except for the nails, which curved faintly to points — were clenched at her sides.
 
-She looked at Jonah. Up at him — she barely reached his chest. Those amber eyes, huge in her angular face, the slit pupils widening in the dim light until they were almost round.
+She looked at Jonah. Up at him — she barely reached his chest. Her eyes were huge in her angular face, the slit pupils widening in the dim light until they were almost round.
 
 “This one?” she said. Her voice was higher than he’d expected — not small, not meek, but sharp and thin, like a blade that hadn’t been sharpened but could still cut. “This is the one buying me?”
 
@@ -150,7 +150,7 @@ Most of that was true.
 
 Silence. The brazier crackled. Somewhere in the cistern, a vendor was arguing with a buyer in Khett, their voices echoing off the domed ceiling.
 
-The girl stared at him. Those enormous amber eyes, slit pupils dilating and contracting as she processed — not just his words but his face, his posture, his scent probably, because Felinara could smell things humans couldn’t, and whatever she smelled, it made her head tilt sideways the way a cat’s does when it encounters something genuinely novel.
+The girl stared at him. Her pupils dilating and contracting as she processed — not just his words but his face, his posture, his scent probably, because Felinara could smell things humans couldn’t, and whatever she smelled, it made her head tilt sideways the way a cat’s does when it encounters something genuinely novel.
 
 “You spent fifteen silvers,” she said slowly, “to free a Felinara you don’t know.”
 
@@ -172,7 +172,7 @@ The girl stared at him. Those enormous amber eyes, slit pupils dilating and cont
 
 “I’m aware.”
 
-She chewed the inside of her cheek. Her tail had stopped puffing — the fur lay flat again, though it still twitched at the tip in an irritated rhythm, *flick-flick-flick*, like a metronome counting down to a decision.
+She chewed the inside of her cheek. Her tail had stopped puffing — the fur lay flat again, though it still twitched at the tip in an irritated rhythm, like somebody counting down to a decision.
 
 “Fine,” she said. “But I’m sleeping by the door. And if you touch me in the night, I’ll take your eyes out. I’m not being figurative. I will physically remove your eyeballs from your skull.”
 
@@ -190,7 +190,7 @@ She chewed the inside of her cheek. Her tail had stopped puffing — the fur lay
 
 “Of course you are.”
 
-She walked past him toward the tunnel entrance, bare feet slapping the stone — *pat-pat-pat-pat* — and he fell into step behind her because apparently that was his role now, following small angry women through dark spaces. Her ears swiveled backward, tracking him, making sure he stayed behind her and not beside her and certainly not in front of her. Her tail swished low behind her, the dark tip flicking back and forth with every step.
+She walked past him toward the tunnel entrance, bare feet slapping the stone, and he fell into step behind her because apparently that was his role now, following small angry women through dark spaces. Her ears swiveled backward, tracking him, making sure he stayed behind her and not beside her and certainly not in front of her. Her tail swished low behind her, the dark tip flicking back and forth with every step.
 
 “What’s your name?” he asked her back.
 
@@ -198,7 +198,7 @@ She walked past him toward the tunnel entrance, bare feet slapping the stone —
 
 “I just spent fifteen silvers on you. I’d like to know what to call you.”
 
-She glanced over her shoulder. Those amber eyes, catching the lantern light and throwing it back at him in bright coins of reflected gold.
+She glanced over her shoulder. Her eyes caught the lantern light and throwing it back at him in bright coins of reflected gold.
 
 “Sable,” she said. “And you didn’t spend fifteen silvers *on* me. You spent fifteen silvers on your own conscience. There’s a difference.”
 

@@ -8,13 +8,13 @@ He’d looked for her. Checked the Kettle. Checked Rosso’s. Checked three of t
 
 So he drank.
 
-Not well. Not with any craft or pacing or the controlled self-destruction of a man who knows his limits. He drank the way a fire burns — indiscriminately, consuming whatever was closest, generating heat and waste in equal measure. Dock gin at the Kettle. Something brown and nameless at a place called the Sow’s Ear that he didn’t remember entering. A bottle of Rekker whiskey shared with a one-armed sailor on the quay who told him a long story about a woman in the Jade Provinces that Jonah retained exactly none of.
+Badly, without any craft or pacing or the controlled self-destruction of a man who knows his limits. He drank the way a fire burns — indiscriminately, consuming whatever was closest, generating heat and waste in equal measure. Dock gin at the Kettle. Something brown and nameless at a place called the Sow’s Ear that he didn’t remember entering. A bottle of Rekker whiskey shared with a one-armed sailor on the quay who told him a long story about a woman in the Jade Provinces that Jonah retained exactly none of.
 
 By the time he made it back to Bent Street, the gaslights were doing that thing where they split into two gaslights and then recombined, and the stairs to his room had developed an adversarial relationship with his feet.
 
-*Thunk.* Knee against the bannister. “*Shit.*”
+Knee against the bannister. “*Shit.*”
 
-*Creak-creak-creak.* The stairs complaining under his weight.
+The stairs complaining under his weight.
 
 *BANG.* Shoulder against the doorframe. He hadn’t opened the door yet. He was leaning on the wall beside it, forehead pressed against the plaster, breathing. The world tilted. Righted itself. Tilted again.
 
@@ -50,11 +50,11 @@ Silence. Merciful, beautiful silence. The slaughterhouse exhaled through the win
 
 Then he heard her move.
 
-Not the usual shifting — the small adjustments she made in her corner, the tail-repositioning, the ear-twitching. This was different. Deliberate. The soft *pat-pat* of bare feet on floorboards, moving toward him. He felt her weight settle onto the edge of the mattress. Close. The straw compressed under her. He could feel the warmth of her — not touching, but near enough that the heat bridged the gap.
+Not the usual shifting — the small adjustments she made in her corner, the tail-repositioning, the ear-twitching. This was different. Deliberate. The soft pad of bare feet on floorboards, moving toward him. He felt her weight settle onto the edge of the mattress. Close. The straw compressed under her. He could feel the warmth of her — not touching, but near enough that the heat bridged the gap.
 
 He moved his arm from his face.
 
-She was sitting beside him, cross-legged, looking down at him with an expression he hadn’t seen before. Not the hostility. Not the sarcasm. Not the defensive bristle of a creature that had spent its life being grabbed and caged and used. Something softer. Cautious, but softer — like a hand reaching toward a flame, testing the distance.
+She was sitting beside him, cross-legged, looking down at him with an expression he hadn’t seen before. None of the hostility or the sarcasm or the defensive bristle of a creature that had spent its life being grabbed and caged and used. Something softer. Cautious, but softer — like a hand reaching toward a flame, testing the distance.
 
 “You look terrible,” she said quietly.
 
@@ -68,7 +68,7 @@ She was sitting beside him, cross-legged, looking down at him with an expression
 
 “You don’t have to help. That’s not your job. That’s not why I —”
 
-“I know why you freed me. You’ve told me. Repeatedly. *Ad nauseam.* You’re a good man with a savior complex and a guilty conscience and you freed me because slavery is wrong and you believe in sovereignty and it was the right thing to do. I *know*.” Her amber eyes held his. The slit pupils were wide in the dark — nearly round, the irises glowing faintly, the way cat eyes glow when the light catches the tapetum behind the retina. “But I’m not doing this because you bought me. I’m doing this because —”
+“I know why you freed me. You’ve told me. Repeatedly. *Ad nauseam.* You’re a good man with a savior complex and a guilty conscience and you freed me because slavery is wrong and you believe in sovereignty and it was the right thing to do. I *know*.” Her eyes held his. The slit pupils were wide in the dark — nearly round, the irises glowing faintly, the way cat eyes glow when the light catches the tapetum behind the retina. “But I’m not doing this because you bought me. I’m doing this because —”
 
 She stopped again. Her cheeks flushed — he could see it even in the moonlight, a darkening across her cheekbones, spreading to the tabby markings on her nose.
 
@@ -84,13 +84,13 @@ Jonah blinked. The spinning ceiling paused. “You’re —”
 
 “Sable, I can’t — you don’t owe me —”
 
-“I don’t *owe* you anything. I’ve been very clear about that. This isn’t payment. This isn’t gratitude. This isn’t a cage-girl doing what she’s been trained to do.” She turned back to face him, and the look in those amber eyes was fierce — the same ferocity he’d seen through the bars of the cage in the Underbelly, except now it was pointed at him, and underneath the ferocity was something raw and trembling and *hungry*. “I’ve wanted you to touch me since the evening at the pump. When you came back from the docks and took your shirt off to wash and I watched you through the window and I — I *wanted* — and I hated myself for wanting because wanting is what gets you put in a cage, wanting is how they *control* you, they breed Felinara to want, to need, to go into heat and become compliant and — and I’m not *compliant*, Jonah, I’m not, I’ll bite your fucking hand off if you try to *own* me, but I —”
+“I don’t *owe* you anything. I’ve been very clear about that. This isn’t payment. This isn’t gratitude. This isn’t a cage-girl doing what she’s been trained to do.” She turned back to face him, and the look in her eyes was fierce — the same ferocity he’d seen through the bars of the cage in the Underbelly, except now it was pointed at him, and underneath the ferocity was something raw and trembling and *hungry*. “I’ve wanted you to touch me since the evening at the pump. When you came back from the docks and took your shirt off to wash and I watched you through the window and I — I *wanted* — and I hated myself for wanting because wanting is what gets you put in a cage, wanting is how they *control* you, they breed Felinara to want, to need, to go into heat and become compliant and — and I’m not *compliant*, Jonah, I’m not, I’ll bite your fucking hand off if you try to *own* me, but I —”
 
 Her voice broke. Not tears. Something more structural. A load-bearing wall giving way.
 
 “I want you to use me,” she whispered. “Roughly. Not careful. You came back from that forest smelling of her and of *holding back* — all that holding back, I can smell it on your hands, it’s been coming off you for days —” Her nostrils flared. Her pupils blew wide. “I want that. I’ve never had it. I’ve been *touched* — the traders, the handlers, they touch you when they — to check your teeth, your —” She shuddered. A full-body tremor. “But nobody’s ever — I’ve never been with anyone the way I *want* to be with someone. It’s always been hands on me that I didn’t choose.”
 
-She looked at him with those amber eyes that were wet and blazing.
+She looked at him. Her eyes were wet and blazing.
 
 “I’m choosing you. Right now. While I can still think clearly enough to choose, because in about two hours the heat gets worse and I won’t be *choosing* anything, I’ll just be *needing*, and I’d rather the first time be a choice.”
 
@@ -180,7 +180,7 @@ He settled onto her. Not his full weight — he’d crush her — but enough tha
 
 He undid his trousers. She reached down and helped — her small clawed fingers working the buttons with surprising dexterity, pulling the fabric aside, and her hand closed around him, those curved nails pressing lightly against the shaft — a threat and a caress simultaneously — and she stroked him once, base to tip, her grip tight, her thumb smearing the wetness at the tip, and a sound came out of him that was embarrassing and involuntary and he didn’t care.
 
-“Big,” she murmured. Not a compliment. An observation. A nervous one. Calculating. Her amber eyes flicked down, measuring, and he felt her thighs tighten around him, her body tensing with the instinctive caution of a small creature confronting something larger than expected.
+“Big,” she murmured. Not a compliment. An observation. A nervous one. Calculating. Her eyes flicked down, measuring, and he felt her thighs tighten around him, her body tensing with the instinctive caution of a small creature confronting something larger than expected.
 
 “We can go slow —”
 
@@ -202,7 +202,7 @@ Not gentle. She’d asked for not-gentle and he gave her not-gentle — long, de
 
 “*NnnRRRhh — harder — HARDER —*”
 
-He gave her harder. The mattress was taking a beating — straw bursting through the seams, the frame slamming against the wall — *THUNK, THUNK, THUNK* — and through the wall the neighbor banged back — *THUMP THUMP* — and Sable laughed, wild and breathless, her head thrown back, ears flat, tail thrashing against the sheets.
+He gave her harder. The mattress was taking a beating — straw bursting through the seams, the frame slamming against the wall — *THUNK, THUNK, THUNK* — and through the wall the neighbor banged back, and Sable laughed, wild and breathless, her head thrown back, ears flat, tail thrashing against the sheets.
 
 “*Let them — hhh — let them hear — I don’t — AH — I don’t CARE —*”
 
@@ -216,7 +216,7 @@ Stillness.
 
 The purring continued. Softer now. A rumble. A hum. A lullaby made of vibration and breath.
 
-He lifted his head. She was looking at him. Those amber eyes — enormous, pupils slowly contracting from full-black back to slits as the arousal ebbed — and her face was flushed dark across the cheekbones and her lips were swollen and her copper hair was a disaster and she looked —
+He lifted his head. She was looking at him. Her eyes were enormous, the pupils slowly contracting from full-black back to slits as the arousal ebbed — and her face was flushed dark across the cheekbones and her lips were swollen and her copper hair was a disaster and she looked —
 
 Stunned. Like someone who’d been given something they’d stopped believing existed.
 
@@ -267,7 +267,7 @@ She was eating an apple. Because of course she was.
 
 “You’re naked.”
 
-“I’ve been naked for twelve hours. You’ve been inside me for most of them. The staring ship has sailed.” *Crunch.* She chewed. Swallowed. Those amber eyes slid to him. The pupils were dilated — not fully, but wider than daytime warranted. The heat, working on her from the inside. “I know why you and Mary aren’t talking.”
+“I’ve been naked for twelve hours. You’ve been inside me for most of them. The staring ship has sailed.” *Crunch.* She chewed. Swallowed. Her eyes slid to him. The pupils were dilated — not fully, but wider than daytime warranted. The heat, working on her from the inside. “I know why you and Mary aren’t talking.”
 
 Jonah rubbed his face. His back was on fire — her claws had left a roadmap of scratches across his shoulders and ribs that stung when he moved. His neck had bite marks. His thighs had bruises from her heels. Three rounds in one night with a Felinara in heat was apparently the biological equivalent of being mugged by a very affectionate wildcat.
 
@@ -283,7 +283,7 @@ He stared at the ceiling. The plaster crack that looked like a coastline. His ol
 
 “Why are you telling me this?”
 
-Sable set the apple core on the floor. Licked her fingers — a quick, feline motion, her tongue darting between each fingertip. She turned to face him fully, those enormous amber eyes catching the afternoon light and throwing it back in coins of liquid gold.
+Sable set the apple core on the floor. Licked her fingers — a quick, feline motion, her tongue darting between each fingertip. She turned to face him fully, her eyes catching the afternoon light.
 
 “Because you don’t have to lie awake over an old man’s story anymore.” Her voice was steady. Controlled. But he could see the flush building across her cheekbones — darker, spreading, the tabby marks disappearing into it. “I can do what those women did. Better.”
 
@@ -321,7 +321,7 @@ She repositioned. Quick, efficient, the movements precise — she’d been think
 
 From above, the angle was — *saints and furnaces*. He could see straight down into her open mouth. The pink of her tongue, flat and waiting. The back of her throat, relaxed, open. The architecture of her — the secondary palate she’d described, visible as a slight thickening behind the uvula, already shifting, the muscles rearranging themselves in a way no human throat could replicate.
 
-He stood at the edge of the bed. Looked down at her. She was upside down, her amber eyes looking up at his cock from below, and from this angle her face was alien and beautiful and completely, terrifyingly open.
+He stood at the edge of the bed. Looked down at her. She was upside down, her eyes looking up at his cock from below, and from this angle her face was alien and beautiful and completely, terrifyingly open.
 
 “Whenever you want,” she said. Her voice was calm. Her tail was not — it was lashing against the sheets in rapid strokes. “Go as deep as you want. As hard as you want. I’ll lock on when you’re in.”
 
@@ -335,7 +335,7 @@ The first two inches were familiar — the wet heat of a mouth, the pressure of 
 
 Then he hit the back of her throat and everything changed.
 
-Instead of tightening — instead of the clench and fight and *GHHK* that he’d felt with Mary — her throat *opened*. The muscles dilated in a wave, a rippling expansion that pulled him deeper, and the sensation was — his brain short-circuited trying to categorize it. Not just heat. Not just pressure. A *pull*. An active, muscular suction that drew his cock downward — from his perspective — into a channel that was tighter than anything he’d ever felt but *welcoming*, the muscles working with him instead of against him, and he slid deeper — four inches, five, six — until his entire shaft was buried in her throat and his balls pressed against the bridge of her upside-down nose and he could *see* it —
+Instead of tightening — instead of the clench and fight and *GHHK* that he’d felt with Mary — her throat *opened*. The muscles dilated in a wave, a rippling expansion that pulled him deeper, and the sensation was — his brain short-circuited trying to categorize it. More than heat or pressure. A *pull*. An active, muscular suction that drew his cock downward — from his perspective — into a channel that was tighter than anything he’d ever felt but *welcoming*, the muscles working with him instead of against him, and he slid deeper — four inches, five, six — until his entire shaft was buried in her throat and his balls pressed against the bridge of her upside-down nose and he could *see* it —
 
 The bulge. In her throat. The shape of his cock, visible through the pale skin of her neck, a distension that moved as he moved, and the sight of it — the visual evidence of how deep he was, the physical proof of her body accommodating him — made something snap in his brain.
 
@@ -351,7 +351,7 @@ Not slow. Not careful. Not measured.
 
 He fucked her throat with the accumulated fury of every frustrated, denied, complicated, shame-soaked moment since he’d stepped off the *Harren’s Wake*. Deep, brutal strokes that pushed the bulge in her throat down toward her chest and pulled it back, and the sounds were inhuman — wet, guttural, a churning *GLRK, GLRK, GLRK* that was louder and wetter and more obscene than anything he’d known was possible because this was *deeper*, this was past where human anatomy allowed, this was the full length of him disappearing into a throat that was built — *bred* — for this.
 
-Her legs tightened around his head. The scorpion lock — her thighs crushing his ears, her ankles crossed at his nape, pulling him deeper with every thrust. He couldn’t pull out even if he wanted to. She had him. Her heels dug into the base of his skull, her calves flexed against his jaw, and every time he drove in deep, her legs *pulled*, adding force, driving him that last impossible inch until his pelvis slammed against her face with a wet *SMACK* and her throat bulged and her purring vibrated through every inch of buried cock.
+Her legs tightened around his head. The scorpion lock — her thighs crushing his ears, her ankles crossed at his nape, pulling him deeper with every thrust. He couldn’t pull out even if he wanted to. She had him. Her heels dug into the base of his skull, her calves flexed against his jaw, and every time he drove in deep, her legs *pulled*, adding force, driving him that last impossible inch until his pelvis slammed against her face wetly and her throat bulged and her purring vibrated through every inch of buried cock.
 
 “*FUCK — hells — FUCK —*”
 
@@ -359,7 +359,7 @@ Spit was running — everywhere. Down her face, into her hair, pooling on the fl
 
 He looked down. Watched his cock slide in and out of her upside-down mouth. Watched her throat expand and contract around him. Watched the bulge travel up and down the column of her neck with each stroke. The visual was so filthy, so *anatomically explicit*, that his orgasm started building from a place he didn’t know existed — deeper than his balls, deeper than his groin, somewhere in the base of his spine where the most primitive wiring lived.
 
-He sped up. Lost what was left of his rhythm. Pure animal — hips jackhammering, hands gripping her throat and her hip, the mattress sliding across the floor, the frame slamming the wall — *BANG BANG BANG BANG* — and Sable took every stroke without flinching, her throat opening and closing around him in that impossible rippling wave, her purring now a roar, a vibration so intense it was almost painful, her legs locked around his skull like a vice —
+He sped up. Lost what was left of his rhythm. Pure animal — hips jackhammering, hands gripping her throat and her hip, the mattress sliding across the floor, the frame slamming the wall, and Sable took every stroke without flinching, her throat opening and closing around him in that impossible rippling wave, her purring now a roar, a vibration so intense it was almost painful, her legs locked around his skull like a vice —
 
 “*I’m — Sable — I can’t — I’m going to —*”
 
@@ -383,7 +383,7 @@ He staggered backward. Hit the wall. Slid down it until he was sitting on the fl
 
 Sable rolled over on the mattress. Slowly. She was a mess — spit and tears covering her face, her hair matted and wet, her throat visibly reddened, her eyes swollen. She coughed once — *khh* — cleared her throat, wiped her face with the back of her hand, and looked at him.
 
-She was smiling. Not the brat’s smirk. Not the defensive snarl. A real smile — exhausted, proud, and *satisfied* in a way that went deeper than the physical.
+She was smiling. A real smile — exhausted, proud, and *satisfied* in a way that went deeper than the physical.
 
 “So,” she rasped. Her voice was wrecked. Barely there. A whisper scraped across sandpaper. “Still thinking about that old man’s story?”
 
@@ -391,7 +391,7 @@ He couldn’t answer. He couldn’t form words. His brain was a smoking crater w
 
 Sable sat up. Winced — touched her throat, probed gently. Her accelerated healing was already working — the redness was fading, the swelling diminishing even as he watched. Felinara biology. Extraordinary.
 
-She crawled to the edge of the mattress. Looked down at him on the floor. Those amber eyes — softer now, the pupils slowly contracting back to slits, the fierceness banked. Her tail swayed behind her in slow, contented arcs.
+She crawled to the edge of the mattress. Looked down at him on the floor. Her eyes were softer now, the pupils slowly contracting back to slits, the fierceness banked. Her tail swayed behind her in slow, contented arcs.
 
 “My mother said the Scorpion was the technique that kept empresses loyal and emperors on their knees.” She tilted her head. That feline head-tilt — curious, appraising. “I think she was right.”
 

@@ -108,13 +108,13 @@ He got out. The cab went on up the hill without him. He stood on the corner by t
 
 He took the long way back, because the short way went past the Kettle and he didn't want to find out whether she was still in it.
 
-Sable was awake when he got in, sitting cross-legged by the door, chewing on something she'd scavenged — bread, it looked like — her amber eyes tracking him as he dropped onto the mattress.
+Sable was awake when he got in, sitting cross-legged by the door, chewing on something she'd scavenged — bread, it looked like — her eyes tracking him as he dropped onto the mattress.
 
 "You smell like the Crescent," she said flatly. Her ears rotated backward. Disapproval, apparently, had a specific ear position. "That flower. And a cab. And a courthouse, all those people waiting, and a fat man with a cold."
 
 "Yep."
 
-"And the forest still. And her." She took another bite of bread. Chewed. Those amber eyes, unblinking. "The small angry one. Mary. She was here at one o'clock. Asked through the door where you were, and I told her, because I don't lie for people. Then she sat on the steps for twenty minutes. Didn't knock again. Left."
+"And the forest still. And her." She took another bite of bread. Chewed. She didn't blink. "The small angry one. Mary. She was here at one o'clock. Asked through the door where you were, and I told her, because I don't lie for people. Then she sat on the steps for twenty minutes. Didn't knock again. Left."
 
 Something twisted in his chest. A knot pulling tighter.
 

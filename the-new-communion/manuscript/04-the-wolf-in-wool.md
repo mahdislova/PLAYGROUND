@@ -26,7 +26,7 @@ Ferris himself was a wiry little Calleni, five-five on a generous day, with a me
 
 “Ironworker.”
 
-“Same build, different scars.” *Whip-whip-whip* went the measuring tape — shoulders, arms, inseam, neck. Ferris worked like a man defusing a bomb: fast, precise, no wasted motion. “The Concord?”
+“Same build, different scars.” The measuring tape went round him — shoulders, arms, inseam, neck. Ferris worked like a man defusing a bomb: fast, precise, no wasted motion. “The Concord?”
 
 “Yes,” Mary said from the corner, where she was sitting on a crate eating an apple she’d definitely stolen.
 
@@ -70,11 +70,11 @@ He looked like money. Not old money — he didn’t have the posture for old mon
 
 The Harvest Concord Ball was held at the Ashburn Estate — a limestone palace at the top of the Crescent that looked like a cathedral had fucked a bank and the offspring had inherited the worst traits of both. Columns, arched windows, copper roof oxidized to pale green, gaslight blazing from every surface until the whole building glowed against the night sky like a lantern for rich moths.
 
-*Clip-clop-clip-clop* — carriages lined the circular drive, black lacquered wood and brass fittings, drawn by horses that were better fed than anyone in the Lowers. Footmen in livery opened doors. Women in silk and men in wool flowed up the marble steps in a perfumed river of entitlement.
+Carriages lined the circular drive, black lacquered wood and brass fittings, drawn by horses that were better fed than anyone in the Lowers. Footmen in livery opened doors. Women in silk and men in wool flowed up the marble steps in a perfumed river of entitlement.
 
 Jonah joined the current.
 
-His heart was hammering — *thud-thud-thud-thud* — fast enough that he could feel it in his fingertips inside the borrowed gloves. He kept his face neutral. His posture straight but not stiff. He held the invitation card loosely, the way a man holds something he’s held a hundred times before.
+His heart was hammering fast enough that he could feel it in his fingertips inside the borrowed gloves. He kept his face neutral. His posture straight but not stiff. He held the invitation card loosely, the way a man holds something he’s held a hundred times before.
 
 The door steward — a rigid specimen in a black tailcoat with a face like a disappointed hatchet — took the card, glanced at it, glanced at Jonah, and nodded.
 
@@ -193,7 +193,7 @@ Something shifted in her expression. Not softening — women like this didn’t 
 
 “That’s the first interesting thing you’ve said.”
 
-They looked at each other. The orchestra drifted through the glass doors behind them — something slower now, a waltz winding down into its final movement. Below, the garden party murmured. A woman laughed. A cork popped. *Fffsht.* The gaslights along the balustrade hissed softly, their flames dancing in the breeze.
+They looked at each other. The orchestra drifted through the glass doors behind them — something slower now, a waltz winding down into its final movement. Below, the garden party murmured. A woman laughed. A cork popped. The gaslights along the balustrade hissed softly, their flames dancing in the breeze.
 
 She was close enough that he could smell her perfume — not the heavy floral assault most of the women inside were wearing, but something lighter, sharper. Bergamot and orris and something warm underneath, like skin that had been in the sun. Close enough that he could see the faint pulse in her throat, just above the collarbone, and the way her chest rose and fell with each breath, the emerald silk shifting over her breasts like water disturbed by a stone beneath the surface.
 
@@ -265,4 +265,4 @@ He loosened the cravat as he walked. Unbuttoned the top of the shirt. The night 
 
 He said it once, under his breath, to nobody. Tasted it the way Mary had tasted his on the docks. Then he put it away, in the same locked compartment where he kept every other thing he wanted and couldn’t have, and walked faster toward Bent Street, where Mary would be waiting with the gin and the questions and the math of turning stolen silver into a girl in an iron cage who needed saving more than he needed whatever had just happened on that balcony.
 
-His boots hit the cobblestones in a hard, fast rhythm — *tak-tak-tak-tak* — and the city swallowed the sound the way it swallowed everything.
+He walked fast, and his boots were loud on the cobbles, and a dog barked at him the whole length of Rope Street and then lost interest.

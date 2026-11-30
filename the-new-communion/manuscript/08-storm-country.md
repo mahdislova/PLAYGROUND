@@ -18,7 +18,7 @@ Mary had a tent. Because Mary had everything. She pulled it from her pack — a 
 
 They crawled inside. Soaked. Both of them. Drenched to the fucking marrow, shaking, gasping, lying on their sides in a space roughly the size of a coffin built for a child.
 
-*PATTER-PATTER-PATTER-PATTER* — the rain on the canvas, inches above their faces. The wind howled. The trees groaned. Lightning strobed through the fabric in white flashes that turned everything into a series of frozen photographs — Mary’s face, close, wet, her dark auburn hair plastered to her skull, those green eyes wide and bright.
+The rain on the canvas, inches above their faces. The wind howled. The trees groaned. Lightning strobed through the fabric in white flashes that turned everything into a series of frozen photographs — Mary’s face, close, wet, her dark auburn hair plastered to her skull, those green eyes wide and bright.
 
 “Simple,” Jonah said. “You said simple.”
 
@@ -38,7 +38,7 @@ They crawled inside. Soaked. Both of them. Drenched to the fucking marrow, shaki
 
 “There are *definitely* wolves this close to Veranesse.”
 
-She glared at him. The lightning flashed again — *KRRACK* — and in the strobe he saw her jaw working, her teeth chattering, the gooseflesh running down her neck and disappearing into the soaked collar of the oversized man’s shirt.
+She glared at him. The lightning flashed again, and in the strobe he saw her jaw working, her teeth chattering, the gooseflesh running down her neck and disappearing into the soaked collar of the oversized man’s shirt.
 
 “Fine,” she said. “Turn around.”
 
@@ -66,7 +66,7 @@ Her shoulder was touching his. He could feel her shivering — fast, involuntary
 
 “You’re not fine. You’re hypothermic. Body heat is the only thing we’ve got. Come *here*.”
 
-Another *KRRACK* of lightning. In the flash he saw her face — the stubbornness, the calculation, the rapid-fire cost-benefit analysis happening behind those green eyes. Then the dark again.
+Another crack of lightning. In the flash he saw her face — the stubbornness, the calculation, the rapid-fire cost-benefit analysis happening behind those green eyes. Then the dark again.
 
 She moved closer. Not all at once — in increments, like a cat approaching something it wasn’t sure about. Her back pressed against his chest. Her shoulder blades against his pectorals. The curve of her spine against his stomach. He put his arm over her — there was nowhere else to put it, the tent was too narrow — and his hand settled against her stomach, fingers spread over the flat plane of her abdomen, and she was *cold*. Cold as river water.
 
@@ -234,7 +234,7 @@ She tilted her chin up. He looked down. In the dark, her green eyes caught the f
 
 “Don’t promise anything. I don’t trust promises. Just — don’t go out of your way to break it. That’s all I’m asking.”
 
-He kissed her forehead. She let him. For about three seconds. Then she flicked his ear — *thwip* — and rolled off him and curled up against his side with her back to him, pulling the one blanket — which had somehow stayed dry in the chaos — over both of them.
+He kissed her forehead. She let him. For about three seconds. Then she flicked his ear and rolled off him and curled up against his side with her back to him, pulling the one blanket — which had somehow stayed dry in the chaos — over both of them.
 
 “We’re going again in twenty minutes,” she said into the dark. “And this time you’re going to do that eastern thing.”
 

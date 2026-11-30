@@ -65,3 +65,11 @@ Tick `[x]` when fixed. Refer to items by ID ("fix C-6").
 - [x] Ch 9 "The Hill" replaces "Substitution": Peter arrested; Jonah goes to Jess; Moss bribed; Mary stood up at the Kettle.
 - [x] Ch 8, 10, 11, 13, 15 rewired; male cast added (Osric, Hadrin, Arno, Moss).
 - [ ] Consider giving Arno and Osric scenes in Act III and IV, and a male rival or ally inside the crew.
+
+## Prose pass (Dec 2026): done
+- [x] **P-1** "amber eyes": 21 down to 3.
+- [x] **P-2** "Not X. Not Y.": narration instances cut or rephrased in Ch 3, 10, 11. Kept where they're dialogue or deliberate rhythm (Ch 8 Mary, Ch 11 "Not slow. Not careful.", Ch 15 Jess).
+- [x] **P-4** Sound effects: 35 down to about 15. Kept: the Underbelly drip (Ch 3), Mary's *tak-tak-tak* boots (Ch 2, and the Ch 10 alley callback), one lightning crack, Sable's crunching, and cries inside sex scenes.
+- [x] **P-6** Chapter endings: Ch 4 and Ch 10 no longer end on "the indifferent city."
+- [ ] **Dashes**: deliberately *not* thinned in the original chapters. A test conversion read worse; in those chapters the dashes carry the voice. Leave for a human line-edit if wanted.
+- [ ] **P-3** ("the way a…", 12 left) and **P-7** (character-sheet introductions) left for the structural/editor pass.

@@ -62,15 +62,15 @@ She didn’t look up. Her finger was tracing a line on the map — a ventilation
 
 She looked up. Finally.
 
-Those green eyes hit him like a slap. Not angry — that he could have handled. Not sad — that he could have worked with. What he saw was worse than either. It was *nothing*. A deliberate, cultivated blankness, like someone had taken everything that had been in those eyes in the tent — the hunger, the vulnerability, the raw, terrifying honesty of *don’t break my heart* — and locked it in a box and dropped the box in the harbor.
+Those green eyes hit him like a slap. If she'd been angry he could have handled it, and if she'd been sad he could have worked with it. What he saw was worse than either. It was *nothing*. A deliberate, cultivated blankness, like someone had taken everything that had been in those eyes in the tent — the hunger, the vulnerability, the raw, terrifying honesty of *don’t break my heart* — and locked it in a box and dropped the box in the harbor.
 
 “We can talk after the briefing,” she said. “Brander has the floor plans for another hour before they go back to his source. Priorities.”
 
 She looked back down at the map.
 
-Jonah sat through the next forty-five minutes of operational planning with his jaw clenched so tight his molars ached. Brander walked them through the building — guard rotations, shift changes, the seventy-two-hour window, the rail schedules that determined when the platform was empty. Mary asked precise, clinical questions about lock types, vault specifications, and exit routes. She didn’t look at Jonah once. Not a glance. Not a flicker. She addressed her comments to Brander, to the map, to the cigarillo smoke drifting through the yellow light. Jonah might as well have been the bench he was sitting on.
+Jonah sat through the next forty-five minutes of operational planning with his jaw clenched so tight his molars ached. Brander walked them through the building — guard rotations, shift changes, the seventy-two-hour window, the rail schedules that determined when the platform was empty. Mary asked precise, clinical questions about lock types, vault specifications, and exit routes. She didn’t look at Jonah once. She addressed her comments to Brander, to the map, to the cigarillo smoke drifting through the yellow light. Jonah might as well have been the bench he was sitting on.
 
-When it was over, Brander rolled the map, tucked it inside his coat — it disappeared into the black leather like a mouse into a hole — and stood. The booth exhaled with relief. He dropped two coppers on the table for his gin, nodded at Mary, nodded at Jonah, and walked out, the walking stick *tap-tap-tapping* against the floorboards with each step, the crowd parting for him the way water parts for a ship’s hull.
+When it was over, Brander rolled the map, tucked it inside his coat — it disappeared into the black leather like a mouse into a hole — and stood. The booth exhaled with relief. He dropped two coppers on the table for his gin, nodded at Mary, nodded at Jonah, and walked out, the walking stick tapping against the floorboards with each step, the crowd parting for him the way water parts for a ship’s hull.
 
 The door closed. The gin house murmured. The bartender wiped a glass.
 
@@ -80,7 +80,7 @@ Mary stood. Gathered her things — a satchel, a knife she kept strapped to the 
 
 She kept walking.
 
-He followed her outside. The Lowers at dusk — the sky going purple above the rail trestles, gaslights flickering to life along the main streets, the air thick with coal smoke and fried fish from a vendor two alleys over. Mary turned left, heading north toward Bent Street, walking fast. Those heeled boots — *tak-tak-tak-tak* — that sharp, quick rhythm he’d recognize anywhere.
+He followed her outside. The Lowers at dusk — the sky going purple above the rail trestles, gaslights flickering to life along the main streets, the air thick with coal smoke and fried fish from a vendor two alleys over. Mary turned left, heading north toward Bent Street, walking fast. Those heeled boots, that sharp, quick rhythm he’d recognize anywhere.
 
 “Mary, stop.”
 
@@ -150,7 +150,7 @@ She was right. She was always right. He hated that about her. He hated it more r
 
 He walked home. The Lowers swallowed him the way they swallowed everything — without interest, without judgment, without the faintest suggestion that the city gave a shit about one more man who’d fucked up the only good thing that had happened to him since he’d stepped off a boat with eleven coppers and no plan.
 
-Sable was awake when he got back. Cross-legged by the door. Eating an apple — where she kept finding apples, he had no idea. Her amber eyes tracked him as he collapsed onto the mattress.
+Sable was awake when he got back. Cross-legged by the door. Eating an apple — where she kept finding apples, he had no idea. She watched him collapse onto the mattress.
 
 “The angry one came back,” she said. “While you were at the gin house. Stood outside for six minutes this time. Then she left.”
 
@@ -170,10 +170,10 @@ Something in Jonah’s chest cracked. Not broke — cracked. The way a load-bear
 
 He put the pillow over his face. It smelled like straw and tallow and the faintest trace of cedar, which was Mary’s scent, because she’d been on this mattress the night she planned the ball job and the pillow still held the ghost of her.
 
-Sable chewed her apple. *Crunch. Crunch. Crunch.*
+Sable chewed her apple, loudly.
 
 “You’re terrible at this,” she said. “All of it. Women. Choices. Being a person. Just comprehensively, impressively terrible.”
 
-He didn’t argue. There was nothing to argue with. The truth doesn’t care if you agree with it. It just sits there, crunching an apple, staring at you with amber eyes, waiting for you to catch up.
+He didn’t argue. There was nothing to argue with. The truth doesn’t care if you agree with it. It just sits there, crunching an apple, staring at you, waiting for you to catch up.
 
-The gaslight outside the window flickered. The slaughterhouse exhaled its nightly stink. And Jonah Wren lay on a straw mattress in a rented room in a city that owed him nothing, and added *Mary Grieve’s tears* to the list of things he’d broken that he didn’t know how to fix.
+Sable finished the apple and threw the core out of the window into the slaughterhouse yard, and something down there ate it.

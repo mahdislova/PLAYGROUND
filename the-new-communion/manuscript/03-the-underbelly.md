@@ -68,7 +68,7 @@ She wore a rough-spun shift that hung to mid-thigh — shapeless, colorless, the
 
 She was looking at him.
 
-Not with fear. Not with hope. With a kind of ferocious, unblinking assessment that reminded him — absurdly, immediately — of Mary. The same calculating stare. *What are you? What do you want? What can I get from you before you take what you came for?*
+With a kind of ferocious, unblinking assessment that reminded him — absurdly, immediately — of Mary. The same calculating stare. *What are you? What do you want? What can I get from you before you take what you came for?*
 
 Her ears flattened against her skull. A warning.
 
@@ -92,7 +92,7 @@ Jonah had no silvers. He had coppers. Fifteen silvers was — he did the math �
 
 The Khett’s expression said *what do you think, idiot* without moving a muscle.
 
-The girl in the cage hadn’t moved. Those amber eyes were still fixed on Jonah’s face, pupils contracted to thin black slits in the lamplight. Her ears were still flat. Her tail had tightened around her ankles. She looked like a coiled spring in a sack.
+The girl in the cage hadn’t moved. Her eyes were still fixed on Jonah’s face, pupils contracted to thin black slits in the lamplight. Her ears were still flat. Her tail had tightened around her ankles. She looked like a coiled spring in a sack.
 
 “I’ll get the money,” Jonah said.
 

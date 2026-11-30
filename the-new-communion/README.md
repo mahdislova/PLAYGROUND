@@ -15,6 +15,7 @@
 - `*italics*` for thoughts, ship names, emphasis. `**bold**` only in front matter.
 - Scene breaks: a line containing `* * *`.
 - `<!-- comments -->` are notes to ourselves; they never appear in exports.
+- **Em dashes: allowed, used on purpose.** Use them for cut-off dialogue ("I didn't —"), a sharp turn in a sentence, or an aside that needs to hit. Don't use them as default punctuation for every clause. Rough guide: a handful per chapter, not one per paragraph. (This overrides the human-register skill's "no em dashes" rule for this book.)
 - Merged "(continued)" chapters keep their old title in a comment at the scene break.
 
 ## How we work

@@ -74,7 +74,7 @@ Mary went red to the ears.
 
 * * *
 
-The Kettle was a dockside gin house three streets south that smelled of boiled cabbage. Mary went to the back, to a booth where you could see the door and the bar at once, and somebody was already in it.
+The Kettle was a dockside gin house three streets south of Bent Street that smelled like boiled cabbage and bad decisions. The sign above the door had been a copper kettle once, but salt air and neglect had turned it into a green lump that looked more like a tumor than a utensil. Inside, the light was the color of old piss, filtered through windows so caked with grime they might as well have been painted shut. Mary went to the back, to a booth where you could see the door and the bar at once, and somebody was already in it.
 
 Brander took up most of the booth. Not figuratively — *literally*. The man was enormous. Six-five, three hundred and change, with shoulders that could have served as a shelf for a moderately sized child. His head was shaved to stubble, revealing a scalp that was a topographical map of old scars — a knife wound above the left ear, a burn scar along the back of his skull, and something that looked like a bite mark on his right temple, which Jonah chose not to think about. His face was surprisingly delicate for a man his size — small dark eyes set deep beneath a prominent brow, a nose that had been broken and reset at least four times, and a mouth that was almost feminine in its fullness, currently pursed around the stub of a cigarillo that smoldered between fingers thick as sausages.
 

@@ -1,8 +1,6 @@
 # Chapter Ten: Business
 
-He found her at the Kettle — a dockside gin house three streets south of Bent Street that smelled like boiled cabbage and bad decisions. The sign above the door had been a copper kettle once but salt air and neglect had turned it into a green lump that looked more like a tumor than a utensil. Inside, the light was the color of old piss, filtered through windows so caked with grime they might as well have been painted shut.
-
-Mary was in the back, at a table that had been positioned specifically so its occupant could see both exits and the bar. Smart. The kind of seating choice you made when your line of work involved people who might want to kill you.
+He found her at the Kettle, in the same booth at the back as before, the one where you could see both doors and the bar at once.
 
 She wasn’t alone.
 

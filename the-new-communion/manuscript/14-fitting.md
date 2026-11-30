@@ -120,7 +120,19 @@ Jessamine looked at her. Mary saw her look at the man's shirt and the patched co
 
 "So you don't think I'm stupid."
 
-Mary didn't know what to say to that. She picked up the rotation sheets again and looked at them without reading them.
+Mary didn't know what to say to that, so she said the other thing. The thing she'd been carrying up Chandler's Row with the knife.
+
+"He sat in your cab," she said. "The morning after the storm. I sat in the Kettle."
+
+"I know." Jessamine didn't look away. "I saw your marks on him. His lip, and his neck. I asked him if you were kind to him."
+
+Mary hadn't expected that. "What did he say?"
+
+"That you were honest." Something went across Jessamine's face that might have been envy, and was gone. "I didn't send for him to take him from you. I sent for him because Peter was going to the Greystone and I had nobody else to ask. Both of those are true. I'm sorry it took him away from you all the same."
+
+Mary counted the pins in Jessamine's hair again. Still four that she could see.
+
+She picked up the rotation sheets again and looked at them without reading them.
 
 "You're poor," she said. "You know that? You think you are. The cab and the cloak and selling your frocks out the back door. I've been poor since I was born, Lady Ashburn, and you've never been poor a day in your life. Poor is when the frocks run out and there's nothing behind them."
 

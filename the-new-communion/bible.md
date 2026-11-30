@@ -24,8 +24,8 @@ Canon as it stands in the October 2026 draft. Entries marked **⚠** conflict wi
 - Tastes of clove and gin. Room 4. Keeps wigs. Has worked for eleven years.
 
 ### Sable — Felinara (cat-blood)
-- ⚠ **AGE NOT STATED. Must be established as an adult** (see issue C-1).
-- 5'2", about 90 lb, wiry and underfed. Ivory skin. Choppy copper-auburn hair to the jaw. Copper cat ears; a thin dark-tipped tail.
+- **22.** Stated by the Khett (Ch 3, "by her teeth") and by Sable herself (Ch 5). Always describe her as petite-adult; never compare her to a child.
+- 5'2", light and wiry, underfed when bought. Ivory skin. Choppy copper-auburn hair to the jaw. Copper cat ears; a thin dark-tipped tail.
 - Amber eyes with slit pupils. Tabby freckle markings on her cheeks, nose, collarbones, ribs and hips. Slightly long canines, retractable claws, curved toenails.
 - Bought for 15 silvers from the Khett in Ch 5. Sleeps by the door. Always eating apples.
 - Her mother was a trained courtesan in the old empire who escaped; her fate is hinted at, not told.
@@ -33,8 +33,8 @@ Canon as it stands in the October 2026 draft. Entries marked **⚠** conflict wi
 - Wears a rough-spun, colorless shift.
 
 ### Jessamine ("Jess")
-- 5'7"–5'8". Pale, with freckles on her collarbone and shoulder blades. ⚠ **Auburn/mahogany hair**, the third auburn lead (see issue C-9).
-- Dark navy eyes with grey flecks. Wears citrus-and-cedar perfume. ⚠ Mary also smells of cedar, so give Jess a different scent.
+- 5'7"–5'8". Pale, with freckles on her collarbone and shoulder blades. **Blonde: pale honey shading to ash.**
+- Dark navy eyes with grey flecks. Perfume: bergamot and orris. (Cedar belongs to Mary only.)
 - Wore an emerald silk gown at the Harvest Concord Ball. Has a mother (and possibly an aunt); escorted by Captain Aldric Thorne. Mother is pushing a "Hargrieve introduction."
 - Knows Jonah's real name and that he is impersonating Vell. Has told no one (so far).
 - Last seen: Ch 4.
@@ -45,7 +45,7 @@ Canon as it stands in the October 2026 draft. Entries marked **⚠** conflict wi
 - **Ferris**: Calleni tailor-forger on Chandler's Row, about 60, bald, wears spectacles. Made the midnight-blue suit for 8 coppers.
 - **Goss**: warehouse foreman.
 - **The Khett guard**: scars like sheet music; scar on his left palm from Sable's bite.
-- **Marks** (Markus Delaine, "Marks the Big"): south-docks boss. 6'5", over 300 lb, carries an ebony walking stick. ⚠ Name clashes with the "marks" currency (issue C-6).
+- **Brander** (Brander Delaine, "Big Brander"): south-docks boss. 6'5", over 300 lb, carries an ebony walking stick. (Renamed from "Marks" to avoid the currency clash.)
 - **Captain Aldric Thorne**: military; blond; possessive of Jess.
 - **The real Lord Ashmore Vell**: 53, 5'6", with a birthmark shaped like the Brevish Isles. Has spent two years in the eastern provinces.
 
@@ -63,20 +63,24 @@ Canon as it stands in the October 2026 draft. Entries marked **⚠** conflict wi
 - **Beast-kin**: Felinara (cat-blood) and Lupara (dog/wolf-blood).
 - **Distant places**: the Jade Provinces, the Burnt Coast, the Calleni Straits.
 - **Places in town**: the Burnt Rose (red lamp, two streets east of Bent Street), the Kettle (gin house, three streets south), the Sow's Ear, the Ashburn Estate (where the ball is held), the Greystone (prison; five-year minimum for impersonating a lord), the Meridian Exchange (heist target).
-- ⚠ **Real-world leaks to fix**: "Atlantic," Jesus/Christ/God oaths, mixed metric and imperial units (issue C-5).
+- **Oaths** (no real-world religion): *hells*, *damned*, *saints* / *saints and furnaces*, *every saint in the calendar*, *Liberty's tits* (Lowers and Leveller slang).
+- **Units**: imperial only (feet, yards, inches, pounds). No metric.
+- The ocean Jonah crossed is still unnamed. Name it if it's ever needed; never use "Atlantic."
 
-## Money ⚠ (issue C-6)
-- Used so far: 10 coppers = 1 silver. "Golds" exist (rate unknown). "Copper marks" appear in Ch 1. The heist pays "40,000 marks" with Jonah's cut at 4,000.
+## Money
+- The currency is the **mark**: copper marks ("coppers"), silver marks ("silvers"), gold marks ("golds").
+- 10 coppers = 1 silver; 10 silvers = 1 gold. Paper notes exist among the rich ("silver notes"). Large sums are stated in silver marks.
+- Heist: the payroll is 40,000 silver marks' worth, paid in gold coin. Jonah's cut is 4,000 silver marks (enough to buy a merchant-quarter house).
 - Prices: brothel hour 2c · room 2c/week · suit 8c · Sable 15s · dock wage 4c/shift.
-- ⚠ The ball haul is inconsistent: Mary estimates 40–50s and returns 22s after her cut, but Marks says "42s after her cut."
+- Ball haul: about 40s in goods; Mary fences it and Jonah nets 22s after her cut, which leaves 7s after buying Sable.
 
 ## Timeline (draft)
 - Day 1: landfall; Lina (Ch 1–2).
 - Day 2: starts at the warehouse.
 - Night 3: Mary tells him about the Underbelly. Night 4: he visits it and has until the end of the week to pay.
-- Day 4: meets Marks.
+- Day 4: meets Brander.
 - About 3 nights later: the ball. That same night: buys Sable (Ch 4–5).
 - About a week in: the storm job and the tent (Ch 6).
-- Next morning: Lina as substitute (Ch 7). That evening: the Kettle briefing and the alley (Ch 8).
+- Next morning: Lina as substitute (Ch 7). Noon: Mary talks to Sable through the door while Jonah sleeps. That evening: the Kettle briefing and the alley (Ch 8).
 - 3 days later: Sable's heat, Day 1 (Ch 9). Next afternoon: Day 2.
 - Heist: "the seventeenth," about 3 weeks after Ch 8.

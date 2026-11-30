@@ -8,7 +8,7 @@ Simple.
 
 What Mary hadn’t accounted for — what nobody had accounted for, because the weather service in Veranesse was about as reliable as a drunk compass — was the storm.
 
-It came out of the northwest like God had a grudge. One hour they were crouched in the bracken beside the switching station, watching the sky for the locomotive’s smoke trail. The next, the sky was black as a bruise from horizon to horizon and the wind was shaking the trees so hard the branches sounded like bones breaking. *CRACK. CRACK. CRACK.* Then the rain — not rain, not really, more like the ocean had been picked up and dropped sideways — sheets of water so dense you couldn’t see ten feet, hammering the canopy above them in a roar that swallowed every other sound.
+It came out of the northwest like the sky had a grudge. One hour they were crouched in the bracken beside the switching station, watching the sky for the locomotive’s smoke trail. The next, the sky was black as a bruise from horizon to horizon and the wind was shaking the trees so hard the branches sounded like bones breaking. *CRACK. CRACK. CRACK.* Then the rain — not rain, not really, more like the ocean had been picked up and dropped sideways — sheets of water so dense you couldn’t see ten feet, hammering the canopy above them in a roar that swallowed every other sound.
 
 “WE NEED TO MOVE!” Mary screamed, two feet from his ear, and he could barely hear her.
 
@@ -26,7 +26,7 @@ They crawled inside. Soaked. Both of them. Drenched to the fucking marrow, shaki
 
 “You said — and I’m quoting — *it’s a milk run, Jonah, we’ll be back before dark* —”
 
-“I said *shut up*.” She was shivering. They both were. The temperature had dropped twenty degrees in the space of an hour, and they were lying in soaked clothes in an uninsulated canvas tent in what was rapidly becoming the worst storm Jonah had experienced outside of the Atlantic crossing.
+“I said *shut up*.” She was shivering. They both were. The temperature had dropped twenty degrees in the space of an hour, and they were lying in soaked clothes in an uninsulated canvas tent in what was rapidly becoming the worst storm Jonah had experienced outside of ninety-two days on the *Wake*.
 
 “We need to get these clothes off,” he said.
 
@@ -70,7 +70,7 @@ Another *KRRACK* of lightning. In the flash he saw her face — the stubbornness
 
 She moved closer. Not all at once — in increments, like a cat approaching something it wasn’t sure about. Her back pressed against his chest. Her shoulder blades against his pectorals. The curve of her spine against his stomach. He put his arm over her — there was nowhere else to put it, the tent was too narrow — and his hand settled against her stomach, fingers spread over the flat plane of her abdomen, and she was *cold*. Cold as river water.
 
-“Christ, Mary.”
+“Hells, Mary.”
 
 “Don’t.” Her voice was tight. “Don’t make it a thing.”
 
@@ -118,7 +118,7 @@ She went still.
 
 “What do you want me to say?”
 
-“I want you to say something *honest* for once in your goddamn life.” She turned in his arms. Rolled over, facing him now, and in the dark he could feel the geometry of her — the smallness, the sharpness, the angry heat of her breath on his collarbone. Her hand was on his chest, palm flat, fingers spread. Not pushing him away. Not pulling him closer. Holding position. “You’ve been here a week. One week. And you’ve already fucked a whore, robbed a ball, freed a cat-girl, and fallen for a noble who wouldn’t spit on you if you were on fire. And I’m the one who set all of it up. Every single piece. I found you the room, the work, the fence, the invitation, the contact at the Burnt Rose. Me. Mary. And you look at me like I’m — like I’m *furniture*. Like I’m the table you put things on.”
+“I want you to say something *honest* for once in your damned life.” She turned in his arms. Rolled over, facing him now, and in the dark he could feel the geometry of her — the smallness, the sharpness, the angry heat of her breath on his collarbone. Her hand was on his chest, palm flat, fingers spread. Not pushing him away. Not pulling him closer. Holding position. “You’ve been here a week. One week. And you’ve already fucked a whore, robbed a ball, freed a cat-girl, and fallen for a noble who wouldn’t spit on you if you were on fire. And I’m the one who set all of it up. Every single piece. I found you the room, the work, the fence, the invitation, the contact at the Burnt Rose. Me. Mary. And you look at me like I’m — like I’m *furniture*. Like I’m the table you put things on.”
 
 “That’s not how I look at you.”
 
@@ -146,7 +146,7 @@ The rain thundered on the canvas. The wind screamed. His hand was on her lower b
 
 “Do what.”
 
-“That voice. That low — *that* — don’t do that to me, Jonah, because I swear to god if you start something right now and then pull back and give me some bullshit about timing or propriety or *it would complicate things*, I will stab you in this tent and leave your body for the wolves that definitely don’t exist.”
+“That voice. That low — *that* — don’t do that to me, Jonah, because I swear on every saint in the calendar, if you start something right now and then pull back and give me some bullshit about timing or propriety or *it would complicate things*, I will stab you in this tent and leave your body for the wolves that definitely don’t exist.”
 
 “I thought there weren’t wolves.”
 
@@ -291,7 +291,7 @@ There was something in her voice — underneath the bravado, underneath the shar
 
 He sat up. His back against the bundled packs they’d shoved to the rear of the tent. His legs out in front of him, slightly bent. She was between them, kneeling, her hands on his thighs. He could feel the heat of her palms through the thin layer of skin and muscle. His cock was fully hard now — had been since she’d said *time* — standing stiff against his stomach in the dark.
 
-“You’re already —” She stopped. Her fingers brushed him. Tentative. Not the rough, confident grab from earlier. Something more careful. Exploratory. “Christ, Jonah. You’ve been like this the whole twenty minutes?”
+“You’re already —” She stopped. Her fingers brushed him. Tentative. Not the rough, confident grab from earlier. Something more careful. Exploratory. “Saints, Jonah. You’ve been like this the whole twenty minutes?”
 
 “Closer to the whole hour.”
 
@@ -317,7 +317,7 @@ He pushed forward. Half an inch. An inch. Slow, careful, watching the feel of he
 
 “That’s good,” he said. “You’re doing good. Just — relax the jaw a little more. Let it — yeah. Like that.”
 
-She adjusted. Marginally. Her jaw dropped another centimeter and the pressure eased and he pushed a little deeper and hit the back of her mouth and —
+She adjusted. Marginally. Her jaw dropped another fraction of an inch and the pressure eased and he pushed a little deeper and hit the back of her mouth and —
 
 *“GHHK —”*
 

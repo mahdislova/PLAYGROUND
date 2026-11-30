@@ -110,7 +110,7 @@ She smelled different. He couldn’t have articulated it if asked — his human 
 
 “Listening? Yes. Felinara ears. They’re not decorative.” Her ears perked forward, proving the point. “I’ve heard you at the pump. I’ve heard you sleeping. I’ve heard you —” The flush deepened. ” — late at night, when you thought I was asleep. Your hand under the blanket. The sound your breathing makes when you — ”
 
-“*Christ*, Sable.”
+“*Hells*, Sable.”
 
 “I didn’t look. I wanted to. I didn’t.”
 
@@ -140,7 +140,7 @@ His hands found the hem of the shift. She grabbed his wrists — not stopping hi
 
 She was naked.
 
-Small. So small. Not fragile — her body was wire and sinew, lean muscle under ivory skin — but *small* in a way that made his hands feel enormous as they settled on her waist, fingers nearly meeting around her. Her breasts were slight — barely enough to cup, pale, with nipples the same dusky pink as her mouth, stiff in the warm air. Her stomach was flat, almost concave, the ribs showing faintly beneath the skin. Her hips were narrow but shaped — the genetic echo of curves that starvation had whittled down. The tabby markings continued down her body — faint, darker-than-skin freckling that traced her collarbones, scattered across her ribs, and thickened slightly at her hipbones in patterns that were almost symmetrical. Between her thighs — copper-auburn, a small neat triangle, already wet. He could see it glistening in the moonlight. He could *smell* it now — that sweet, musky scent, stronger than before, rolling off her in waves.
+Petite. Not fragile — hers was a grown woman’s body, wire and sinew, lean muscle under ivory skin — but compact in a way that made his hands feel enormous as they settled on her waist, fingers nearly meeting around her. Her breasts were small and high, a neat handful each, pale, with nipples the same dusky pink as her mouth, stiff in the warm air. Her stomach was flat, almost concave, the ribs showing faintly beneath the skin. Her hips were narrow but shaped — the genetic echo of curves that starvation had whittled down. The tabby markings continued down her body — faint, darker-than-skin freckling that traced her collarbones, scattered across her ribs, and thickened slightly at her hipbones in patterns that were almost symmetrical. Between her thighs — copper-auburn, a small neat triangle, already wet. He could see it glistening in the moonlight. He could *smell* it now — that sweet, musky scent, stronger than before, rolling off her in waves.
 
 Her tail unwound from her wrist and swayed behind her — slow, sinuous, the kind of movement she couldn’t fake.
 
@@ -152,7 +152,7 @@ Her tail unwound from her wrist and swayed behind her — slow, sinuous, the kin
 
 He grabbed her.
 
-Both hands around her waist, lifting — she weighed nothing, ninety pounds of fury and need — and she gasped as he pulled her onto his lap, her thighs splitting over his hips, and the contact — her bare cunt against the rough fabric of his trousers, pressing directly onto the hard line of his cock — made her back arch and her claws come out.
+Both hands around her waist, lifting — she was light, all wiry muscle and fury and need — and she gasped as he pulled her onto his lap, her thighs splitting over his hips, and the contact — her bare cunt against the rough fabric of his trousers, pressing directly onto the hard line of his cock — made her back arch and her claws come out.
 
 Actual claws. Short, curved, sharp as razors, extending from the tips of her fingers involuntarily, and they sank into his shoulders through his shirt and the pain was bright and immediate and he didn’t care — he *liked* it — because the small feral creature on his lap was rolling her hips against him and purring so hard the mattress was vibrating and the sounds coming out of her were not human, not entirely, something between a moan and a growl that resonated in his marrow.
 
@@ -162,7 +162,7 @@ He yanked his shirt off. Her claws found bare skin. Five points of sharp heat in
 
 “Harder,” she hissed against his throat. “Don’t hold back. I’m not *glass*. I’m not — *nnhh* — I’m not breakable —”
 
-He flipped her. One motion — his arm around her waist, rotating, and she was on her back on the mattress with him over her and the straw crunched and the frame groaned and she looked up at him with those enormous black-amber eyes and her copper ears pinned flat and her chest heaving and she was so *small* under him, so slight, his shadow covered her completely —
+He flipped her. One motion — his arm around her waist, rotating, and she was on her back on the mattress with him over her and the straw crunched and the frame groaned and she looked up at him with those enormous black-amber eyes and her copper ears pinned flat and her chest heaving and she was compact beneath him, a grown woman built small and fierce, his shadow covering her completely —
 
 “*Yes,*” she breathed. “*Like that. Over me. I want to feel your weight —*”
 
@@ -267,7 +267,7 @@ Jonah rubbed his face. His back was on fire — her claws had left a roadmap of 
 
 “You heard —”
 
-“Everything. Every conversation, every argument, every time she sat on the steps outside deciding whether to knock. I hear *everything*, Jonah. These —” She flicked one copper ear. ” — aren’t decorative. I heard you in the tent. I heard her gagging. I heard her crying in the alley.” A pause. The tail stopped swaying. “I heard you at Lina’s. Through the *building*. I heard the table.”
+“Everything. Every conversation, every argument, every time she sat on the steps outside deciding whether to knock. I hear *everything* that happens near this room, Jonah. These —” She flicked one copper ear. ” — aren’t decorative. And what I can’t hear, I smell. You came back from that forest smelling of her and of not finishing. You came back from Lina’s smelling of a wig and rosewater and a fight you’d had with yourself.” A pause. The tail stopped swaying. “And Mary told me the rest. Through the door, at noon, while you slept. She needed someone to be angry at you with.”
 
 He stared at the ceiling. The plaster crack that looked like a coastline. His old friend.
 
@@ -309,7 +309,7 @@ Jonah’s cock was so hard it was pulsing visibly, each heartbeat sending a thro
 
 She repositioned. Quick, efficient, the movements precise — she’d been thinking about this. She lay on her back on the mattress, then slid upward until her head hung off the edge, her copper hair dangling toward the floor, her throat stretched long and straight — a clean, unbroken line from her open mouth down through her neck. Her back arched slightly, her small breasts pointing toward the ceiling, her stomach taut, her legs drawn up with her knees bent.
 
-From above, the angle was — *Christ*. He could see straight down into her open mouth. The pink of her tongue, flat and waiting. The back of her throat, relaxed, open. The architecture of her — the secondary palate she’d described, visible as a slight thickening behind the uvula, already shifting, the muscles rearranging themselves in a way no human throat could replicate.
+From above, the angle was — *saints and furnaces*. He could see straight down into her open mouth. The pink of her tongue, flat and waiting. The back of her throat, relaxed, open. The architecture of her — the secondary palate she’d described, visible as a slight thickening behind the uvula, already shifting, the muscles rearranging themselves in a way no human throat could replicate.
 
 He stood at the edge of the bed. Looked down at her. She was upside down, her amber eyes looking up at his cock from below, and from this angle her face was alien and beautiful and completely, terrifyingly open.
 
@@ -343,7 +343,7 @@ He fucked her throat with the accumulated fury of every frustrated, denied, comp
 
 Her legs tightened around his head. The scorpion lock — her thighs crushing his ears, her ankles crossed at his nape, pulling him deeper with every thrust. He couldn’t pull out even if he wanted to. She had him. Her heels dug into the base of his skull, her calves flexed against his jaw, and every time he drove in deep, her legs *pulled*, adding force, driving him that last impossible inch until his pelvis slammed against her face with a wet *SMACK* and her throat bulged and her purring vibrated through every inch of buried cock.
 
-“*FUCK — Jesus — FUCK —*”
+“*FUCK — hells — FUCK —*”
 
 Spit was running — everywhere. Down her face, into her hair, pooling on the floor beneath her dangling head. Her eyes were squeezed shut, tears streaming from the corners — not pain, not distress, the involuntary waterworks of a throat being used at maximum capacity — and her hands were on his thighs, claws out, all ten points sunk into the muscle, anchoring, holding, not pushing away, *pulling closer*.
 
@@ -359,7 +359,7 @@ Not a reflex. A *technique*. A deliberate, rhythmic, rolling contraction of her 
 
 He came.
 
-Not like the other times. Not like Lina, not like Mary, not like any woman or any hand or any desperate Atlantic-crossing fantasy. This was different in *kind* — a full-body seizure that started in his balls and rolled up his spine and out through every extremity simultaneously, his hands locking on her throat, his hips stuttering, his vision whiting out completely as he pulsed — once, twice, three times, four, five — each one a convulsion that emptied him deeper into her throat than he’d known was possible, and she swallowed every pulse, her throat working around him in perfect synchronization, the muscles contracting with each spurt, pulling it down, taking it, *draining* him —
+Not like the other times. Not like Lina, not like Mary, not like any woman or any hand or any desperate fantasy from the crossing. This was different in *kind* — a full-body seizure that started in his balls and rolled up his spine and out through every extremity simultaneously, his hands locking on her throat, his hips stuttering, his vision whiting out completely as he pulsed — once, twice, three times, four, five — each one a convulsion that emptied him deeper into her throat than he’d known was possible, and she swallowed every pulse, her throat working around him in perfect synchronization, the muscles contracting with each spurt, pulling it down, taking it, *draining* him —
 
 “*AHHH — FUCK — FUCK — SABLE — FUUUCK —*”
 
@@ -385,7 +385,7 @@ She crawled to the edge of the mattress. Looked down at him on the floor. Those 
 
 “My mother said the Scorpion was the technique that kept empresses loyal and emperors on their knees.” She tilted her head. That feline head-tilt — curious, appraising. “I think she was right.”
 
-She extended one small hand. He took it. She pulled — or tried to, she weighed ninety pounds and had the leverage of a child — and he hauled himself up and collapsed onto the mattress beside her and she curled into him immediately, her face against his chest, her ear over his heart, her tail wrapping around his thigh, and the purring started up again — low, steady, a satisfied frequency that resonated through his ribs and settled somewhere behind his sternum.
+She extended one small hand. He took it. She pulled — or tried to, she was half his weight and had none of his leverage — and he hauled himself up and collapsed onto the mattress beside her and she curled into him immediately, her face against his chest, her ear over his heart, her tail wrapping around his thigh, and the purring started up again — low, steady, a satisfied frequency that resonated through his ribs and settled somewhere behind his sternum.
 
 “Day Two,” she murmured against his skin. “We’ve got tonight and all of tomorrow.”
 

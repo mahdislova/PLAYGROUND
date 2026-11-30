@@ -16,7 +16,7 @@ The gangplank dropped. Bodies surged.
 
 Jonah let them go first. Immigrants, most of them — Brevish, Calleni, a handful of Rekkers from the eastern provinces with their wool caps and suspicious eyes. They shuffled down the plank with the hollow enthusiasm of people who’d been promised something they didn’t quite believe in yet. The New Communion. The great experiment. Sovereignty for all, allegedly. Parliament without kings.
 
-Jonah believed in sovereignty the way he believed in weather — it existed, it happened to you, and you couldn’t do a goddamn thing about who was standing in the rain.
+Jonah believed in sovereignty the way he believed in weather — it existed, it happened to you, and you couldn’t do a damned thing about who was standing in the rain.
 
 He walked down the gangplank with his bag over his shoulder and his jaw set.
 
@@ -44,7 +44,7 @@ Her eyes were green. Not poetic green, not emerald or jade or any of that horses
 
 “I was steadying myself. The plank’s wet.”
 
-“You were four meters from the plank.”
+“You were four yards from the plank.”
 
 She tried to twist free. He held. She was strong for her size but he had sixty pounds on her and the leverage of a man who’d spent his twenties pulling molten iron.
 

@@ -128,7 +128,7 @@ Jonah looked at her. She looked at Jonah. The lamplight guttered between them.
 
 “I didn’t mean —”
 
-“I know what you *meant*. Every man who buys a Felinara *means* the same thing. Take her home, use her up, throw her out when you’re bored. Or keep her chained to the bed for whenever you get the urge. I’ve heard the stories. My mother told me before she —” She stopped. Something hard crossed her face, like a door slamming. “I’m not your fuck-toy, human.”
+“I know what you *meant*. Every man who buys a Felinara *means* the same thing. Take her home, use her up, throw her out when you’re bored. Or keep her chained to the bed for whenever you get the urge. I’ve heard the stories. My mother told me before she —” She stopped. Something hard crossed her face, like a door slamming. “I’m twenty-two years old, not some kitten you can tame. I’m not your fuck-toy, human.”
 
 “I don’t want a fuck-toy.”
 
@@ -138,7 +138,7 @@ Jonah looked at her. She looked at Jonah. The lamplight guttered between them.
 
 “Or maybe you want the exotic experience. That’s the popular one. Never had a cat-blood before, want to see if the stories are true, do we *purr*, are we flexible, is it different *down there* —”
 
-“*Jesus Christ* — I’m trying to *free* you —”
+“*Liberty’s tits* — I’m trying to *free* you —”
 
 She stopped. Blinked. Her ears came up half an inch — an involuntary twitch, like a signal she hadn’t meant to send.
 

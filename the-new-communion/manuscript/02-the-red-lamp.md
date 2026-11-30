@@ -44,7 +44,7 @@ Della whistled — sharp, two-fingered, loud as a rail brake — and a woman cam
 
 Jonah’s brain went blank.
 
-She was tall. Five-nine, easy. Dark-skinned, deep brown with copper undertones that caught the lamplight like she was generating her own heat. Black hair, loose, heavy, falling past her shoulders in waves that moved when she breathed. She wore a silk robe, pale blue, thin as tissue, tied loosely at the waist, and underneath it — nothing. Not a goddamn thing. He could see everything through the fabric. The full, heavy curve of her tits, nipples pressing dark against the silk. The dip of her waist. The swell of her hips. The shadow between her thighs. She walked down those stairs like she had all night and knew exactly what every man in the room was thinking, and she was right, because every man in the room was thinking the same thing.
+She was tall. Five-nine, easy. Dark-skinned, deep brown with copper undertones that caught the lamplight like she was generating her own heat. Black hair, loose, heavy, falling past her shoulders in waves that moved when she breathed. She wore a silk robe, pale blue, thin as tissue, tied loosely at the waist, and underneath it — nothing. Not a damned thing. He could see everything through the fabric. The full, heavy curve of her tits, nipples pressing dark against the silk. The dip of her waist. The swell of her hips. The shadow between her thighs. She walked down those stairs like she had all night and knew exactly what every man in the room was thinking, and she was right, because every man in the room was thinking the same thing.
 
 “Lina,” Della said. “Mary’s boy. Fresh off the boat, three months dry. Don’t kill him.”
 
@@ -90,7 +90,7 @@ He yanked it over his head. She ran her hands down his chest, fingernails draggi
 
 Her hand dropped between them. She palmed his cock through the trousers — wrapped her fingers around the shape of it and squeezed, slow, deliberate, and his hips bucked up involuntarily.
 
-“*Jesus* —”
+“*Hells* —”
 
 “Mmhm. Big boy came hungry.” She was already working his belt, fingers quick and practiced, popping the buckle, tugging the leather free. She undid the buttons and reached inside, and her hand closed around him skin to skin — warm, firm, knowing — and Jonah’s head dropped back and he stared at the ceiling and his vision went white at the edges.
 
@@ -175,7 +175,7 @@ He slid both hands into that heavy black hair. It was thick, warm, slightly damp
 
 He guided himself in. Slow. The head of his cock slid past her lips, over her tongue — hot, wet, impossibly soft — and she held still. Completely still. Mouth open, jaw relaxed, tongue flat, eyes up. Waiting. This was the difference. A regular fuck with the mouth, she’d be moving, bobbing, working him with lips and tongue. This was the opposite. She was terrain. He was the one moving through it.
 
-He pushed deeper. Felt the back of her mouth. Her throat tightened for a second — a reflexive clench — then relaxed, deliberately, muscles letting go one by one like she was unlocking a series of doors. The old Sereshi trader hadn’t lied. The sensation was different. Tighter. Hotter. Every ridge and texture of her mouth amplified because *he* was the one controlling the motion, and his brain was registering every millimeter of movement as deliberate, chosen, his.
+He pushed deeper. Felt the back of her mouth. Her throat tightened for a second — a reflexive clench — then relaxed, deliberately, muscles letting go one by one like she was unlocking a series of doors. The old Sereshi trader hadn’t lied. The sensation was different. Tighter. Hotter. Every ridge and texture of her mouth amplified because *he* was the one controlling the motion, and his brain was registering every fraction of an inch of movement as deliberate, chosen, his.
 
 He pulled back. Pushed in again. Slow, finding the rhythm. Her hands stayed on her thighs. Her eyes stayed up, locked on his face, and there was something in those eyes — not submission, nothing that passive — more like *partnership*. A woman who was very good at being still in a way that required more skill than movement ever could.
 
@@ -195,7 +195,7 @@ It hit him faster than he expected. She’d warned him. Thirty seconds, she’d 
 
 She grabbed his hips. Not tapping out. Pulling him *in*. Deeper. Holding him there. Her throat worked — *glk, glk, glk* — swallowing around him as he came, and the sensation of that — the tight, rhythmic pressure of her throat milking him while his cock pulsed — was so intense that his knees buckled and he had to brace one hand against the wall to keep from going down.
 
-“*Ahhhh — Christ —*”
+“*Ahhhh — hells —*”
 
 His vision went grey. His ears rang. He was pretty sure he said something else but couldn’t remember what because his brain had temporarily vacated the premises.
 

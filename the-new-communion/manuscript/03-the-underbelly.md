@@ -76,13 +76,13 @@ The words were out before he’d decided to say them. His mouth had made a decis
 
 The Khett guard looked at him. Looked at the cage. Looked back.
 
-“The Felinara?” A shrug. “Runt stock. Low labor value. Caught her topside three weeks ago, living in a drain pipe, stealing fish from the market. No training, no breeding papers, no compliance conditioning. She bites.” He held up his left hand. A fresh scar ran across the meat of his palm. “Fifteen silvers.”
+“The Felinara?” A shrug. “Small stock. Low labor value. Twenty-two, by her teeth — old for unregistered. Caught her topside three weeks ago, living in a drain pipe, stealing fish from the market. No training, no breeding papers, no compliance conditioning. She bites.” He held up his left hand. A fresh scar ran across the meat of his palm. “Fifteen silvers.”
 
 Jonah had no silvers. He had coppers. Fifteen silvers was — he did the math — a hundred and fifty coppers. Nearly ten weeks of dock wages, assuming he didn’t eat or pay rent.
 
 “Ten,” Jonah said.
 
-“Fifteen. She’s young. Good teeth. Another buyer wants her for a private household, but he hasn’t come back with the coin yet. You bring fifteen silvers by end of week, she’s yours. You don’t, she goes to him.”
+“Fifteen. Grown, healthy, good teeth. Another buyer wants her for a private household, but he hasn’t come back with the coin yet. You bring fifteen silvers by end of week, she’s yours. You don’t, she goes to him.”
 
 “What does he want her for?”
 

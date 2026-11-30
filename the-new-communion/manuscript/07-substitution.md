@@ -128,7 +128,7 @@ He pulled out. Lina gasped — *“HAAAHH”* — chest heaving, spit pouring do
 
 “Bend over.”
 
-She didn’t hesitate. She stood — legs shaking, Christ, her legs were actually shaking — and turned to the small table by the window. It was narrow, wooden, the kind that held a washbasin and nothing else. She swept the basin to the floor — *CRASH* — and bent forward over the table, her forearms flat on the surface, the white shirt riding up over her hips, and she looked back over her shoulder at him through the auburn wig and her ruined makeup and said:
+She didn’t hesitate. She stood — legs shaking, hells, her legs were actually shaking — and turned to the small table by the window. It was narrow, wooden, the kind that held a washbasin and nothing else. She swept the basin to the floor — *CRASH* — and bent forward over the table, her forearms flat on the surface, the white shirt riding up over her hips, and she looked back over her shoulder at him through the auburn wig and her ruined makeup and said:
 
 “Don’t hold back.”
 

@@ -6,43 +6,43 @@ Mary was in the back, at a table that had been positioned specifically so its oc
 
 She wasn’t alone.
 
-Marks took up most of the booth. Not figuratively — *literally*. The man was enormous. Six-five, three hundred and change, with shoulders that could have served as a shelf for a moderately sized child. His head was shaved to stubble, revealing a scalp that was a topographical map of old scars — a knife wound above the left ear, a burn scar along the back of his skull, and something that looked like a bite mark on his right temple, which Jonah chose not to think about. His face was surprisingly delicate for a man his size — small dark eyes set deep beneath a prominent brow, a nose that had been broken and reset at least four times, and a mouth that was almost feminine in its fullness, currently pursed around the stub of a cigarillo that smoldered between fingers thick as sausages.
+Brander took up most of the booth. Not figuratively — *literally*. The man was enormous. Six-five, three hundred and change, with shoulders that could have served as a shelf for a moderately sized child. His head was shaved to stubble, revealing a scalp that was a topographical map of old scars — a knife wound above the left ear, a burn scar along the back of his skull, and something that looked like a bite mark on his right temple, which Jonah chose not to think about. His face was surprisingly delicate for a man his size — small dark eyes set deep beneath a prominent brow, a nose that had been broken and reset at least four times, and a mouth that was almost feminine in its fullness, currently pursed around the stub of a cigarillo that smoldered between fingers thick as sausages.
 
 He wore a coat — black, leather, long enough to brush his calves — over a waistcoat of dark burgundy that strained across his barrel chest. Gold chain. Gold rings — four of them, two per hand, heavy enough to double as knuckledusters. A walking stick leaned against the booth beside him — ebony, silver-capped, with a weighted head that was absolutely, definitely a weapon.
 
-This was Marks. Markus Delaine, technically, but nobody called him that because nobody who called him that tended to keep their teeth. The Lowers called him Marks the Big, which was unimaginative but accurate. He ran the south docks — smuggling, fencing, protection, and a loan operation that charged interest rates best described as *theological*. Not the biggest kingpin in Veranesse. Not the most dangerous. But the most *accessible* — the man you went to when you needed work that paid real coin and didn’t mind that the work involved breaking several Communion laws simultaneously.
+This was Brander. Brander Delaine, technically, but nobody called him Delaine because nobody who called him that tended to keep their teeth. The Lowers called him Big Brander, which was unimaginative but accurate. He ran the south docks — smuggling, fencing, protection, and a loan operation that charged interest rates best described as *theological*. Not the biggest kingpin in Veranesse. Not the most dangerous. But the most *accessible* — the man you went to when you needed work that paid real coin and didn’t mind that the work involved breaking several Communion laws simultaneously.
 
-Mary had introduced Jonah to Marks on day four. Marks had looked at Jonah the way a man looks at a new hammer — evaluating weight, grip, and how much damage it could do to a specific surface. He’d apparently liked what he saw, because the cargo intercept — the job that had ended in the storm and the tent and the whole catastrophe — had been a Marks job. First of several, if things went well.
+Mary had introduced Jonah to Brander on day four. Brander had looked at Jonah the way a man looks at a new hammer — evaluating weight, grip, and how much damage it could do to a specific surface. He’d apparently liked what he saw, because the cargo intercept — the job that had ended in the storm and the tent and the whole catastrophe — had been a Brander job. First of several, if things went well.
 
 Things had not gone well. But not because of the job.
 
 Mary didn’t look up when Jonah approached the table. She was studying a hand-drawn map spread across the surface — charcoal on brown paper, detailed, showing what looked like the interior layout of a building. Rail station, maybe. Or a warehouse. Her dark auburn hair was tied back in the usual messy knot, the bent nail glinting dull in the lamplight. She wore the man’s shirt. The corset. The cut-off trousers. Same as always. As if nothing had changed. As if there hadn’t been a tent and a storm and her mouth on his cock and her voice saying *I want to be the one you think about.*
 
-Marks looked up. The cigarillo glowed orange as he inhaled. *Fffhhhh.* Smoke curled from his nostrils.
+Brander looked up. The cigarillo glowed orange as he inhaled. *Fffhhhh.* Smoke curled from his nostrils.
 
 “Wren.” His voice was deep enough to register as seismic activity. A bass rumble that came from somewhere in his chest cavity and arrived at your ears having traveled through several geological layers. “Sit.”
 
-Jonah sat. The bench creaked under even his weight, which meant it was performing a daily miracle holding Marks.
+Jonah sat. The bench creaked under even his weight, which meant it was performing a daily miracle holding Brander.
 
-“Mary’s been filling me in on the Concord haul,” Marks said, tapping ash onto the floor. “Forty-two silvers. After her cut. Impressive, for a first-timer.” Those small dark eyes fixed on Jonah with the evaluative patience of a man who’d been in the crime business long enough to know that first impressions were usually wrong and second impressions were usually worse. “Means you can move through the Crescent without shitting yourself. That’s useful.”
+“Mary’s been filling me in on the Concord haul,” Brander said, tapping ash onto the floor. “Forty silvers’ haul. Twenty-two to you after her cut. Impressive, for a first-timer.” Those small dark eyes fixed on Jonah with the evaluative patience of a man who’d been in the crime business long enough to know that first impressions were usually wrong and second impressions were usually worse. “Means you can move through the Crescent without shitting yourself. That’s useful.”
 
 “Thanks.”
 
-“Wasn’t a compliment. It’s a job requirement.” Marks leaned forward. The table groaned. He tapped the charcoal map with one massive finger. “The Meridian Exchange. Central hub for the northern rail network. Handles all freight manifests, customs declarations, and — more relevantly — the payroll vault for the Communion Rail Authority.”
+“Wasn’t a compliment. It’s a job requirement.” Brander leaned forward. The table groaned. He tapped the charcoal map with one massive finger. “The Meridian Exchange. Central hub for the northern rail network. Handles all freight manifests, customs declarations, and — more relevantly — the payroll vault for the Communion Rail Authority.”
 
 Jonah looked at the map. The building was big — three stories, multiple wings, a rail platform on the east side. A vault was marked in the basement level, behind what looked like two security doors and a guard station.
 
-“Payroll for the entire northern network comes through once a month,” Marks continued. “Gold. Not paper, not promissory notes. Actual coin. Forty thousand marks, give or take. It sits in the vault for seventy-two hours before it’s distributed to the regional stations.”
+“Payroll for the entire northern network comes through once a month,” Brander continued. “Gold. Not paper, not promissory notes. Actual coin. Forty thousand silver marks’ worth, give or take. It sits in the vault for seventy-two hours before it’s distributed to the regional stations.”
 
 “You want to rob a government vault,” Jonah said.
 
-“I want to rob a government vault,” Marks confirmed, as casually as a man ordering lunch. “I need a team. Mary for the planning and the inside work. You for the Crescent-facing element — the suit, the manners, the ability to walk into a room full of officials without looking like a dock rat. And a few others I’m sourcing.”
+“I want to rob a government vault,” Brander confirmed, as casually as a man ordering lunch. “I need a team. Mary for the planning and the inside work. You for the Crescent-facing element — the suit, the manners, the ability to walk into a room full of officials without looking like a dock rat. And a few others I’m sourcing.”
 
 “When?”
 
-“Three weeks. The next payroll shipment arrives on the seventeenth. We plan, we prepare, we execute. Your cut would be —” He glanced at Mary. She held up four fingers without looking up from the map. “Four thousand marks.”
+“Three weeks. The next payroll shipment arrives on the seventeenth. We plan, we prepare, we execute. Your cut would be —” He glanced at Mary. She held up four fingers without looking up from the map. “Four thousand silver marks.”
 
-Four thousand. Jonah’s brain stalled. Four thousand marks was — he didn’t even have a frame of reference. It was more than he’d made in his entire life at the Aldworth Foundry. It was enough to buy a house in the merchant quarter. It was enough to —
+Four thousand. Jonah’s brain stalled. Four thousand silver marks was — he didn’t even have a frame of reference. It was more than he’d made in his entire life at the Aldworth Foundry. It was enough to buy a house in the merchant quarter. It was enough to —
 
 “I’m in,” he said. “But I need to — Mary, can we talk?”
 
@@ -50,17 +50,17 @@ She didn’t look up. Her finger was tracing a line on the map — a ventilation
 
 “About what?”
 
-“About —” He glanced at Marks. “Privately.”
+“About —” He glanced at Brander. “Privately.”
 
 “I’m busy.”
 
 “Mary.”
 
-“The ventilation access on the east wing is too narrow for you,” she said, still not looking at him. Her voice was flat. Professional. The voice of a woman conducting business, and nothing else, and certainly nothing that had happened in a tent in a storm was relevant to the current proceedings. “We’ll need someone smaller for the interior. Marks, what about the Calleni kid — the one who did the Fenwick job last spring —”
+“The ventilation access on the east wing is too narrow for you,” she said, still not looking at him. Her voice was flat. Professional. The voice of a woman conducting business, and nothing else, and certainly nothing that had happened in a tent in a storm was relevant to the current proceedings. “We’ll need someone smaller for the interior. Brander, what about the Calleni kid — the one who did the Fenwick job last spring —”
 
 “Mary, I need five minutes.”
 
-“The Calleni’s good,” Marks rumbled, ignoring Jonah entirely, which was an impressive feat given that Jonah was sitting three feet away. “But he talks. In a vault job, talking is dying.”
+“The Calleni’s good,” Brander rumbled, ignoring Jonah entirely, which was an impressive feat given that Jonah was sitting three feet away. “But he talks. In a vault job, talking is dying.”
 
 “So we tape his mouth. Five coppers and a gag. Problem solved.”
 
@@ -70,13 +70,13 @@ She looked up. Finally.
 
 Those green eyes hit him like a slap. Not angry — that he could have handled. Not sad — that he could have worked with. What he saw was worse than either. It was *nothing*. A deliberate, cultivated blankness, like someone had taken everything that had been in those eyes in the tent — the hunger, the vulnerability, the raw, terrifying honesty of *don’t break my heart* — and locked it in a box and dropped the box in the harbor.
 
-“We can talk after the briefing,” she said. “Marks has the floor plans for another hour before they go back to his source. Priorities.”
+“We can talk after the briefing,” she said. “Brander has the floor plans for another hour before they go back to his source. Priorities.”
 
 She looked back down at the map.
 
-Jonah sat through the next forty-five minutes of operational planning with his jaw clenched so tight his molars ached. Marks walked them through the building — guard rotations, shift changes, the seventy-two-hour window, the rail schedules that determined when the platform was empty. Mary asked precise, clinical questions about lock types, vault specifications, and exit routes. She didn’t look at Jonah once. Not a glance. Not a flicker. She addressed her comments to Marks, to the map, to the cigarillo smoke drifting through the yellow light. Jonah might as well have been the bench he was sitting on.
+Jonah sat through the next forty-five minutes of operational planning with his jaw clenched so tight his molars ached. Brander walked them through the building — guard rotations, shift changes, the seventy-two-hour window, the rail schedules that determined when the platform was empty. Mary asked precise, clinical questions about lock types, vault specifications, and exit routes. She didn’t look at Jonah once. Not a glance. Not a flicker. She addressed her comments to Brander, to the map, to the cigarillo smoke drifting through the yellow light. Jonah might as well have been the bench he was sitting on.
 
-When it was over, Marks rolled the map, tucked it inside his coat — it disappeared into the black leather like a mouse into a hole — and stood. The booth exhaled with relief. He dropped two coppers on the table for his gin, nodded at Mary, nodded at Jonah, and walked out, the walking stick *tap-tap-tapping* against the floorboards with each step, the crowd parting for him the way water parts for a ship’s hull.
+When it was over, Brander rolled the map, tucked it inside his coat — it disappeared into the black leather like a mouse into a hole — and stood. The booth exhaled with relief. He dropped two coppers on the table for his gin, nodded at Mary, nodded at Jonah, and walked out, the walking stick *tap-tap-tapping* against the floorboards with each step, the crowd parting for him the way water parts for a ship’s hull.
 
 The door closed. The gin house murmured. The bartender wiped a glass.
 
@@ -124,7 +124,7 @@ The silence that followed was the loudest thing Jonah had ever heard.
 
 “Sable told you,” he said.
 
-“Sable told me you came home smelling like two women and a brothel. I didn’t need the specifics. I’ve got an imagination.” She laughed. Short, hard, the sound of glass breaking. “The shirt. You asked her to wear the shirt. My shirt. The linen. And the wig — auburn, right? Because Lina’s a professional, she’s got wigs, she’s got props, she can be anyone you want her to be for two coppers an hour. So you dressed her up like me and you fucked her face the way you couldn’t fuck mine because I *gagged* —”
+“I came by at noon while you were sleeping it off. Your cat-girl talked to me through the door. Said you came home smelling like two women and a brothel. I didn’t need the specifics. I’ve got an imagination.” She laughed. Short, hard, the sound of glass breaking. “The shirt. You asked her to wear the shirt. My shirt. The linen. And the wig — auburn, right? Because Lina’s a professional, she’s got wigs, she’s got props, she can be anyone you want her to be for two coppers an hour. So you dressed her up like me and you fucked her face the way you couldn’t fuck mine because I *gagged* —”
 
 “That’s not —”
 
@@ -140,7 +140,7 @@ Actual shame. The kind that sits in your stomach like a stone and doesn’t move
 
 “Mary —”
 
-“It *won’t happen again*.” Each word placed like a brick. Building the wall back up. He could see it going up in real time — the mortar setting, the bricks locking into place, the drawbridge raising. “We work together. Marks has a job. It’s a big job and the payout is real and I’m not going to let whatever *this* was —” She gestured between them, a sharp, dismissive flick of the wrist. ” — compromise a four-thousand-mark score. So. We’re professionals. We’re partners. And what happened in the tent stays in the tent. Dead and buried.”
+“It *won’t happen again*.” Each word placed like a brick. Building the wall back up. He could see it going up in real time — the mortar setting, the bricks locking into place, the drawbridge raising. “We work together. Brander has a job. It’s a big job and the payout is real and I’m not going to let whatever *this* was —” She gestured between them, a sharp, dismissive flick of the wrist. ” — compromise a four-thousand-mark score. So. We’re professionals. We’re partners. And what happened in the tent stays in the tent. Dead and buried.”
 
 “And if I don’t want it dead and buried?”
 

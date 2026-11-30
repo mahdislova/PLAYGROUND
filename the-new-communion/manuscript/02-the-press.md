@@ -6,25 +6,43 @@ Fell's Lending Library & Job Printing was three doors down from a tailor's on Ch
 
 The press was in the back room. It was older than Jonah had expected, a big iron thing like a mangle that had been through a war, with a flat bed you slid the type in on and a great heavy plate above it that came down on a screw when you hauled the bar round. The screw had stopped. Osric had been hauling on the bar for two days, he said, and had pulled something in his back, and Clause had been no help at all.
 
-Jonah took his coat off and looked at it.
+Jonah took his coat off and looked at it. He needed the floor and the soup, that was the honest truth of it. But he found he also wanted to know what was wrong with the thing, which was a different want and harder to explain to anybody who hadn't spent ten years at a furnace.
 
 It wasn't hard once he'd looked properly. Somebody had cast the screw and the nut it ran in from two different irons, years ago, cheap work, and the nut was softer, and the thread had worn and then a burr had lifted and jammed. Rennick would have thrown the whole thing in the scrap pile and given someone a clip round the ear for buying it. Jonah didn't have that option. He got the plate blocked up on two dictionaries, which Osric objected to and then helped with, and backed the screw out a quarter turn at a time with a bar and his whole weight. Then he dressed the burr off with a file Osric found in a drawer full of string. It took most of the afternoon. His hands went black to the wrists with old ink and grease.
 
 Osric talked the whole time.
 
-Jonah couldn't have stopped him if he'd tried and after the first hour he didn't want to. Osric talked about the city the way some men talked about a woman who'd left them. The Parliament was three hundred members, a hundred from each tier, except it wasn't, because the Crescent families each had a seat by right of "historic contribution" and the Lowers had thirty seats for twice as many people, and the seats for the Lowers went to whoever the dock bosses said. The Reclamation had been the Levellers pulling down the old masters' houses in the provinces, Aldworth among them, and the Communion had called it lawless in the morning papers and written half of it into law by the evening ones.
+"Three hundred members of Parliament," he said, sorting type into a tray by feel, little lead letters clicking. "A hundred from each tier. Fair, you'd think. Except the Crescent families each have a seat by right of *historic contribution*." He said the words like they tasted of something gone off. "Forty-one of them. And the Lowers get thirty seats for twice the souls, and the dock bosses pick who sits in them. Do you know what that is, Wren?"
 
-"You were there," Osric said. It wasn't a question. "You flinched when I said Levellers."
+"A rigged scale," Jonah said.
 
-"They burned my foundry."
+Osric stopped sorting. "Yes," he said, pleased. "Exactly that. You'd be surprised how many men in that building can't see it."
 
-"Some of them did." Osric was sorting type into a tray, little lead letters, by feel, with his good eye shut. "I printed the pamphlet that asked them not to. *On Fire and Freedom.* Eighteen pages. Nobody read it, of course. Everyone was too busy with the fire." He held a letter up to the lamp. "Was there a reason for it? The foundry?"
+Jonah went back to the file. It was easy to like Osric. That worried him slightly. Then he looked up to ease his neck and saw the pamphlet pinned to the wall above the type case, yellow with age, curling at the corners. ON FIRE AND FREEDOM, it said. *Addressed to the Levelling Companies of the Northern Provinces, by a Friend.*
 
-Jonah put his weight on the bar. The screw moved a quarter turn and stuck.
+He put the file down.
+
+"You print for them."
+
+Osric followed his eyes to the wall. "I print for anyone who's right," he said. "Occasionally that's been them."
+
+"They burned my foundry." Jonah was already reaching for his coat. He didn't decide to; his hands did it. "Ten years. Everything I had. I watched the roof go in."
+
+"Some of them did." Osric didn't move. "That pamphlet asked them not to. Eighteen pages. Nobody read it, of course, everybody was too busy with the fire." He looked at Jonah with the one sharp eye. "Was there a reason for it? The foundry? There usually is, with the Levellers. A bad reason, sometimes. But a reason."
+
+Jonah had his coat on. He was at the door to the front shop. He had an answer ready, he'd had it ready for six months, the answer was *no*, and he opened his mouth to say it and found a different thing there instead.
 
 "They had men chained to the furnaces," he said. "Debt. Their grandfathers'."
 
 "Ah," said Osric, and didn't say anything else for nearly a minute, which was the longest he'd been quiet all day.
+
+Jonah stood in the doorway. Behind Osric the press sat there with the screw backed out a quarter turn and the burr still on the thread, where he'd left it. He could feel exactly where it was, the way you feel a stone in your boot. He'd never in his life walked away from a job with the burr still on.
+
+He took his coat off again.
+
+"Soup before," he said, "or after?"
+
+"After," said Osric, and went back to his type, and if he was smiling he kept it to the side of his face Jonah couldn't see.
 
 He told Jonah about the Crescent instead, and how you weren't allowed above the second rail trestle after dark without a reason. About the Khett, who'd come west with silk forty years ago and stayed with other things. About the beast-kin. Free, Osric said, by the Fourth Article, and then he laughed and said *free* the way Hadrin Sul had said *paper*. The Communion had written them free and then not written them anything else. Not a right to a lease, or a trade guild, or a vote. So they were free in the way a man thrown overboard is free of the ship.
 

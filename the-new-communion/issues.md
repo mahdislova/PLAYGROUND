@@ -81,3 +81,14 @@ Tick `[x]` when fixed. Refer to items by ID ("fix C-6").
 - [x] Quick fixes: the hill day between Mary and Jess (Ch 14); one full Kettle description (Ch 7).
 - [ ] Ch 6–7, 9, 12–17 were already plain; the heat and action in them (Ch 15 office, Ch 16 heist) could take a touch more heat-register intensity in a later pass.
 - [ ] Split Ch 11 at the Scorpion.
+
+## Re-run against the Truk rules (Dec 2026): done
+- [x] **Ch 1:** Jonah's plan stated on page one ("never again stand on the wrong side of a gate").
+- [x] **Ch 2:** press scene rebuilt. Osric's politics quoted; Jonah finds the Leveller pamphlet, puts his coat on to leave, and comes back for the burr (character through action).
+- [x] **Ch 3:** "So much for the plan. Three days."
+- [x] **Ch 7:** the **Rope Street bathhouse tease** with Annet ("Nettie"), the slow-burn build before the first sex scene; Arno as comic relief.
+- [x] **Ch 8:** Rope Street carried into the morning of the job.
+- [x] **Ch 12:** Jess's backstory in her own voice (Thorne's letter of complaint; "I've *suspected* it fourteen"); Jonah's want stated.
+- [x] **Ch 13:** Sable out-negotiates Brander on the page; Mary: "We need somebody inside after dark," Jonah: "I know one" (Hetty), a running crew-building beat.
+- [x] **Ch 15:** Annet at the Exchange: the wink.
+- Ch 4–6, 9–11, 14, 16–17 already met the rules (dialogue-led, turns, consequences). No changes beyond earlier passes.

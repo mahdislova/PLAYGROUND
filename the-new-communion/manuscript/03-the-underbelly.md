@@ -74,7 +74,7 @@ Her ears flattened against her skull. A warning.
 
 “How much for her?” Jonah asked.
 
-The words were out before he’d decided to say them. His mouth had made a decision his brain hadn’t authorized, which was becoming a pattern in this city.
+The words were out before he’d decided to say them. His mouth had made a decision his brain hadn’t authorized, which was becoming a pattern in this city. So much for the plan. Three days. He’d lasted three days.
 
 The Khett guard looked at him. Looked at the cage. Looked back.
 

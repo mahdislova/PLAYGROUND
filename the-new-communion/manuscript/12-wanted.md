@@ -10,7 +10,7 @@ Jonah watched. A rat came out from behind the Brevish stack, looked at both pile
 
 Arno Vesk, on the other end of the crate Jonah was carrying, said the rat was a Rekker rat and had better sense than to eat Calleni anything, and Goss threatened to dock him, and Arno said Goss had been threatening to dock him since spring and he was still waiting. It was the kind of conversation the two of them had four times a day. Jonah had started to rely on it, the way you rely on a clock you can hear from your bed.
 
-It was the fourth day since Sable's heat broke. She'd slept most of the first day off in a ball by the door and woken up starving and in a foul temper about it, as if the whole business had been his idea. His back had scabbed over. The bite on his neck had gone the yellow-green of an old apple, and he wore his collar turned up because Goss had already asked about it once. Jonah had said a dog. Goss had accepted that with a face that said it hadn't been a dog.
+It was the fourth day since Sable's heat broke. She'd slept most of the first day off in a ball by the door and woken up starving and in a foul temper about it, as if the whole business had been his idea. His back had scabbed over. The bite on his neck had gone the yellow-green of an old apple, and he wore his collar turned up because Goss had already asked about it once. Jonah had said a dog. Goss had accepted that with a face that said it hadn't been a dog. What Jonah wanted, more than money, more than sleep, was one week in which nothing happened to him at all.
 
 They spent the afternoon on tinned fish off a Brevish lighter, eighty-pound crates, and after that a load of roofing slate somebody had packed in straw so wet it had gone to compost. His hands stank of it. At the end of the shift Goss counted four coppers into his palm and held on to the last one a second longer than he needed to.
 
@@ -86,7 +86,13 @@ The ring. Fat stone, old gold, a crest he hadn't bothered to look at in a dark c
 
 "How did he work out I wasn't Vell?"
 
-She told him, and it took longer than it needed to, because Thorne had gone about it in the stupidest possible way. He'd been so offended by Lord Vell's manners on the balcony that he wrote to Vell's sister in the eastern provinces to complain. The sister wrote back that her brother had been in bed with the flux in Seresh since midsummer and couldn't have been rude to anybody. That had been last week. Thorne had been happy ever since.
+"He wrote a letter," Jessamine said. "Of complaint." She looked as if she couldn't quite believe it herself. "He was so offended by Lord Vell's manners on my balcony that he wrote to Vell's sister in the eastern provinces to tell her about them. Four pages. He read me parts of it."
+
+"And she wrote back."
+
+"She wrote back that her brother has been in bed with the flux in Seresh since midsummer and couldn't have been rude to anybody." She smoothed a glove that didn't need smoothing. "That was last week. Aldric has been happy ever since. It's insufferable."
+
+Jonah had been caught out, in the end, by a man's hurt feelings and the eastern post. He didn't know whether to laugh. He found he couldn't quite manage it.
 
 "And then the ring turned up," she said. "A jeweller on Copper Walk was offered it by some pawnbroker from the Lowers and recognised the crest. Aldric has the pawnbroker now. A man called Pell."
 
@@ -114,9 +120,17 @@ Jessamine was quiet a moment. "There aren't any Felinara in the Crescent," she s
 
 "You still haven't said why," Jonah said.
 
-So she told him why, and that took longer too.
+"Why," she said. She looked at the moth on the window for a moment, as if it might answer for her. "Because of my father."
 
-Her father was Lord Corwin Ashburn, Comptroller of the Communion Rail Authority. Every month the northern payroll came down in gold to the Meridian Exchange and sat in the vault three days before it went out to the stations. For fourteen months the stations had been getting less than the books said. Not a lot less. A tenth, give or take, which was enough to hurt a signalman's family in Harrow Gap and not enough for anybody in the Crescent to notice. The difference went to her father's creditors, who were many, and some of whom were not the sort you'd want at a ball.
+"Lord Corwin Ashburn," she said. "Comptroller of the Communion Rail Authority. You'll have heard of him, everyone has, he's the one everybody likes." She said *likes* like it was a disease. "Every month the northern payroll comes down to the Meridian Exchange in gold. It sits in the vault three days, and then it goes out to the stations. And for fourteen months, the stations have been getting less than the books say."
+
+"How much less?"
+
+"A tenth. Give or take." Her hands had gone very still in her lap. "Not a lot. Enough to hurt a signalman's family in Harrow Gap. Not enough for anyone in the Crescent to notice." She made herself look at him. "The difference goes to his creditors. There are a great many of them. Some of them aren't the sort you'd want at a ball."
+
+"You've known this fourteen months?"
+
+"I've known it four." Something moved at the corner of her mouth. "I've *suspected* it fourteen. Those aren't the same thing, though I'm aware they ought to be."
 
 "There are two ledgers," she said. "The one the Parliament auditors see, and the true count, which he keeps in the vault with the gold because it's the one room in Veranesse nobody can walk into." She almost smiled. "I'd never thought of it as a challenge until I met you."
 

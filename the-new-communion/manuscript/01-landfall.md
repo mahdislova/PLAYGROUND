@@ -4,6 +4,8 @@ The Sereshi trader had been dying for most of the crossing, according to himself
 
 "Tomorrow," Hadrin said. "Veranesse."
 
+Jonah had worked out his plan on the crossing, in this hammock, over ninety-one nights. Land. Find work. Owe nobody. Keep his head down and his hands busy, and never again stand on the wrong side of a gate. It was a short plan. He liked it short.
+
 Jonah was lying in his hammock with his arm over his eyes. Two hundred people were asleep around them or pretending to be, and the hold smelled the way it had smelled for ninety-one days, of piss and wet wool and the bilge. Somebody's child was coughing up near the bow.
 
 "You getting off?"

@@ -132,7 +132,23 @@ Brander's eyebrows went up, which on a face like his took some effort. "What do 
 
 "Mary can't get down that shaft." Sable put Mary's knife back in Mary's hand without looking. "I'm not his. He bought me out of a cage and let me go. If I'm crawling down a hole into a room full of soldiers it's for me, and I want paying like I'm me."
 
-They went back and forth for a while. Jonah didn't follow all of it, because Brander dropped into the kind of numbers he used with men he respected, which was to say he started lying more carefully. In the end it came to a thousand silver marks for Sable and anything she found in the clerks' desks on the way through, which she insisted on and which Brander gave her with the face of a man who thought she'd find pencils.
+Brander put the spoon down. "Two hundred."
+
+"Two thousand."
+
+"I've killed men for asking two thousand."
+
+"Then kill me," said Sable, "and send the Calleni boy down the shaft, and let him talk all the way to the bottom." She sniffed. "You don't want to kill me. You smell like a man who's enjoying himself."
+
+Mary made a noise into her sleeve that might have been a cough.
+
+Brander looked at Sable for a long moment with his small dark eyes. Then he started to lie, carefully, the way he lied to men he respected — five hundred, the risk was his, the boat was his, the floor plans had cost him a favour he'd been saving since the Reclamation — and Sable said *no* to all of it, flatly, and once in the middle of it yawned, and Jonah watched the biggest man in the south docks slowly lose an argument to a girl who'd been in a cage three weeks ago.
+
+"A thousand," Brander said at last. "And that's the last word on it."
+
+"A thousand," Sable agreed. "And anything I find in the clerks' desks on the way through."
+
+"Pencils," said Brander. "Enjoy them." He picked his spoon back up. "Done."
 
 "One more problem," Brander said. "Your Crescent end. Somebody's got to be inside that building in daylight before the night of it, walk the floors, see the doors, count the stairs. That was you. Now it can't be Vell."
 
@@ -153,6 +169,12 @@ Brander started laughing. It went on a long time and the barrel he was leaning o
 "Jessamine?"
 
 "If I'm going into a vault on her word, I want to look at her first. Not through you." She stood up. "Somewhere she has to come to us. Ferris's workroom. Tomorrow."
+
+"One more thing," Mary said. She was looking at the basement sheet, not at anybody. "We need somebody inside after dark. Kitchen, porter, lamp boy. Somebody who belongs in that building at two in the morning and hates the people who own it."
+
+Jonah thought of a ladder behind a cobbler's on Furnace Lane, and a girl with burns up both arms telling him she hoped the Crescent choked.
+
+"I know one," he said.
 
 Brander wiped his fingers on a rag and named the shares again, out loud, all of them, so there'd be no argument later. Jonah's stayed at four thousand. Mary's went up, because the dates had moved and her planning would have to be done twice. Brander's own share he didn't say, and nobody asked.
 

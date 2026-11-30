@@ -73,3 +73,11 @@ Tick `[x]` when fixed. Refer to items by ID ("fix C-6").
 - [x] **P-6** Chapter endings: Ch 4 and Ch 10 no longer end on "the indifferent city."
 - [ ] **Dashes**: deliberately *not* thinned in the original chapters. A test conversion read worse; in those chapters the dashes carry the voice. Leave for a human line-edit if wanted.
 - [ ] **P-3** ("the way a…", 12 left) and **P-7** (character-sheet introductions) left for the structural/editor pass.
+
+## Register consistency pass, option (a) (Dec 2026): done
+- [x] README: two registers on purpose. Heat and action run dense; plot, talk and quiet run plain.
+- [x] Ch 1–5, 8, 10, 11: plot-register passages plainer. Head-to-toe catalogues sharpened (Jonah, Mary, Sable, Ferris, Jess), jaw-clench tics, "loudest silence," "indifferent city," mixed metaphors and stray sound effects cut. Heat and action left dense.
+- [x] **Continuity bugs found and fixed:** "a hundred and fifty silvers" (Ch 4); Mary's wrist grab "on the docks", now Osric's shop (Ch 4, 8, 15); Brander's voice description duplicated from Ch 7 (Ch 10); Sable says Mary came by "while you were at the gin house" (Ch 10); Jonah searching the boathouse he can't know about (Ch 11).
+- [x] Quick fixes: the hill day between Mary and Jess (Ch 14); one full Kettle description (Ch 7).
+- [ ] Ch 6–7, 9, 12–17 were already plain; the heat and action in them (Ch 15 office, Ch 16 heist) could take a touch more heat-register intensity in a later pass.
+- [ ] Split Ch 11 at the Scorpion.

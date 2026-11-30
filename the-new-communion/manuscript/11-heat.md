@@ -2,9 +2,9 @@
 
 Three days after the alley.
 
-Mary hadn’t come by. Hadn’t sent word. Hadn’t materialized on the steps or in the gin house or at the warehouse where Goss was now docking Jonah half a copper per shift for “unreliability,” which was Goss’s way of saying *you missed a day and I don’t care why*. She was gone — not from Veranesse, because Mary Grieve didn’t leave Veranesse, she *was* Veranesse — but from his orbit. Excised. Surgically removed. The ghost-smile, the stolen apples, the sharp green commentary on everything he did wrong — all of it, gone.
+Mary hadn’t come by. Hadn’t sent word. Hadn’t materialized on the steps or in the gin house or at the warehouse where Goss was now docking Jonah half a copper per shift for “unreliability,” which was Goss’s way of saying *you missed a day and I don’t care why*. She was gone — not from Veranesse, because Mary Grieve didn’t leave Veranesse, she *was* Veranesse — but from his orbit. The ghost-smile, the stolen apples, the sharp green commentary on everything he did wrong — all of it, gone.
 
-He’d looked for her. Checked the Kettle. Checked Rosso’s. Checked three of the four places she sometimes slept — a storage room above a sail-maker’s, a hammock in the rafters of a decommissioned boathouse, and the back pew of a chapel on the seventh tier where the priest was half-blind and didn’t notice squatters. Nothing. Mary Grieve had decided to be unfindable, and when Mary Grieve decided something, the universe generally cooperated.
+He’d looked for her. Checked the Kettle. Checked Rosso’s. Checked the three places he knew she slept — a storage room above a sail-maker’s, a cellar under a bathhouse on Rope Street, and the back pew of a chapel on the seventh tier where the priest was half-blind and didn’t notice squatters. She had a fourth. He’d never been told where. Nothing. Mary Grieve had decided to be unfindable, and when Mary Grieve decided something, the universe generally cooperated.
 
 So he drank.
 
@@ -16,7 +16,7 @@ Knee against the bannister. “*Shit.*”
 
 The stairs complaining under his weight.
 
-*BANG.* Shoulder against the doorframe. He hadn’t opened the door yet. He was leaning on the wall beside it, forehead pressed against the plaster, breathing. The world tilted. Righted itself. Tilted again.
+Shoulder against the doorframe. He hadn’t opened the door yet. He was leaning on the wall beside it, forehead pressed against the plaster, breathing. The world tilted. Righted itself. Tilted again.
 
 He got the door open on the second attempt.
 

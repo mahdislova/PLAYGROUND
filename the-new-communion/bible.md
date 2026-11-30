@@ -19,7 +19,7 @@ Canon as it stands in the October 2026 draft. Entries marked **⚠** conflict wi
 - Small: 5'3"–5'4" in heeled boots. Lean, angular, pointed chin, wide mouth. Deep tan.
 - **Hair: dark auburn, almost black in shadow**, in a messy knot held by a bent nail. Eyes green "like glass bottles."
 - Wears an oversized man's linen shirt, a patched leather corset, trousers cut off below the knee, heeled boots. Keeps a knife in her boot.
-- Scent: cedar, smoke and steel. Sleeps in four places (a storage room above a sail-maker's, a boathouse hammock, a back pew of a seventh-tier chapel, plus one unnamed).
+- Scent: cedar, smoke and steel. Sleeps in four places: a storage room above a sail-maker's, a cellar under a Rope Street bathhouse, a back pew of a seventh-tier chapel (Jonah knows these three), and the **boathouse**, which nobody knew about until Sable followed her.
 - **Her stake (Ch 7):** a room in the merchant quarter with a lock that's hers and her name on the landlord's paper (about 20s a year, and they want a reference nobody will give her).
 - Ch 2: meets Jonah at Osric's shop (she sells Osric stolen books) and lifts at his coat. Ch 3: on Rosso's step over turpentine gin, Jonah drunkenly told her Hadrin Sul's stories, including the Jade courtesans. That's where she learned of the "eastern thing."
 - Ch 9–10: asked Jonah to meet her at the Kettle at noon the morning after the tent; waited an hour and a half; he'd gone up the hill for Jess. The alley: "You went to her… You still *chose*."

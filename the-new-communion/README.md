@@ -35,4 +35,4 @@ Close third person, past tense, inside one head at a time. It reads like someone
 2. I edit the chapter files with exact find-and-replace, so nothing else moves.
 3. I tell you what changed. Each pass gets saved as its own snapshot (git commit), so any change can be undone.
 4. If canon changes (a name, an age, a price), I update `bible.md` in the same pass.
-5. When you want a readable copy, I run the build and send you the .docx.
+5. **Exports only on request.** All work happens in the Markdown files. I don't rebuild the EPUB or .docx after each change. When a round of changes is finished, I ask whether you want a build; nothing is exported until you say so.

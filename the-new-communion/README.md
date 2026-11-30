@@ -7,6 +7,8 @@
 | `manuscript/` | The book. One file per chapter, one paragraph per line. **This is the source of truth.** |
 | `bible.md` | Story bible: canon facts (ages, looks, money, places, timeline). Check before writing; update when canon changes. |
 | `issues.md` | Editorial to-do list from the review, by priority. Tick items off as they're fixed. |
+| `craft/characters.md` | Viewpoint profiles, character architecture, antagonist doctrines, and charged situations to return to. |
+| `craft/drafting-guide.md` | How chapters get written: scene brief → draft → revision pass. |
 | `original/` | The untouched .docx you uploaded (October 2026 draft). Never edited. |
 | `tools/build.sh` | Rebuilds the whole book: `tools/build.sh docx` (or `epub`, `md`). Output goes to `exports/`. |
 

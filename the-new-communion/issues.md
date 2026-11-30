@@ -42,3 +42,12 @@ Tick `[x]` when fixed. Refer to items by ID ("fix C-6").
 
 ## Packaging
 - [ ] **K-1** Title or subtitle that signals the genre.
+
+## P5: Craft audit of Ch 10–15 (against the Way of Shadows rubric)
+- [ ] **A-1 Coincidence stacking (Ch 15).** Ashburn and Khaddar come down on the heist night, *and* a Khett party crosses the sewer route. One coincidence is allowed, two is a pattern. Fix: plant earlier (Ch 13 or 14) that Khaddar has asked to see the vault before the transfer, and/or that the Corvis culvert is a known Khett route (Mary chose it anyway because it was the only way).
+- [ ] **A-2 Everyone's witty.** Sable, Mary and Jess all land clever lines; Brander too. Give at least one of them flat, obvious or badly timed answers in each scene. Sable especially: her smell commentary is becoming a bit (a recurring gag).
+- [ ] **A-3 Thought-verb tic.** "He thought about…", "He didn't know…", "Jonah didn't say anything" recur across Ch 10–15. Rotate or cut.
+- [ ] **A-4 Ch 15 ending leans resonant** (Mary rebuttoning Sable's shirt). It's an action, but a tender, callback-shaped one. Consider stopping a beat earlier or on something blunter.
+- [ ] **A-5 Supporting characters as fuel.** Ysolde and the captive Felinara in the sewer risk existing only to drive Sable's arc. When Ysolde appears, give her her own objective, and possibly one that conflicts with being rescued.
+- [ ] **A-6 Lina has no agenda of her own** since Ch 7. Give her a scene where she wants something.
+- [ ] **A-7 Jonah follows plans more than he makes them** (Ch 14 is Mary's plan). His decisions so far are the ledger deal, the drilling, "take what's open", and Tamber. Tamber is where his rule ("I don't keep people") gets tested. Make him choose under that pressure.

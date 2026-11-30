@@ -8,6 +8,7 @@
 | `bible.md` | Story bible: canon facts (ages, looks, money, places, timeline). Check before writing; update when canon changes. |
 | `issues.md` | Editorial to-do list from the review, by priority. Tick items off as they're fixed. |
 | `craft/characters.md` | Viewpoint profiles, character architecture, antagonist doctrines, and charged situations to return to. |
+| `craft/relationship-engine.md` | How the women are won (being seen), the crew (the Open Gate), and where the reward chapters land. |
 | `craft/story-plan.md` | Whole-book review: theme, the control ledger for sex scenes, revisions to Ch 1–9, the five-act shape. |
 | `craft/drafting-guide.md` | How chapters get written: scene brief → draft → revision pass. |
 | `original/` | The untouched .docx you uploaded (October 2026 draft). Never edited. |

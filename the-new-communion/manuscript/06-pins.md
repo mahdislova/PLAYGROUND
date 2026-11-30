@@ -34,7 +34,7 @@ That seemed to surprise her more than anything else he could have said. She'd ha
 
 She put the dress down on the cutting table very carefully, as if it might break. "Captain Thorne has had the house turned over twice," she said. "The hostess has accused her footmen. One of them was dismissed this morning without a character. Peter. He'd been with the household nine years." She smoothed a fold of the silk with two fingers. "He has a sister who works nights in a kitchen somewhere in the Lowers and a mother who's ill. I don't suppose you thought about Peter."
 
-He hadn't. He thought about him now. A man he'd never seen, put out on the Crescent road with no letter, because Jonah had needed fifteen silvers for a girl in a cage.
+He had, on the balcony, for about as long as it took her to say it. Then he'd gone to the coatroom anyway. He thought about him now. A man he'd never seen, put out on the Crescent road with no letter, because Jonah had needed fifteen silvers for a girl in a cage.
 
 "You didn't tell them," he said.
 

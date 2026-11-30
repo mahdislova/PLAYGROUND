@@ -84,7 +84,7 @@ The door steward — a rigid specimen in a black tailcoat with a face like a dis
 
 The ballroom was enormous. A hundred feet long, fifty wide, with a vaulted ceiling painted in murals of the Revolution — Liberty Leading the Communion, all flowing robes and righteous fury, which was deeply ironic given that the people under that ceiling had done everything possible to ensure Liberty led from a comfortable distance. Crystal chandeliers hung in rows, each one blazing with a hundred candles, throwing prismatic light across the marble floor. An orchestra occupied a raised platform at the far end — strings, brass, a harpsichord — playing something elegant and utterly forgettable. The air smelled like beeswax, champagne, and money.
 
-Jonah took a glass from a passing tray. Sipped. The champagne was cold, dry, and better than anything he’d ever tasted. He tried not to look like a man tasting good champagne for the first time.
+Jonah took a glass from a passing tray. Sipped. The champagne was cold, dry, and better than anything he’d ever tasted. He tried not to look like a man tasting good champagne for the first time. A fat man in a plum waistcoat had planted himself at Jonah’s elbow with a plate of oysters and kept backing into him, and apologising to the oysters.
 
 He scanned the room. Mapped it. The coatrooms would be off the main foyer — he’d clocked two doors flanking the entrance, both staffed by attendants. The trick would be getting in alone. He needed a distraction, or a window when the attendants were pulled elsewhere. The dancing would help. When the formal dances started, the staff thinned out to serve the floor. That was his window. Maybe twenty minutes.
 
@@ -123,129 +123,175 @@ The orchestra swelled into a waltz. The chandeliers blazed. And Jonah Wren — *
 <!-- formerly: Chapter Four (continued): The Balcony -->
 
 
-He tracked her through the crowd like a man following a lantern in fog. She moved through the ballroom with the particular fluidity of someone who’d been trained to move through rooms — spine straight, chin level, shoulders back, every step calibrated to project the impression that she was going somewhere important and you were not invited. The emerald gown trailed behind her in a whisper of silk. Men watched her pass. She didn’t notice, or didn’t care, which amounted to the same thing.
+The man with the oysters moved into Jonah’s way again. At the docks you’d have put a hand on his shoulder and shifted him, and he’d have shifted you back if he minded. Here you waited. You waited while he chose an oyster, and then another oyster, and then turned with the plate to offer one to somebody behind him who didn’t want it either. By the time Jonah got round him the green dress was halfway along the dance floor.
 
-She bypassed the dance floor, declined a conversation with a red-faced general who looked like an overstuffed sausage in a medal collection, exchanged three words with the military man trailing her — something clipped and dismissive that made him stop walking and stand there like a dog told to stay — and then slipped through a set of glass doors onto the upper balcony.
+She’d turned down two men already without slowing. Jonah didn’t hear either refusal. He saw the hopeful faces and the small tilt of her head, and then she was past and they were left looking as if they’d meant to speak to someone else. A general tried next, red-faced, his medals crowded up one side of his chest like they were queuing, and he actually caught her hand. She stopped for him. That annoyed Jonah more than it had any right to, until she said a few words and the general let go as if the hand had got hot.
 
-Jonah gave it thirty seconds. Counted it off in his head. Then followed.
+The fair soldier who’d followed her all evening caught her up by the glass doors. She listened to him with her hand on the latch, and when he’d finished she answered so briefly that Jonah thought the man must have been interrupted. He stayed where she left him. Then she was through the doors and gone.
 
-The balcony wrapped around the east wing of the Ashburn Estate, overlooking the formal gardens below where the party had spilled outdoors — lanterns strung between the hedgerows, guests drifting along gravel paths, the orchestra faintly audible through the glass. The air up here was cooler, sharper, carrying the scent of late roses and coal smoke from the rail yards far below. You could see the whole city from this height — the Crescent glowing warm and golden at the top, the merchant quarter’s redbrick and iron beneath it, and then the Lowers, spreading dark and shapeless toward the waterfront like a stain the city was trying to pretend wasn’t there.
+Thirty seconds, Jonah decided. Long enough that he might have thought of the air himself. At nineteen a woman trod on his foot, apologised to the oyster man, and asked him whether he’d seen her husband. Jonah lost his count, gave it another ten for luck, and went.
 
-She was standing at the stone balustrade, champagne glass in one hand, looking down at the gardens. Alone. The candlelight from inside caught the bare skin of her back — the gown was cut low, scooping to the base of her spine — and the freckles across her shoulder blades looked like a constellation he didn’t know the name of.
+Cold came in under his collar. He shut the door carefully behind him, the way you shut a door in a house where somebody’s asleep.
 
-Jonah adjusted his cravat. Straightened his spine. Summoned every scrap of overheard aristocratic conversation he’d absorbed during three days of dock work next to merchants who talked too loudly.
+The balcony ran round the east wing above the gardens. Down there the party had got outside, with lanterns strung between the hedges and people crunching about on the gravel with their glasses, and a woman laughing loud enough to carry over the orchestra. Past the gardens was the city. The Crescent’s windows were lit gold at the top of the hill, and below them the lamps thinned out street by street until there was only the river, black except where a boat showed a light. His own street was down there somewhere. He tried to find it and had no idea where to start.
 
-“Lovely evening for a — a convocation of — the seasonal…” He trailed off. The sentence had started wrong and gotten worse, like a cart losing a wheel on a downhill slope.
+She was at the rail with her back to him, and the dress was cut low at the back, nearly to the base of her spine. For a moment he thought seriously about going back in. Then she shifted her weight and the light from the doors caught freckles across her shoulders, and that stopped him. He could have managed the dress and the jewels and the way people got out of her road. He’d spent all evening telling himself what sort of woman she was. Apparently she also went out in the sun.
 
-She turned her head. Just her head. The rest of her body stayed perfectly still, angled toward the gardens, as if only a fraction of her attention was worth spending on whoever had just walked out here and butchered the Common tongue.
+He straightened his cravat. Three days of carrying crates past merchants, listening to which words they stretched and which ones they couldn’t be bothered to finish. He’d practised whole conversations on the walk up.
 
-Those navy eyes. Up close, they were worse. Darker than he’d thought, with flecks of grey near the iris that made them look like deep water over stone. They settled on him with the precise, unhurried focus of someone examining an insect that had landed on their sleeve.
+“Lovely evening for a convocation of the seasonal,” he said.
 
-“I’m sorry,” she said. “A convocation of *what*?”
+She turned her head. Only her head. He heard himself finish it. “Gentry.”
 
-“Of — the gentry. The assembled. You know.” He gestured vaguely at the gardens below, where a woman in a yellow dress was laughing too loudly while a man poured champagne and missed the glass. “All this.”
+The orchestra was still playing. That seemed unnecessary.
 
-“All *this*,” she repeated. The words came back at him flattened, clinical, like a doctor repeating a symptom. “Are you attempting conversation, or are you having a medical episode?”
+“A convocation of the seasonal gentry,” she said, slowly, as if she were writing it down to show somebody later.
 
-“Conversation. Attempting. Yes.”
+“Yes. Well.” He waved at the gardens, where a man was pouring champagne towards a glass he couldn’t seem to find. “All this.”
 
-“You’re quite bad at it.”
+She looked down at the man with the bottle, then back up at Jonah. “Have you been drinking?”
 
-“So I’ve been told.”
+“Unfortunately, no.”
 
-She turned fully now, leaning one hip against the balustrade, and looked at him the way Ferris had looked at his measurements — assessing raw material, calculating what could be made from it. The champagne glass dangled from her fingers at her side, forgotten.
+That hadn’t been one of the practised answers. Something happened at the corner of her mouth and was put away again before he could be sure of it. She turned round properly and rested a hip against the stone. Her eyes were darker than he’d thought from across the room; he’d got close enough to find that out and now had to decide what to do with his hands. He put one on the rail.
 
-“I don’t know you,” she said.
+“Do we know each other?”
 
 “Lord Ashmore Vell.”
 
-“No you’re not.”
+“No.”
 
-Jonah’s stomach dropped about six inches. “I —”
+He waited for the rest of it. She let him wait, and drank, and he understood that she was better at this than he was and always would be. Behind him was the door. People up here apologised for everything; presumably there was a form of words that covered this. Nobody had ever called Jonah smart and meant it, apart from his mother once, about a dog.
 
-“Ashmore Vell is fifty-three years old, five foot six, and has a birthmark shaped like the Brevish Isles across his left cheek. You are none of those things.” She took a sip of champagne without breaking eye contact. “So. Who are you actually, and why are you on this balcony speaking to me as though you learned social graces from an instruction pamphlet?”
+“No?” he said.
 
-*Fuck.*
+“Ashmore Vell is fifty-three.” She said it the way you’d tell a man his coat was on inside out. Perhaps he could be a son. A nephew. Why the hell hadn’t Ferris given him a nephew? “He’s also got a birthmark across most of his left cheek. Everybody calls it the Brevish Isles. Not to his face.” She considered him over the glass. “You’d remember putting it on.”
 
-The smart play was to leave. Apologize, mutter something about a misunderstanding, walk back through the glass doors, find a coatroom, and execute the plan. That was the smart play. Jonah had never been accused of making smart plays.
+His mouth had gone dry.
 
-“Jonah,” he said. “Jonah Wren.”
+“Did somebody give you that name?” she said. He didn’t answer, and she said, “Oh, dear,” very gently, and the gentleness was worse than if she’d laughed.
 
-“That’s not a Crescent name.”
+He looked away through the glass doors. A couple stood close together just inside, the woman fixing something on the man’s lapel. Neither of them looked out. Nobody was coming. He could still lie; he had plenty of names, and names were the cheap part.
 
-“Because I’m not from the Crescent.”
+“Jonah Wren,” he said.
 
-“Obviously.” She tilted her head. The diamond earrings caught the light and threw tiny rainbows across the stone behind her. “The Lowers? The docks?”
+“That one came out easier.”
 
-“Originally, Aldworth. The foundry district. Now — yeah. The docks.”
+“I’ve had it longer.”
 
-Something shifted in her expression. Women like this didn’t soften; they recalibrated. Whatever it was, she was noting him.
+“And where’s Jonah Wren from, when he’s at home?”
 
-“A dockworker in a suit that’s pretending to be Harwell wool but isn’t,” she said, “carrying a forged invitation under a stolen name, at the most exclusive event of the social season.” She raised the champagne glass to her lips again. “You’re either very brave or catastrophically stupid.”
+“The docks.”
 
-“I’ve been told those are the same thing.”
+“Before the docks.”
 
-“They’re not. Brave men know what they’re risking. Stupid men don’t realize there’s a risk.” She studied him over the rim of the glass. “Which are you?”
+He didn’t answer straight away, and she said, “You stopped,” which was true, so he told her. “Aldworth. The foundry district.”
 
-“Depends on what happens in the next five minutes.”
+Her glass stopped short of her mouth. It stayed there a moment. Then she drank, and lowered it, and whatever she’d heard in the word she wasn’t going to hand it to him.
 
-“That’s the first interesting thing you’ve said.”
+“What?” he said.
 
-They looked at each other. The orchestra drifted through the glass doors behind them — something slower now, a waltz winding down into its final movement. Below, the garden party murmured. A woman laughed. A cork popped. The gaslights along the balustrade hissed softly, their flames dancing in the breeze.
+“Nothing.”
 
-She was close enough that he could smell her perfume — not the heavy floral assault most of the women inside were wearing, but something lighter, sharper. Bergamot and orris and something warm underneath, like skin that had been in the sun. Close enough that he could see the faint pulse in her throat, just above the collarbone, and the way the emerald silk moved when she breathed.
+“You asked.”
 
-He wanted to touch her. The wanting was so immediate and so specific that it startled him — not the animal need of three months at sea, but something pointed. He wanted to put his thumb on that pulse point in her throat and feel her heartbeat. He wanted to know if her skin was as warm as it looked.
+“And you answered. We’re getting on.” She said it lightly, and that was the trick of her, he was beginning to see: she could put you somewhere and leave you there and you’d thank her for the chair. He took his hand off the rail.
 
-He didn’t move. There were three feet of balcony stone between them and a great deal more than that: birth and money and a name, everything that separates a man who hauls crates from a woman who wears diamonds. He could feel it like a change in the weather. So could she. Her fingers tightened on the glass and her weight went back half an inch. Not retreating. Holding the line.
+“I should go.”
 
-“You should leave,” she said. Quietly. Not a command. A warning. The kind a lighthouse gives.
+“You should have gone at fifty-three.” But she didn’t look away, and he didn’t go, and her eyes went over him slowly: the coat, the cravat, the gloves Ferris had made him wear because hands like Jonah’s told a story. “Who dressed you?”
 
-“Probably.”
+“A friend.”
 
-“If anyone finds out you’re not Vell —”
+“Does he like you?”
+
+“He wants the suit back.”
+
+That got something out of her, very nearly a smile, and he wanted the rest of it badly enough to resent her for it.
+
+“The cloth’s wrong,” she said. “It’s meant to look like Harwell wool.”
+
+“It looked expensive to me.”
+
+“I imagine it did.”
+
+She said it without thinking. He saw her hear it a moment later. He looked down at his sleeve. Ferris had brushed that coat twice before he’d let him out of the shop.
+
+“Well,” Jonah said, “you’d know. You’ve had a better look at expensive things than I have.”
+
+She put her glass down on the rail. For the first time since he’d come out she didn’t seem to have the next thing ready, and he ought to have enjoyed that, and didn’t. He hadn’t come out here to fight with her about cloth. He hadn’t come up the hill for her at all. He’d come for fifteen silvers’ worth of whatever was hanging in the coatroom, and a cage under Corvis Street with a coal-country buyer coming back for what was in it. Through the doors the waltz was slowing. He was losing time.
+
+“Your invitation,” she said. “Was that your friend’s work too?” He didn’t answer that either. “You needn’t tell me. But the servants will remember letting you in.”
+
+“They let in Lord Vell.”
+
+“Yes. And when somebody asks why Lord Vell came back from the provinces twenty-five years younger and half a foot taller, which of them do you suppose gets to explain it?”
+
+He hadn’t thought about the servants. She watched him not having thought about it, and he felt it land, and so did she.
+
+They stood and listened to the music for a while, neither of them making it into anything. Up close her scent was something he knew, which he hadn’t expected. Bergamot. A crate of the oil had split on the inner docks his second day, and he’d worked the rest of that afternoon with it in his cuffs and still smelled it on his hands at night. On her it was faint, and only when she turned. There was a pulse going at the base of her throat. He looked away from it too late, and her fingers found the stem of the glass again.
+
+He wanted to put his thumb there and feel it. The thought came so fast and so plain that for a second he was ashamed of it, as though he’d already done it. She’d caught him in a lie and called his coat cheap and told him someone else would pay for him, and here he was wondering whether her skin would be warm in this cold.
+
+“Mr. Wren.” He looked at her face. “You should leave.”
 
 “I know.”
 
-“Do you? Because the penalty for impersonating a Lord of the Communion isn’t a fine, Mr. Wren. It’s the Greystone. Five years. Minimum.”
+“The house, I mean. Not the balcony.”
 
-“I said I know.”
+He nodded. She didn’t move aside.
 
-“Then *why* are you still standing here?”
+“Impersonating a Lord of the Communion is five years in the Greystone,” she said. “That’s the least they give.”
 
-He opened his mouth. Didn’t have an answer. Closed it. She watched him not answer and something — frustration, maybe, or something adjacent to it, something with a different temperature — passed behind those navy eyes like a shadow under ice.
+“I know that too.”
 
-“Jessamine,” a voice said behind them. “There you are.”
+“Then why are you still standing here?”
 
-They both turned. The military man from earlier stood in the doorway — tall, square-jawed, blond hair oiled back, dress uniform buttoned to the throat and hung with enough brass to furnish a shop. He had the particular expression of a man who has been looking for a woman he considers his property and has found her speaking to someone he does not recognize.
+Because she hadn’t called anyone. Because she’d put her glass down when he’d been angry and picked it up again when he’d looked at her throat. Because for a few minutes he’d been talking to her, and going back inside meant turning into a man she’d never have a reason to talk to again. None of it could be said, and he opened his mouth anyway.
 
-“Captain Aldric Thorne,” Jess said, and her voice had changed — the curiosity was gone, replaced by something polished and impenetrable, a door slamming shut so smoothly you wouldn’t know it had been open. “May I introduce Lord Ashmore Vell. Recently returned from the eastern provinces.”
+“Jessamine. There you are.”
 
-Thorne looked at Jonah the way a dog looks at another dog near its bowl. Jonah looked back with no expression at all.
+Her eyes left his. The soldier stood in the doorway with one hand still on the door, as if he hadn’t decided yet whether he was coming out. Tall, fair, hair oiled into place, and enough brass on his uniform that Jonah had priced it by weight before he could stop himself. Then he noticed the sword.
 
-“Lord Vell.” Thorne’s tone could have frosted glass. “I don’t believe we’ve met.”
+“Captain Thorne,” she said, and her voice had changed. Jonah had heard her use that voice on the general.
 
-“We haven’t,” Jonah said. “Pleasure.”
+Thorne looked from her to Jonah. “I didn’t realise you had company.”
 
-It was not a pleasure. Everyone on the balcony knew it was not a pleasure.
+“Lord Ashmore Vell. Captain Aldric Thorne.” She let a breath go by. “Lord Vell’s only lately back from the eastern provinces.”
 
-“Jessamine, your mother is asking for you. The Hargrieve introduction.” Thorne extended his arm. Not an invitation. A retrieval.
+She knew about the birthmark. She’d described the size of it. And she was standing there beside him asking an officer of the Rail Guard to believe in a man whose face was wrong, as calmly as if she were passing him the salt. Jonah couldn’t make himself look at her.
 
-Jess looked at Jonah one more time. A half-second. Those dark blue eyes carrying a sentence she didn’t say — *go, you idiot, before this gets worse* — and then she took Thorne’s arm and let herself be steered back through the glass doors into the light and the noise and the world where she belonged and he did not.
+“Lord Vell,” Thorne said. “Have we met?”
 
-The doors closed. The balcony was empty. The orchestra started a new piece — something bright and celebratory — and Jonah stood alone above the gardens with the ghost of bergamot in his nose and his hands gripping the stone balustrade hard enough to whiten the borrowed gloves.
+“No.” It came out too quickly. “Pleasure.”
 
-*Focus.*
+Thorne gave a small nod. His eyes went over Jonah’s coat and stopped, briefly, on the hand at his side. Jonah made himself let it go loose.
 
-He breathed. Let the thing in his chest — whatever it was, whatever she’d stirred up — settle. Pushed it down beneath the operational layer of his brain where the plan lived, where the numbers lived, where fifteen silvers lived in the form of a girl in a cage with amber eyes.
+“Your mother’s asking for you, Jessamine. The Hargrieve introduction.”
 
-The coatroom. Now. While the waltz was pulling bodies onto the dance floor and the staff was busy pouring champagne.
+“Already?”
+
+“They’ve been waiting some time.”
+
+He held out his arm. She left him holding it while she finished her champagne, which she did without any hurry at all, a last swallow and then the empty glass set down on the rail beside Jonah’s hand. Then she took Thorne’s arm. At the door she looked back.
+
+“Enjoy the rest of your evening, Lord Vell. I’d keep out of the foyer, if I were you. It gets so dreadfully crowded after the waltz.” She smiled at Thorne, who saw nothing in it, and then at Jonah, who saw a great deal and couldn’t read a word of it. “And my mother counts the coats.”
+
+Jonah bowed. He had no idea whether he held it too long. Thorne turned in the doorway to look at him once more, and Jonah was still bent over when the doors shut.
+
+He straightened. Through the glass he watched Thorne lean down to say something to her, and she answered without looking up, and then a couple went by between them and when they’d passed he couldn’t find the green dress anywhere.
+
+The foyer. That was where the coatrooms were. He hadn’t said a word about coats.
+
+His left hand hurt. He’d been holding the stone hard enough to split the glove across a knuckle, and a bit of red skin showed through beside Ferris’s neat white stitching. Ferris would charge him for that. He worked the glove off, and then the other one, so his hands wouldn’t look like two different men’s, and put them both in his pocket.
+
+Five years, she’d said. And then she’d told him which way not to go, and he still couldn’t tell whether that was a warning or a favour or a dare.
 
 He went back inside. The crowd had thickened — the dancing had drawn people toward the center of the ballroom like a current, leaving the periphery thin. He moved along the east wall, close to the colonnade, walking with the unhurried confidence of a man heading to the lavatory. Nobody looked at him. The suit did its work. Ferris earned his eight coppers ten times over.
 
-The coatroom was through a service corridor off the main foyer — a heavy oak door, unlocked, the attendant nowhere in sight because he’d been pulled to serve the champagne station. Jonah slipped inside and closed the door and the noise of the ball dropped to a murmur.
+The coatroom was through a service corridor off the main foyer, and the foyer was every bit as crowded as advertised. A heavy oak door, unlocked, the attendant nowhere in sight because he’d been pulled to serve the champagne station. Jonah slipped inside and closed the door and the noise of the ball dropped to a murmur.
 
-Rows of coats. Dozens. Fur-lined cloaks, wool greatcoats, a velvet opera cape that probably cost more than the chandler’s shop. He worked fast, systematic. Gloves off, fingers quick. Inside pockets first — that’s where the real items lived. A silver cigarette case, heavy, engraved. *Pocket.* A gold pocket watch on a chain, the back inscribed with initials he didn’t read. *Pocket.* A leather billfold — he flipped it open, counted: four silver notes, two gold. *Saints and furnaces.* Into the inner breast pocket of the midnight blue suit. A snuff box, enameled, possibly worth more than anything else in the room. *Pocket.* A signet ring left carelessly in a coat lining — old gold, fat stone, family crest. *Pocket.*
+Rows of coats. Dozens. Fur-lined cloaks, wool greatcoats, a velvet opera cape that probably cost more than the chandler’s shop. He worked fast, systematic, bare-handed. Inside pockets first — that’s where the real items lived. A silver cigarette case, heavy, engraved. *Pocket.* A gold pocket watch on a chain, the back inscribed with initials he didn’t read. *Pocket.* A leather billfold — he flipped it open, counted: four silver notes, two gold. *Saints and furnaces.* Into the inner breast pocket of the midnight blue suit. A snuff box, enameled, possibly worth more than anything else in the room. *Pocket.* A signet ring left carelessly in a coat lining — old gold, fat stone, family crest. *Pocket.*
 
 Ninety seconds. Maybe less. His heart was steady. His hands were steady. This wasn’t his first theft — the Reclamation had taught everyone to take what they needed — but it was his first theft from people who could afford to lose it, and there was a specific pleasure in that, a grim satisfaction that sat in his chest like a warm coal.
 

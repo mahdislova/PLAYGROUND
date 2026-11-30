@@ -15,7 +15,11 @@
 - `*italics*` for thoughts, ship names, emphasis. `**bold**` only in front matter.
 - Scene breaks: a line containing `* * *`.
 - `<!-- comments -->` are notes to ourselves; they never appear in exports.
-- **Em dashes: allowed, used on purpose.** Use them for cut-off dialogue ("I didn't —"), a sharp turn in a sentence, or an aside that needs to hit. Don't use them as default punctuation for every clause. Rough guide: a handful per chapter, not one per paragraph. (This overrides the human-register skill's "no em dashes" rule for this book.)
+- **No quotas.** No counts or targets for em dashes, sentence lengths, paragraph sizes or rhythm. Quotas are a pattern too. Punctuation and shape follow what the scene and the point-of-view character need, nothing else.
+
+## The voice
+
+Close third person, past tense, inside one head at a time. It reads like someone who was there telling it to you over a drink: plain words, profane when the character would be, funny because the people are funny. Each point-of-view character's mind sets the texture: Jonah thinks in iron and work and his body; Mary counts and calculates; Sable notices smells and says the rude true thing. Write the scene the way that person would live it, and let the punctuation fall where the voice puts it. Don't go back afterwards to tune it to a number.
 - Merged "(continued)" chapters keep their old title in a comment at the scene break.
 
 ## How we work

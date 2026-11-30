@@ -6,6 +6,8 @@ The boathouse had belonged to the Harbour Rowing Society until the Society ran o
 
 He couldn't see anything up there except beams and the shape of the boat. Sable went up the wall like it had a ladder on it. It didn't. She used a bracket and a coil of old rope and the edge of a window frame, and then she was crouched on a crossbeam twenty feet over his head, and he heard her say, quite reasonably, "Mary, it's me, don't stab me," and then a scuffle, and Mary saying a word he'd only ever heard from Rekker deckhands.
 
+There was a boat winch at the top of the slipway rusted solid, and while they waited Jonah found himself working the handle back and forth an inch at a time without having decided to.
+
 It took Mary a while to come down. She came down by the rope, which Jonah supposed was how she always came down. She had her knife out and she kept it out.
 
 "I'm not doing this," she said. "Whatever this is. It's the middle of the night."

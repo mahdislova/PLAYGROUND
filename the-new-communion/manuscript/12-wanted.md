@@ -20,7 +20,15 @@ Jonah said he hadn't.
 
 "Twenty silvers for a man." Goss let go of the copper. "Drawing's not bad. Bit pretty."
 
-Jonah walked home the long way so he'd pass Corvis Street. The paper was pasted to the lamppost outside the tannery and to the next one along, and to a board by the pump where the women did their washing. It was printed, so somebody had paid a press. IMPOSTOR across the top in letters two inches high.
+Arno walked out with him. Arno always walked out with him as far as the fish market, because Arno lived the other way but liked the company and liked the fish market, where he had a running bet with a gutting woman called Prue about whether it would rain. He'd lost eleven weeks in a row. He said that meant he was due.
+
+"Twenty silvers," Arno said. "For a *pretty* man." He looked sideways at Jonah. "Let's go and see if it's you, Furnace. I've got a copper says it is."
+
+"You've never had a copper in your life."
+
+"I've had hundreds. They just don't stay."
+
+Jonah walked home the long way so he'd pass Corvis Street, and Arno came along to see the poster, bumping him with his shoulder at every corner to keep him off balance, which was a thing Arno did. The paper was pasted to the lamppost outside the tannery and to the next one along, and to a board by the pump where the women did their washing. It was printed, so somebody had paid a press. IMPOSTOR across the top in letters two inches high.
 
 He read it at the pump with his collar up.
 
@@ -30,7 +38,13 @@ The drawing was him. Him on the night of the ball, anyway, hair oiled back, the 
 
 A woman with a basket of wet sheets wanted the pump. He stepped out of her way. She looked at the paper and then at him and then at the paper again, and Jonah had time to think *well, that's that*, and then she said it looked like her sister's husband and he was a bastard too, and started pumping.
 
-He took that one down after she'd gone. The rest he left. Tearing down every poster on the street would look worse than walking past them, and there were more of them on every post to the corner, and his arms were tired.
+Arno had been reading the poster the whole time, the way he read anything, with his lips moving and his finger under the line, slowly. He got to the end. He looked at the drawing, and then at Jonah, and then at the drawing again, and laughed.
+
+"Nose is wrong," he said. "Yours is broke on the left. Anybody can see that." He tapped the twenty silvers with his finger. "I owe Fat Dossie eleven. She's started sending her nephew round." He said it lightly, the way he said everything, and then stood there a beat too long looking at the number before he turned away.
+
+"Prue says rain tomorrow," he said. "I've got a copper on dry." And he went off toward the fish market with his hands in his pockets, whistling, and Jonah watched him go.
+
+He took that one down after Arno had gone. The rest he left. Tearing down every poster on the street would look worse than walking past them, and there were more of them on every post to the corner, and his arms were tired.
 
 *Meridian Exchange.* Thorne worked out of the Meridian Exchange.
 

@@ -8,6 +8,8 @@ Jonah put his chin up. Ferris hooked a pair of spectacles over his ears and stoo
 
 "Window glass," Ferris said. "You'll see fine. Don't let anyone hold them up to the light."
 
+Ferris's cutting table rocked when anybody leaned on it. Jonah had folded a scrap of card under the short leg before he'd been in the room five minutes, without being asked, and Ferris had looked at the table and then at him and said nothing, which from Ferris was thanks.
+
 The beard was three days old and itched like a wool vest in summer. Mary said it made him look like he'd been ill. Sable said it smelled of him more now, which she seemed to think was a complaint, though she kept leaning over to sniff it.
 
 The workroom was the same basement as before, the end of Chandler's Row where the gaslights gave up. Mary had slept the night on the big cutting table, wrapped in a bolt of second-quality broadcloth, and she was sitting on it with her knees up, eating Ferris's bread and watching the stairs. Sable was under the table. She'd found a box of offcuts and was going through them one at a time, holding scraps of silk up to her nose.
@@ -182,7 +184,9 @@ She went up the stairs. On the top step she turned round as if she'd forgotten s
 
 "The magistrate's clerk," she said. "The silence thing. A governess did it to me for three years. It does work."
 
-Then she went out, and the cab went off down Chandler's Row, and the lame horse made it as far as the corner before the driver had to get down and do something to its foot.
+Then she went out. Mary opened her hand. There was a hairpin in it, plain steel, the kind you buy by the dozen. She'd counted four in Jessamine's hair. She looked at it for a second and put it in her pocket.
+
+The cab went off down Chandler's Row, and the lame horse made it as far as the corner before the driver had to get down and do something to its foot.
 
 Mary didn't look up from the sheets.
 
@@ -199,3 +203,33 @@ Sable stretched in the warm chair till her spine popped.
 She went to sleep. Mary stared at the top of her head for a long time with the pencil in her hand.
 
 Jonah took the spectacles off and rubbed the marks they'd left on his nose and Ferris shouted from the back that if he bent the arms he was paying for them.
+
+* * *
+
+The outside door banged and somebody came down Ferris's stairs at a speed nobody should take Ferris's stairs at, and missed the last one, and arrived in the workroom on one knee holding a lantern and a lettuce leaf.
+
+"Has anyone," said Osric Fell, "seen a tortoise?"
+
+He was wearing a nightshirt under his long coat and one shoe. His good eye went round the room and stopped on Jonah. "Wren! You're in spectacles. You look like a man who'd fine me for loitering." It went on to Mary. "Miss Grieve. You owe me a pamphlet." It got to Sable, asleep in the chair, and stopped, and stayed.
+
+"He gets out when the Assembly sits," Osric explained to the room in general, getting up. "He has political feelings. Usually he goes to the yard. Tonight the yard gate was open and Ferris's cellar window is very low—"
+
+"If that reptile is in my broadcloth," Ferris said, coming out of the back with his hands full of horn buttons.
+
+Clause was in the broadcloth. Specifically, in the bolt of second-quality broadcloth Mary had slept in, which was bunched at the end of the cutting table, and he was eating the heel of Mary's bread with tremendous concentration. Mary looked at him for a long moment.
+
+"Your tortoise ate my breakfast," she said.
+
+"He's a Leveller," said Osric. "He believes in redistribution." He scooped Clause up and put him in his coat pocket, where he went on chewing. Then he turned to Sable, who had woken up at the word *tortoise* and was watching him over the arm of the chair with her ears very flat. Osric put his hand on his heart.
+
+"Article the Fourth," he said to her, gravely. "Section one. *No sovereign person shall be*—"
+
+"He smells of ink," Sable told Jonah, not taking her eyes off Osric. "And onions. And he's lonely."
+
+"Accurate on all three counts," said Osric, delighted, "and the onions were cold," and Sable's ears came up an inch despite themselves.
+
+He stayed an hour. Ferris made tea, complaining. Osric sat on a crate with his one shoe off and his bare foot on the cold floor and talked, and Mary argued with him about the price of stolen sermons, and Sable listened from the warm chair with her chin on her knees. Near the end, when Jonah asked him about the Registry rolls, Osric said a thing Jonah would remember two days later in the Exchange basement.
+
+"The margin notes," Osric said. "The *Sold north*. They're all initialled the same way. Not a letter. A little curling mark, like a vine on a wall." He drew it in the air with his finger. "I looked it up. It's a Khett guild mark. Their locksmiths put it on everything they make. I can't think why a clerk in the Registry of Sovereignty would sign his name with a locksmith's vine." He finished his tea. "Well. I can. I'd rather not."
+
+He went home at midnight with Clause in his pocket and his shoe in his hand. On the stairs he missed the same step again.

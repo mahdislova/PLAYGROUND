@@ -80,7 +80,7 @@ He was standing over the Rekker with his hand on the Rekker's shoulder when she 
 
 She hadn't meant to drop on him. She'd meant to come up quietly behind and get an arm round his throat the way her mother had shown her, a long time ago, on a fence post in a yard, laughing. But he turned round. He heard her somehow, nobody ever heard her, and he turned round and saw her coming along the corridor wall at about the height of his head, which she'd been doing because the floor was in the lamplight and the wall wasn't. He saw her ears and her tail and her eyes in the gas and his face went completely white.
 
-So she dropped on him from the wall and they both went down.
+So she dropped on him — off the wall, claws out, all of her driven into his chest at once — and his breath went out of him in one hard grunt and they both went down, his skull cracking on the brick, her knees in his ribs, his truncheon skittering away across the floor and fetching up against the Rekker's boot.
 
 He didn't fight. That was the strange thing. He went down on his back on the brick and put both his arms over his face like a child and lay there.
 
@@ -154,7 +154,7 @@ Fenn was lying very still by the Rekker with his eyes shut and his hands folded.
 
 Fenn opened one eye and looked at her. Then he got up.
 
-So the Communion Rail Authority's north payroll vault was opened, in the end, by an ironworker from Aldworth and a nineteen-year-old private of the Authority Guard who'd taken the temperance pledge at a chapel in Nether Street the year before. They put their hands on opposite spokes. The wheel was stiff and then it wasn't, and twelve bolts went back into the leaves with a sound like a big man sitting down heavily in a chair. Fenn said "oh," quite quietly, when the door moved. Then he went and lay back down by the Rekker and shut his eyes and folded his hands again without being told.
+So the Communion Rail Authority's north payroll vault was opened, in the end, by an ironworker from Aldworth and a nineteen-year-old private of the Authority Guard who'd taken the temperance pledge at a chapel in Nether Street the year before. They put their hands on opposite spokes. Jonah set his feet and leaned, and the wheel didn't move, and he leaned harder — back, shoulders, the old furnace strength coming up out of his legs — and Fenn whimpered and pushed, and something deep in the door gave with a grinding shudder he felt in his teeth, and then the wheel was spinning, and twelve bolts went back into the leaves one after another, *thock, thock, thock*, like a big man sitting down heavily in a chair. Fenn said "oh," quite quietly, when the door moved. Then he went and lay back down by the Rekker and shut his eyes and folded his hands again without being told.
 
 Jonah pulled the leaf open.
 

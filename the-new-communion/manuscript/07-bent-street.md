@@ -8,6 +8,8 @@ She ate everything. That was the other thing. He'd come back from the docks with
 
 She didn't let him near her. If he crossed the room she'd watch his hands until he'd finished crossing it. If he sat on the mattress she'd move a foot further along the wall. She went out in the day sometimes, he didn't know where, and came back with things. An apple. A boot-button. Once a whole smoked eel that he didn't ask about, and which she ate in front of him, all of it, very slowly, with her eyes on his.
 
+On the second evening he took the door off its hinges and planed the bottom on the landing with Rosso's plane, because it stuck and it had been annoying him, and Rosso came up the stairs shouting in Calleni and then stood and watched and in the end knocked half a copper off the week.
+
 He left the door unlatched at night.
 
 He hadn't thought much about it the first night. The second night he lay on the mattress in the dark and heard her get up and go to the door and stand there, and he heard her ears move, the faint dry sound they made, and he lay still. After a long time she went back to her blanket. On the third night she said, out of the dark, "Why don't you lock it?"

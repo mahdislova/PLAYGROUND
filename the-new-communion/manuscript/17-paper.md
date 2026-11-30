@@ -126,7 +126,7 @@ When she got to the part about the trained one that Edmund's man was fond of, he
 
 "We know you don't—"
 
-"No. Listen to me. I don't want it on my barge. I don't want to know what's in it. I never saw it." He looked at the ledgers in Mary's lap as if they might bite. "I've been in the south docks twenty years, girl. You know how I've lasted? There's three things I don't touch, and the Khett are two of them." He looked out at the river. "I'll take my share at the boathouse and I'll take it off the paper first. Then you can do what you like with it, and you never got it from me, and I never had it on my barge."
+"No. Listen to me. I don't want it on my barge. I don't want to know what's in it. I never saw it." He looked at the ledgers in Mary's lap as if they might bite. "I've been in the south docks twenty years, girl. You know how I've lasted? There's three things I don't touch, and the eastern gentlemen are two of them." He looked out at the river. "I'll take my share at the boathouse and I'll take it off the paper first. Then you can do what you like with it, and you never got it from me, and I never had it on my barge."
 
 Jonah didn't ask him what the third thing was. He was too tired. He thought later that he should have.
 
@@ -191,6 +191,8 @@ Sable stood there a long time.
 Then she sat down on the boards, all at once, as if her legs had given out. She put her face on her knees. Mary moved across without getting up, sliding on the boards, and sat next to her, close but not touching. After a while Sable leaned sideways until her shoulder was against Mary's, and Mary let her.
 
 Jonah looked at the green ledger, open on the boards with the morning light on it. It was supposed to go to Jessamine. That had been the price. A book to get a girl out of a marriage. Now it was a book that hanged her father and probably her mother, and the man she'd been sold to, and the Communion's whole northern line, and he didn't know who it belonged to any more.
+
+He knew one man in Veranesse who would know exactly what to do with it. Osric would want to print it. Osric would want to print it so badly he'd forget to feed the tortoise, and the whole city would have it by Thursday, and Jessamine would have nothing left to bargain with, and neither would anyone else.
 
 He shut it. He didn't know what else to do with it. He put it in the tin box with the bills of sale and put the lid on.
 

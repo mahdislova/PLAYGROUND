@@ -36,7 +36,7 @@ He was in dress uniform again with a fresh haircut, and he came down the steps t
 
 Thorne looked at him. Jonah had been getting ready for it for four days and his stomach turned over anyway. The look went across the beard and the spectacles and the brown coat Ferris had made out of two older coats, then down to the boots and back up.
 
-"Ironwright," Thorne said.
+Thorne adjusted his cuffs, one and then the other. "Ironwright," he said.
 
 "Foundry journeyman," Jonah said. "Aldworth."
 
@@ -112,7 +112,7 @@ The vault inside was what he'd expected. A long room, shelves, iron-bound chests
 
 It was a narrow iron door, newer than the Harrow by years, set into a brick wall that had been put up afterwards, you could see the different mortar. It had a lock plate the size of a man's hand, worked all over in a pattern of curling lines, like vines or smoke. It was very good work and very strange.
 
-Jonah had seen that pattern once before. On the key the Khett guard in the Underbelly wore round his neck, when he'd taken it off its chain to open Sable's cage.
+Jonah had seen that pattern before. On the key the Khett guard in the Underbelly wore round his neck, when he'd taken it off its chain to open Sable's cage. And two nights ago, drawn in the air with one finger in Ferris's workroom, by a man in one shoe. *A little curling mark, like a vine on a wall.*
 
 He kept his face still. He was getting good at that and he didn't like it.
 
@@ -178,7 +178,7 @@ She turned round. Her face was very white and her eyes were bright and she looke
 
 She crossed the room in about four steps and took hold of his coat by the lapels, both hands, and kissed him.
 
-It wasn't like the balcony would have been, if anything had happened on the balcony. It was hard and badly aimed and her teeth caught his lip. The spectacles went crooked and she pulled them off his face and put them on the desk without looking where she was putting them. Then she kissed him again, better, slower. Her mouth tasted of the sherry she'd been holding and not drinking either.
+It wasn't gentle. It was hard and badly aimed and her teeth caught his lip, and the spectacles went crooked, and she dragged them off his face and dropped them on the desk without looking — and then she kissed him again, slower, *deliberately*, her mouth opening under his, the sherry she hadn't drunk still on her tongue. Her fists stayed in his lapels. She was holding him exactly where she wanted him and he could feel her deciding it.
 
 He put his hands on her waist and she said "No," against his mouth, and he stopped.
 
@@ -192,13 +192,13 @@ There was a leather chair behind the desk. Her father's. He sat in it. She stood
 
 "Here," she said, and lifted her skirts with her other hand, and put his hand under them.
 
-There were a lot of layers and then there weren't. She was wearing silk stockings tied above the knee and above that she was bare and warm, and when his fingers found her she made a sound in her throat that he didn't think she'd meant to make. She guided him. She kept her hand round his wrist the whole time and moved it where she wanted it, slow, then a bit to the left, then harder, and he let her. He'd never let anybody do that. He found he liked it more than he'd have guessed.
+Layers — silk, then linen, then more linen — and then nothing. Silk stockings tied above the knee and above them bare skin, hot, and when his fingers found her she made a sound low in her throat that he didn’t think she’d meant to let out. She was soaked. Her grip on his wrist didn’t loosen. She *steered* him — slow, then a little left, *there*, then harder — and he let her, and the letting went through him like heat off a pour. He’d never let anybody do that. He hadn’t known he wanted to.
 
-She was very wet. She leaned forward and put her free hand on the back of the chair by his head to hold herself up. Her face was close to his. She kept her eyes open. That was the thing he remembered after. Mary had shut her eyes. Sable had looked at him like she wanted to eat him. Jessamine looked at him like she was checking he was really there.
+She leaned in and braced her free hand on the back of the chair beside his head, and her breath was coming short and uneven against his face, and she kept her eyes open. That was the thing he remembered after. Mary had shut her eyes. Sable had looked at him like she wanted to eat him. Jessamine looked at him like she was checking he was really there.
 
 "There," she said, very quietly. "Yes. Don't — stay there."
 
-He stayed there. Her breathing changed. Her fingers on his wrist went tight enough to hurt. Downstairs someone laughed, her father probably, and a door banged somewhere, and she flinched at the door and didn't stop. He moved two fingers inside her and she said his name, his real one, into the side of his face. Then she was shaking against the chair and biting her own lip hard enough that he saw it go white, and she came without making any noise at all, which was somehow worse than if she had.
+He stayed there. Her breathing broke into pieces. Her nails went into his wrist hard enough to mark. Downstairs her father laughed at something, big and pleased, and a door banged, and she flinched at the door — and didn’t stop, didn’t even slow, ground down harder against his hand like the house could go to hell. He pushed two fingers into her and she said his name, his *real* one, into the side of his face, and then she was shaking against the chair, biting her lip white to keep the sound in, coming in long silent shudders that he felt everywhere she touched him. Not a sound. That was somehow worse than if she’d screamed the building down.
 
 She stayed bent over him for a while, breathing against his neck. He was so hard it hurt. He kept his other hand on the arm of the chair, because she hadn't said he could do anything with it.
 

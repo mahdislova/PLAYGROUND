@@ -69,3 +69,20 @@ Jonah needs men who aren't just obstacles or bosses:
 - **Arno Vesk**: a friend on the docks, with ordinary friendship and banter, and the same Reclamation guilt ("put out fires"). Possible later role: crew muscle, or the man Thorne leans on.
 - **Hadrin Sul**: gone after Ch 1, but his stories and his advice keep coming back.
 - **Ferris, Brander, Peter, Fenn, Hargrieve**: already in place.
+
+## Personality in action
+
+Show who people are by what they *do*, unprompted, in passing, while the scene is about something else. Every scene should have at least one of these.
+
+| Character | Habits that show it |
+|---|---|
+| **Jonah** | Can't leave a broken thing alone: fixes hinges, wobbly tables, a stuck window, sometimes without asking whose it is. Prices metal by eye. Gives money away and then worries about rent. Says "I put out fires" and means more than he says. |
+| **Mary** | Steals small useless things and keeps them (the apple core, buttons). Counts when nervous. Always sits facing the door. Hands out insults as a form of affection. Never says thank you; pays it back instead. |
+| **Sable** | Steals food and hides it under her blanket. Sits in chairs other people have just left, because they're warm. Reports how people smell, rudely and accurately. Latches doors herself. Climbs things instead of using stairs. |
+| **Jess** | Smooths her gloves when she's lying. Writes things down in lavatories. Speaks Calleni to servants, who love her for it. Pays her maid out of gown money. Silence as a weapon, learned from a governess. |
+| **Osric** *(the odd one, and the comic relief)* | Quotes the Articles by number, usually wrongly applied. Carries Clause the tortoise everywhere and treats him as a political colleague. Eats onion soup cold. Kisses men on the forehead when delighted. Prints at night and calls it "lawful insomnia." Utterly brave about ideas, utterly useless about stairs. |
+| **Arno** | Bets on everything ("a copper says that woman cries"). Tells stories that get better each time. Pays every debt, late. Calls Jonah "Furnace." Can't read well and hides it. Deep down, the steadiest man in the book, which is what makes the posters dangerous. |
+| **Brander** | Eats eels while he talks money. Counts coins slowly because he enjoys it. Never says the word *Khett*. |
+| **Ferris** | Complains about clients while doing them favours. Says "Ah" instead of asking questions. |
+| **Hargrieve** | Checks every clock against his watch. Is genuinely sorry about the right things. |
+| **Thorne** | Adjusts his cuffs before he's rude. Writes letters of complaint. |

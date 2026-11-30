@@ -9,7 +9,8 @@ Canon as it stands in the October 2026 draft. Entries marked **⚠** conflict wi
 - Dark hair; after Ch 4, short at the sides and longer on top. Pale grey eyes, heavy brow, sharp jaw. Burn scars on his ribs and white scars on his knuckles.
 - Arrives on the *Harren's Wake* after a 92-day crossing with 11 coppers. Lodges above Rosso's chandler shop, Bent Street (2 coppers a week; the window faces a slaughterhouse).
 - Day job: Fenwick & Sallow warehouse, inner docks. Foreman Goss (one-eyed Rekker), 4 coppers a shift.
-- Alias: Lord Ashmore Vell.
+- Alias: Lord Ashmore Vell (burned; Thorne's posters, Ch 10). From Ch 11 he's growing a beard and will wear Ferris's spectacles.
+- Skill: cast Harrow-pattern vault doors at Aldworth for six years. Knows the bronze-slug pour port (see Heist).
 
 ### Mary Grieve — thief, fixer
 - Small: 5'3"–5'4" in heeled boots. Lean, angular, pointed chin, wide mouth. Deep tan.
@@ -18,6 +19,7 @@ Canon as it stands in the October 2026 draft. Entries marked **⚠** conflict wi
 - Scent: cedar, smoke and steel. Sleeps in four places (a storage room above a sail-maker's, a boathouse hammock, a back pew of a seventh-tier chapel, plus one unnamed).
 - Has had three previous partners (oral only, "none past my teeth").
 - Status at the end of Ch 8: has cut Jonah off ("it won't happen again").
+- Ch 11: accepts Jonah's apology without forgiving him; back on the job. Fenced Thorne's ring through Pell, who has given Thorne her name. Now sleeping on Ferris's cutting table. Wants to meet Jess at Ferris's workroom.
 
 ### Lina — courtesan at the Burnt Rose
 - 5'9". Dark brown skin with copper undertones, black wavy hair, heavy-lidded brown eyes. Brevish accent.
@@ -30,14 +32,17 @@ Canon as it stands in the October 2026 draft. Entries marked **⚠** conflict wi
 - Bought for 15 silvers from the Khett in Ch 5. Sleeps by the door. Always eating apples.
 - Her mother was a trained courtesan in the old empire who escaped; her fate is hinted at, not told.
 - Canon traits: heat every ~3 months, lasting 3 days (Day 2 is the peak), accelerated by proximity to males; heals fast; purrs involuntarily; "secondary soft palate" (the Scorpion).
-- Wears a rough-spun, colorless shift.
+- Wears a rough-spun, colorless shift; borrows Jonah's spare shirt as a coat.
+- Followed Mary to the boathouse; climbs bare walls; opened the cooperage drain grating in about 90 seconds by going round the bolts. Ch 11: hired for the vent at 1,000 silver marks plus anything in the clerks' desks. Likes Mary and is annoyed about it.
 
-### Jessamine ("Jess")
+### Jessamine Ashburn ("Jess")
 - 5'7"–5'8". Pale, with freckles on her collarbone and shoulder blades. **Blonde: pale honey shading to ash.**
 - Dark navy eyes with grey flecks. Perfume: bergamot and orris. (Cedar belongs to Mary only.)
 - Wore an emerald silk gown at the Harvest Concord Ball. Has a mother (and possibly an aunt); escorted by Captain Aldric Thorne. Mother is pushing a "Hargrieve introduction."
-- Knows Jonah's real name and that he is impersonating Vell. Has told no one (so far).
-- Last seen: Ch 4.
+- Daughter of **Lord Corwin Ashburn**, Comptroller of the Communion Rail Authority; the ball was at her family's house. The family is quietly broke: Ferris copies her gowns and she sells the originals (her mother thinks they're at the cleaner's). Speaks Calleni.
+- Being pushed to marry **Edmund Hargrieve**: 61, collects clocks, his family holds the northern line's coal contract.
+- Goal: the **true ledger** in the Meridian vault, which proves her father short-pays the northern stations by about a tenth. She wants it as leverage to break the engagement.
+- Ch 10: tracked Jonah via Ferris; warned him about Thorne; traded the new heist dates for a promise of the ledger; will send the guard rotation through Ferris. She knows Jonah is Wren; she guessed the heist but hasn't been told.
 
 ### Supporting cast
 - **Della**: runs the Burnt Rose bar. Mid-fifties, grey hair. **Bruno**: her bouncer.
@@ -46,7 +51,9 @@ Canon as it stands in the October 2026 draft. Entries marked **⚠** conflict wi
 - **Goss**: warehouse foreman.
 - **The Khett guard**: scars like sheet music; scar on his left palm from Sable's bite.
 - **Brander** (Brander Delaine, "Big Brander"): south-docks boss. 6'5", over 300 lb, carries an ebony walking stick. (Renamed from "Marks" to avoid the currency clash.)
-- **Captain Aldric Thorne**: military; blond; possessive of Jess.
+- **Captain Aldric Thorne**: Communion Rail Authority Guard, based at the Meridian Exchange; blond; possessive of Jess. The stolen signet ring was his grandfather's. Wrote to Vell's sister to complain about "Vell's" manners, and so learned Vell was sick in Seresh. Posted 20s reward posters (on the Authority account). Has an informant in a gin house and knows a south-docks crew is eyeing the Meridian.
+- **Pell**: Lowers pawnbroker and one of Mary's fences; offered Thorne's ring to a jeweller on Copper Walk; now held by Thorne. Knows Mary's sail-maker and chapel spots.
+- **Brander's boy**: sits on a stool at the Tallow Lane cooperage and says nobody's in.
 - **The real Lord Ashmore Vell**: 53, 5'6", with a birthmark shaped like the Brevish Isles. Has spent two years in the eastern provinces.
 
 ## World
@@ -62,6 +69,7 @@ Canon as it stands in the October 2026 draft. Entries marked **⚠** conflict wi
 - **Peoples**: Brevish, Calleni, Rekkers (eastern provinces), Khett (eastern trade clans, ritual scarring), Sereshi.
 - **Beast-kin**: Felinara (cat-blood) and Lupara (dog/wolf-blood).
 - **Distant places**: the Jade Provinces, the Burnt Coast, the Calleni Straits.
+- **Brander's office**: the back of a cooperage on Tallow Lane. **Mary's boathouse**: the old Harbour Rowing Society house, half the roof gone, a racing shell named GLORIA hanging from the beams.
 - **Places in town**: the Burnt Rose (red lamp, two streets east of Bent Street), the Kettle (gin house, three streets south), the Sow's Ear, the Ashburn Estate (where the ball is held), the Greystone (prison; five-year minimum for impersonating a lord), the Meridian Exchange (heist target).
 - **Oaths** (no real-world religion): *hells*, *damned*, *saints* / *saints and furnaces*, *every saint in the calendar*, *Liberty's tits* (Lowers and Leveller slang).
 - **Units**: imperial only (feet, yards, inches, pounds). No metric.
@@ -83,4 +91,10 @@ Canon as it stands in the October 2026 draft. Entries marked **⚠** conflict wi
 - About a week in: the storm job and the tent (Ch 6).
 - Next morning: Lina as substitute (Ch 7). Noon: Mary talks to Sable through the door while Jonah sleeps. That evening: the Kettle briefing and the alley (Ch 8).
 - 3 days later: Sable's heat, Day 1 (Ch 9). Next afternoon: Day 2.
-- Heist: "the seventeenth," about 3 weeks after Ch 8.
+- About 4 days after the heat breaks: posters go up; Jess visits Bent Street; the boathouse that night (Ch 10–11). Next day: the cooperage meeting (Ch 11).
+
+## The Meridian job
+- Moved because of Thorne: the **gold arrives on the 9th**, the **investors' inspection is on the 10th** (Jonah goes as himself, Jess's guest: "Mr. Wren, journeyman of the Aldworth Foundry"), and the **transfer is on the 12th** (the old date was the 17th). Thorne has doubled the guard.
+- Vault: an outer grille, then an inner **Aldworth Harrow-pattern double-leaf door**. A bronze slug plugs the pour port at the bottom seam; drilling it reaches the channel behind the bolt-work. That takes 40 minutes with a brace, or 25 with a lamp-holder.
+- Entry: Sable down the east ventilation shaft to the basement corridor grating.
+- Shares: Jonah 4,000s; Sable 1,000s plus desk finds; Mary raised (amount unstated); Brander's share unstated. The ledger goes to Jess.

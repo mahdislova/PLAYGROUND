@@ -17,10 +17,10 @@ Tick `[x]` when fixed. Refer to items by ID ("fix C-6").
 - [x] **C-10** Sable's shift: "colorless" (Ch 3) vs "cream" (Ch 9).
 
 ## P2: Structure and plot
-- [ ] **S-1** Bring Jess back by the next chapter; the impersonation should have consequences.
-- [ ] **S-2** Move the Meridian heist forward; use the planning scenes to bring the women together.
+- [x] **S-1** Bring Jess back by the next chapter; the impersonation should have consequences. *(Ch 10: posters, Pell, Jess's visit and her ledger deal.)*
+- [x] **S-2** Move the Meridian heist forward; use the planning scenes to bring the women together. *(Ch 11: dates moved, the crew set, Sable hired, Mary–Sable alliance; Mary meets Jess next.)*
 - [ ] **S-3** Pay off the rival buyer for Sable, or cut him.
-- [ ] **S-4** Give Jonah agency: a goal of his own, a skill that matters (ironwork in the vault?), a decision that costs him.
+- [ ] **S-4** *(Partly done: ironwork pays off in Ch 11, and Jonah makes the ledger deal and proposes himself as cover.)* Give Jonah agency: a goal of his own, a skill that matters (ironwork in the vault?), a decision that costs him.
 - [x] **S-5** Merge the "(continued)" chapters. *(Done in setup: merged as scene breaks.)*
 - [ ] **S-6** Decide the genre lane: harem (less angst, women allying) or gaslamp romance-erotica (keep the angst).
 

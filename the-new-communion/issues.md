@@ -92,3 +92,9 @@ Tick `[x]` when fixed. Refer to items by ID ("fix C-6").
 - [x] **Ch 13:** Sable out-negotiates Brander on the page; Mary: "We need somebody inside after dark," Jonah: "I know one" (Hetty), a running crew-building beat.
 - [x] **Ch 15:** Annet at the Exchange: the wink.
 - Ch 4–6, 9–11, 14, 16–17 already met the rules (dialogue-led, turns, consequences). No changes beyond earlier passes.
+
+## Ch 3 opening rewrite (guest writer, Nov 2026): merged
+- [x] The opening replaced with the friend's scene-built version: Goss's bell, Mary's minute with Goss, Arno's stories, the cracked crate, "above the arches", the drains, the stolen lantern.
+- [x] Kept from ours: Mary's warning (don't stare, don't fight); the Hadrin / Jade-courtesans bottle beat (sets up Ch 8).
+- [x] Fixes: the tunnel now has an empty lantern hook; "and they can't own so much as a chair"; Mary's "Why?" quoted.
+- [ ] Pay off: what Mary has on Goss. Optional: Goss's bell in Ch 12.

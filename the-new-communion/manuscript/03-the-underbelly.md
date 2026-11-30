@@ -1,40 +1,58 @@
 # Chapter Three: The Underbelly
 
-Three days in Veranesse and Jonah had already learned the city’s essential geometry: everything decent happened above the rail line, and everything real happened below it.
+Goss had a bell on the Fenwick & Sallow gate, and as far as Jonah could tell its main use was for ringing at men Goss didn’t like. He rang it at Jonah twice before breakfast on the third day. Jonah never found out what he’d done either time.
 
-Mary found him work on the second morning — hauling crates at the Fenwick & Sallow warehouse on the inner docks, twelve hours a day, four coppers per shift. Honest labor, the kind that turned your hands to leather and your thoughts to white noise. He’d done worse. The foreman was a one-eyed Rekker named Goss who didn’t give a shit where you came from as long as you could lift eighty pounds without complaining. Jonah could lift eighty pounds in his sleep.
+Mary had got him the job. She’d walked him down to the inner docks the second morning and talked to Goss for about a minute with her back turned, and whatever she said made Goss look Jonah over with his one good eye the same way he looked at the crates off the Brevish boats, for cracks.
 
-He worked the same gang as a Rekker called Arno Vesk, who was about his age and half a head shorter and had been a sergeant in the provincial levies until the Reclamation made the provincial levies a thing nobody admitted to. Arno talked through the whole shift about horses he'd bet on and women he'd nearly married and a dog he'd had as a boy. He lost the first two days' wages at dice in the warehouse yard and borrowed a copper off Jonah for supper on the second night and paid it back on the third without being asked, which Jonah decided was the most important thing he knew about him. On the third day, hauling a crate of Brevish crockery between them, Arno asked what Jonah had been in the Reclamation, and Jonah said a man who put out fires, and Arno laughed and said so had he, and they didn't talk about it again.
+“Eighty pound a lift,” Goss said. “All day. You moan, you’re out.”
 
-By the end of day three, he had his nine coppers back plus change. Rent paid. Food — if you could call dockside stew food — in his gut. A routine forming. Wake, work, eat, sleep. The bones of a life.
+Jonah said he didn’t moan. Goss said everybody said that, and he didn’t give a shit where Jonah had come from or what he’d done there, only whether he could carry. Then he rang the bell at somebody else.
 
-Mary told him about the Underbelly on the third night, sitting on the steps of the chandler’s shop, sharing a bottle of something that was technically gin but tasted like turpentine filtered through a sock.
+Twelve hours, four coppers. Jonah had done worse for less, and the crates at least didn’t get hot. By the middle of the first day his hands had stopped noticing the rope. By the end of the second he’d stopped noticing much of anything, which was fine. He’d come across the water partly to stop noticing things.
 
-“Below the Lowers,” she said, picking at a scab on her knuckle. “Used to be the old sewer network before they rerouted the waterworks for the rail system. Now it’s — well. It’s where the things go that the Communion pretends don’t exist.”
+They put him on a gang with a Rekker called Arno Vesk, who was about his age and half a head shorter and had been a sergeant in the provincial levies until the Reclamation made the provincial levies a thing nobody admitted to. Arno talked the whole shift. Mostly horses, ones he’d lost money on. Every so often a woman in Tarsk he’d nearly married came up, and she always led round to a dog he’d had as a boy, a lurcher called Mister, who by Arno’s account had been better than the woman and faster than any of the horses.
 
-“Such as?”
+He lost two days’ pay at dice in the yard and borrowed a copper off Jonah for his supper. Next evening he paid it back before Jonah had even remembered it. Jonah thought about that more than he’d have expected to.
 
-“Weapons. Drugs. People.” She took a swig and passed the bottle. “The Communion abolished slavery three years ago. Officially. On paper. Very progressive, very noble, the Parliament congratulated itself for a week. Didn’t change a fucking thing below ground. The Khett traders still run flesh markets down there. Humans, sometimes, but mostly the half-breeds.”
+On the third afternoon they were carrying a crate of Brevish crockery between them, the kind that chinked every step, and Arno asked what he’d been in the Reclamation. Jonah said a man who put out fires. Arno laughed and said so had he.
 
-“Half-breeds.”
+That was the end of it. About forty yards on something in the crate went crack, and Goss docked them a copper each, and Arno talked about that instead for the rest of the day.
 
-“Felinara. Lupara. The beast-kin.” She said it the way you’d say *cockroaches* — not with hatred, but with the resigned familiarity of someone who’d grown up in a world where the distinction between person and property was drawn along species lines. “Cat-bloods, dog-bloods. The old continent used them as labor stock for centuries. Field work, mining, dock hauling. Bred them for it. Big ones for heavy lifting, small ones for tight spaces. The Communion says they’re free now.” She laughed, short and bitter. “Free to do what? No one hires them. Can’t own property. Can’t enter the Crescent. So they end up back in the markets, sold under the table to anyone with coin and a use for something that doesn’t complain.”
+So by the third night Jonah had his nine coppers back and a bit over. The rent was paid. There was dockside stew in him, which was mostly barley and a rumour of mutton, and he didn’t hate it. The rail line ran across Veranesse on brick arches about halfway up the hill, and he’d worked out by now that the whole city was drawn either side of it. Anything you’d let your mother see happened above the arches. The money was mostly under them, as far as he could tell, though he’d only been there three days.
 
-Jonah stared at the bottle in his hand. Osric had said the same thing with longer words and a law number. The gin tasted worse with context.
+Mary told him about the Underbelly that night. They were sat on the chandler’s steps with a bottle of something that was gin if you were being generous about it. It tasted like somebody had strained turpentine through a sock.
 
-“Where’s the entrance?”
+“You keep looking at the drains,” she said.
 
-Mary looked at him sideways. Those green glass-bottle eyes, calculating.
+He hadn’t been. He said so.
+
+“Every grate we’ve walked past since Tuesday.” She was picking at a scab on her knuckle. “Under the Lowers, there’s more. If you can credit there’s anything under the Lowers. It was the old sewers before they shifted the waterworks for the rail, and now it’s where they put everything the Communion says isn’t there.”
+
+Jonah asked her what kind of things, and she took a long pull before she bothered answering.
+
+“Guns, mostly. People.” She passed him the bottle. “You heard they did away with slavery? Three years back. On paper. Parliament gave itself a week of speeches about how good it was. Didn’t change a fucking thing down there. The Khett still run the flesh markets. Humans sometimes, if somebody owes enough. Mostly it’s the half-breeds.”
+
+He didn’t know the word that way. He waited, and she rolled her eyes at having to say it.
+
+“Felinara. Lupara. Cat-bloods and dog-bloods, that’s the dock words, you’ll hear worse.” She said it flat, the way she’d said the price of his room. “Over the water they bred them for work for about three hundred years. Big ones for hauling. Little ones for getting into places you can’t get a man into. And now the Communion says they’re free, so good for them, free to do what? Nobody’ll hire one. They can’t set foot in the Crescent unless they’re carrying something for somebody, and they can’t own so much as a chair. So they end up back down the hole and the Khett sell them on to whoever’s got coin and a use for something that won’t complain about it.”
+
+Jonah looked at the bottle. Osric had told him all this his first night in the city, with longer words and a law number. The gin tasted worse for hearing it twice.
+
+“Where do you get in?”
+
+Mary turned her head and looked at him sideways. Her eyes were the green of a gin bottle held up to a lamp, and right then she was adding him up and not much liking the total.
 
 “Why?”
 
 “Curious.”
 
-“Bullshit. You’ve got that look.”
+She said bullshit before he’d got to the end of the word. “You’ve got the face on. The one where you’re about to do something stupid that costs money. I’ve seen it on better-looking men than you and it cost every one of them.” She got the scab off and looked at it and flicked it into the road. “Old tannery on Corvis Street. There’s a storm drain round the back with an iron grate, they mostly leave it off the lock after dark. Take the left channel and keep going till you get to the lantern.”
 
-“What look?”
+She thought about it.
 
-“The one that means you’re about to do something stupid and expensive.” She sighed and took the bottle back. “Storm drain behind the old tannery on Corvis Street. Iron grate, usually unlocked after dark. Follow the left channel until you hit the lanterns. Don’t touch anything, don’t stare at anyone, and for fuck’s sake, don’t start a fight. The Khett don’t play by Communion rules down there.”
+“There won’t be a lantern, somebody always nicks the lantern. Till you get to the hook where the lantern goes, then.”
+
+She took the bottle back off him. “Don’t touch anything. Don’t stare at anybody. And for fuck’s sake don’t start a fight. The Khett don’t play by Communion rules down there.”
 
 They finished the bottle on the step. Somewhere near the bottom of it he told her about Hadrin Sul and the hold and the old man's stories, more of them than he'd meant to, including the one about the Jade courtesans. Mary listened with her chin on her knees and didn't laugh, which surprised him. In the morning he couldn't remember exactly what he'd said, and she didn't mention it.
 
@@ -42,7 +60,7 @@ He went the next night.
 
 The storm drain was right where she said — a rusted iron grate set into the base of the old tannery wall, three feet wide, hinged on one side and hanging open like a broken jaw. The smell hit him before the dark did. Mildew, standing water, old stone, and underneath it something animal — musk and fur and the copper tang of blood, faint but unmistakable.
 
-He ducked inside. The tunnel was brick, low-ceilinged, dripping. His boots splashed through an inch of stagnant water that reflected nothing. Twenty yards in, the tunnel branched. Left channel. Lanterns appeared — oil lamps hooked into iron brackets on the walls, spaced just far enough apart to make the shadows between them feel deliberate. Like the dark was part of the merchandise.
+He ducked inside. The tunnel was brick, low-ceilinged, dripping. His boots splashed through an inch of stagnant water that reflected nothing. Twenty yards in, the tunnel branched. He took the left channel in the dark, one hand on the wet brick, until his fingers found an iron hook with nothing on it. Mary had been right about the lantern. Past the hook the light started: oil lamps in iron brackets, spaced just far enough apart to make the shadows between them feel deliberate. Like the dark was part of the merchandise.
 
 *Drip. Drip. Drip.*
 

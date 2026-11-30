@@ -1,4 +1,4 @@
-# Chapter Ten: Wanted
+# Chapter Twelve: Wanted
 
 Goss had a theory about rats. He'd been explaining it since the noon bell, and Jonah had stopped listening somewhere around the part where rats could tell Calleni grain from Brevish grain by the smell of the sacking.
 
@@ -56,9 +56,9 @@ He shut the door. Sable came in under his arm and went to her corner but didn't 
 
 "How'd you find me?" Jonah said.
 
-"Ferris." She said it as if it were obvious. "I told you on the balcony your coat wasn't Harwell wool. I knew whose work it was because I've had four gowns copied by him since spring." She stopped there. Then she said the rest quickly, the way you'd pull a splinter. "He makes the copy and I sell the original, through a woman in the merchant quarter. My mother thinks they're at the cleaner's."
+"Ferris." She said it as if it were obvious. "Ferris is a romantic. He pretends very hard not to be."
 
-Jonah didn't know what to do with that, so he asked if Ferris had given her his address.
+Jonah asked if Ferris had given her his address.
 
 "He gave me a street. Your landlord sold me the room." She looked around it then, properly. The straw coming out of the mattress seams, the basin, the window onto the slaughterhouse yard, Sable. She didn't pull a face. He'd half wanted her to, so he'd have something to be angry at. "It smells about how I imagined."
 
@@ -94,7 +94,7 @@ Jessamine turned her head. She looked at Sable for what was obviously the first 
 
 Jessamine was quiet a moment. "There aren't any Felinara in the Crescent," she said. "It isn't permitted. I've seen them in drawings." She said it to Sable, not to him, and then asked her name, and Sable told her, grudgingly, and Jessamine said hers, all of it, Jessamine Ashburn, like she was handing over something that might go off.
 
-*Ashburn.* The ball had been at her house. He'd robbed her mother's cloakroom while she stood on her own balcony telling him to leave.
+*Ashburn.* The ball had been at her house. He'd robbed her mother's cloakroom while she stood on her own balcony telling him to leave. *The hostess has accused her footmen.* Her own mother had put Peter on the road without a character, and she'd stood in Ferris's basement and called her *the hostess*.
 
 "You still haven't said why," Jonah said.
 

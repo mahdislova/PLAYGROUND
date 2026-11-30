@@ -82,7 +82,7 @@ Jonah had no silvers. He had coppers. Fifteen silvers was — he did the math �
 
 “Ten,” Jonah said.
 
-“Fifteen. Grown, healthy, good teeth. Another buyer wants her for a private household, but he hasn’t come back with the coin yet. You bring fifteen silvers by end of week, she’s yours. You don’t, she goes to him.”
+“Fifteen. Grown, healthy, good teeth. Another buyer wants her. Coal-country man, buys for some big house upcountry — private household. He hasn’t come back with the coin yet. You bring fifteen silvers by end of week, she’s yours. You don’t, she goes to him.”
 
 “What does he want her for?”
 

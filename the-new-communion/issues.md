@@ -3,32 +3,32 @@
 Tick `[x]` when fixed. Refer to items by ID ("fix C-6").
 
 ## P0: Must fix before anyone else reads it
-- [x] **C-1 Sable's age and youth-coding.** State her adult age early (cage scene, Ch 3). Remove "leverage of a child" (Ch 9), "runt stock," and "She's young." Recast the "so small / slight" passages as petite-adult. (Ch 3, 5, 9) *Done: Sable is 22, stated twice; child comparisons removed. Still open: Jonah is drunk in the Ch 9 heat scene. Consider sobering him first.*
+- [x] **C-1 Sable's age and youth-coding.** State her adult age early (cage scene, Ch 3). Remove "leverage of a child" (Ch 11), "runt stock," and "She's young." Recast the "so small / slight" passages as petite-adult. (Ch 3, 5, 11) *Done: Sable is 22, stated twice; child comparisons removed. Drunk-consent beat fixed in the restructure: Sable makes him drink water first.*
 - [x] **C-2 Lina's line** "since I was old enough to charge for it" (Ch 2). Reword it.
 
 ## P1: Continuity
 - [x] **C-3** Ch 4: "a hundred and fifty silvers to steal" should be 15 silvers, or 150 coppers.
-- [x] **C-4** Ball haul: Mary's estimate (40–50s) / her return (22s) / Marks's figure ("42s after her cut") (Ch 5, 8). Pick one set of numbers.
-- [x] **C-5** Real-world leaks: "Atlantic" (Ch 6), Jesus/Christ/God oaths (×12), metric vs imperial units. Choose an in-world oath set and one unit system.
-- [x] **C-6** Currency: "copper marks" (Ch 1) vs coppers/silvers/golds vs "40,000 marks" (Ch 8). Define the coins, and rename either the currency or Marks the gangster.
-- [x] **C-7** Ch 7: Jonah walks home in "the midnight blue suit" after the forest job. Use his work clothes instead.
-- [x] **C-8** Ch 9: Sable heard the table at Lina's "through the building" from two streets away. Cut it, or have her smell it instead. Ch 8: Mary says "Sable told me…", but they never spoke on the page. Add a beat or change the line.
+- [x] **C-4** Ball haul: Mary's estimate (40–50s) / her return (22s) / Marks's figure ("42s after her cut") (Ch 5, 10). Pick one set of numbers.
+- [x] **C-5** Real-world leaks: "Atlantic" (Ch 8), Jesus/Christ/God oaths (×12), metric vs imperial units. Choose an in-world oath set and one unit system.
+- [x] **C-6** Currency: "copper marks" (Ch 1) vs coppers/silvers/golds vs "40,000 marks" (Ch 10). Define the coins, and rename either the currency or Marks the gangster.
+- [x] **C-7** Ch 9: Jonah walks home in "the midnight blue suit" after the forest job. Use his work clothes instead.
+- [x] **C-8** Ch 11: Sable heard the table at Lina's "through the building" from two streets away. Cut it, or have her smell it instead. Ch 10: Mary says "Sable told me…", but they never spoke on the page. Add a beat or change the line.
 - [x] **C-9** Three auburn heroines (Mary, Jess, Sable). Recolour Jess or Sable. Jess's cedar perfume also clashes with Mary's cedar scent.
-- [x] **C-10** Sable's shift: "colorless" (Ch 3) vs "cream" (Ch 9).
+- [x] **C-10** Sable's shift: "colorless" (Ch 3) vs "cream" (Ch 11).
 
 ## P2: Structure and plot
-- [x] **S-1** Bring Jess back by the next chapter; the impersonation should have consequences. *(Ch 10: posters, Pell, Jess's visit and her ledger deal.)*
-- [x] **S-2** Move the Meridian heist forward; use the planning scenes to bring the women together. *(Ch 11: dates moved, the crew set, Sable hired, Mary–Sable alliance; Mary meets Jess next.)*
+- [x] **S-1** Bring Jess back by the next chapter; the impersonation should have consequences. *(Ch 12: posters, Pell, Jess's visit and her ledger deal.)*
+- [x] **S-2** Move the Meridian heist forward; use the planning scenes to bring the women together. *(Ch 13: dates moved, the crew set, Sable hired, Mary–Sable alliance; Mary meets Jess next.)*
 - [ ] **S-3** Pay off the rival buyer for Sable, or cut him.
-- [ ] **S-4** *(Partly done: ironwork pays off in Ch 11, and Jonah makes the ledger deal and proposes himself as cover.)* Give Jonah agency: a goal of his own, a skill that matters (ironwork in the vault?), a decision that costs him.
+- [ ] **S-4** *(Partly done: ironwork pays off in Ch 13, and Jonah makes the ledger deal and proposes himself as cover.)* Give Jonah agency: a goal of his own, a skill that matters (ironwork in the vault?), a decision that costs him.
 - [x] **S-5** Merge the "(continued)" chapters. *(Done in setup: merged as scene breaks.)*
 - [ ] **S-6** Decide the genre lane: harem (less angst, women allying) or gaslamp romance-erotica (keep the angst).
 
 ## P3: Sex scenes
 - [ ] **X-1** Vary the acts. Irrumatio drives 4 of the 7 scenes.
-- [ ] **X-2** Leave escalation headroom. The Scorpion (Ch 9) peaks too early.
+- [ ] **X-2** Leave escalation headroom. The Scorpion (Ch 11) peaks too early.
 - [ ] **X-3** Give the heroines' pleasure more weight on the page.
-- [ ] **X-4** Cut the "secondary soft palate" anatomy explanation (Ch 9) by about half.
+- [ ] **X-4** Cut the "secondary soft palate" anatomy explanation (Ch 11) by about half.
 - [ ] **X-5** Retire the stock climax beats: vision whiting out (×6), knees buckling.
 
 ## P4: Prose pass
@@ -43,11 +43,17 @@ Tick `[x]` when fixed. Refer to items by ID ("fix C-6").
 ## Packaging
 - [ ] **K-1** Title or subtitle that signals the genre.
 
-## P5: Craft audit of Ch 10–15 (against the Way of Shadows rubric)
-- [ ] **A-1 Coincidence stacking (Ch 15).** Ashburn and Khaddar come down on the heist night, *and* a Khett party crosses the sewer route. One coincidence is allowed, two is a pattern. Fix: plant earlier (Ch 13 or 14) that Khaddar has asked to see the vault before the transfer, and/or that the Corvis culvert is a known Khett route (Mary chose it anyway because it was the only way).
+## P5: Craft audit of Ch 12–17 (against the Way of Shadows rubric)
+- [x] **A-1 Coincidence stacking (Ch 17).** Ashburn and Khaddar come down on the heist night, *and* a Khett party crosses the sewer route. One coincidence is allowed, two is a pattern. Fix: plant earlier (Ch 15 or 14) that Khaddar has asked to see the vault before the transfer, and/or that the Corvis culvert is a known Khett route (Mary chose it anyway because it was the only way).
 - [ ] **A-2 Everyone's witty.** Sable, Mary and Jess all land clever lines; Brander too. Give at least one of them flat, obvious or badly timed answers in each scene. Sable especially: her smell commentary is becoming a bit (a recurring gag).
-- [ ] **A-3 Thought-verb tic.** "He thought about…", "He didn't know…", "Jonah didn't say anything" recur across Ch 10–15. Rotate or cut.
-- [ ] **A-4 Ch 15 ending leans resonant** (Mary rebuttoning Sable's shirt). It's an action, but a tender, callback-shaped one. Consider stopping a beat earlier or on something blunter.
+- [ ] **A-3 Thought-verb tic.** "He thought about…", "He didn't know…", "Jonah didn't say anything" recur across Ch 12–17. Rotate or cut.
+- [ ] **A-4 Ch 17 ending leans resonant** (Mary rebuttoning Sable's shirt). It's an action, but a tender, callback-shaped one. Consider stopping a beat earlier or on something blunter.
 - [ ] **A-5 Supporting characters as fuel.** Ysolde and the captive Felinara in the sewer risk existing only to drive Sable's arc. When Ysolde appears, give her her own objective, and possibly one that conflicts with being rescued.
-- [ ] **A-6 Lina has no agenda of her own** since Ch 7. Give her a scene where she wants something.
-- [ ] **A-7 Jonah follows plans more than he makes them** (Ch 14 is Mary's plan). His decisions so far are the ledger deal, the drilling, "take what's open", and Tamber. Tamber is where his rule ("I don't keep people") gets tested. Make him choose under that pressure.
+- [x] **A-6 Lina has no agenda of her own** since Ch 9. Give her a scene where she wants something.
+- [ ] **A-7 Jonah follows plans more than he makes them** (Ch 16 is Mary's plan). His decisions so far are the ledger deal, the drilling, "take what's open", and Tamber. Tamber is where his rule ("I don't keep people") gets tested. Make him choose under that pressure.
+
+## Restructure pass (Dec 2026): done
+- [x] Tension and release reflow: Lina's second round moved to Ch 6 as a reward; new Ch 6 "Pins" (Jess and Jonah at Ferris's; Hetty; Lina) and Ch 7 "Bent Street" (Sable's first week, Mary meets Sable, Brander's introduction).
+- [x] Plants: the Tamber buyer (Ch 3); Jonah's guilt over Tam Rook (Ch 5, 7); Lina's paper (Ch 6); Mary's room with a lock (Ch 7); Brander avoiding the Khett (Ch 7); Ashburn's late visitor (Ch 15); the Corvis as a Khett route (Ch 17); Hetty is Peter's sister (Ch 6, 16).
+- [x] Cut the repeated "three/four women" chapter-end tallies in Ch 8, 10 and 11 (Ch 5's first instance kept).
+- [ ] Prose pass on Ch 1–5 and 8–11 (P-1 to P-7) still to do. I kept your text untouched apart from surgical edits, deliberately.

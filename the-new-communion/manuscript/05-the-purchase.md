@@ -146,6 +146,8 @@ She stopped. Blinked. Her ears came up half an inch — an involuntary twitch, l
 
 “I’m trying to free you. That’s — that’s the whole point. I’m not — I don’t —” He ran his hand over his face. “I grew up in Aldworth. The foundry district. I watched the Levellers burn it to the ground because the masters wouldn’t free the indentured workers. Good men, chained to anvils for debts their *grandfathers* owed. I don’t —” He felt his voice getting hot, felt the old anger climbing up his throat like bile. “I don’t keep people. Not humans. Not beast-kin. Not anyone. The Communion says you’re free but the Communion is full of shit, so I bought you because that was the only way to get you out of that cage before some Crescent pervert turned you into a house pet. You’re free. That’s it. Walk away right now if you want. I won’t follow you.”
 
+Most of that was true.
+
 Silence. The brazier crackled. Somewhere in the cistern, a vendor was arguing with a buyer in Khett, their voices echoing off the domed ceiling.
 
 The girl stared at him. Those enormous amber eyes, slit pupils dilating and contracting as she processed — not just his words but his face, his posture, his scent probably, because Felinara could smell things humans couldn’t, and whatever she smelled, it made her head tilt sideways the way a cat’s does when it encounters something genuinely novel.

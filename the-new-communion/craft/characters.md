@@ -22,12 +22,12 @@ Each point-of-view character has habitual priorities, a typical misreading, and 
 - **Notices first:** smell (other people's emotions, unasked), high routes and escape lines, food.
 - **Misreads:** words, by taking them literally. She also assumes every human man is working towards owning her. Jonah has dented that and not broken it.
 - **Won't look at:** her own hope that her mother is alive, and that she wants to belong somewhere.
-- **Changing:** since Ch 15 she has a goal that isn't survival. Her attention narrows hard toward Tamber; let her miss things because of it.
+- **Changing:** since Ch 17 she has a goal that isn't survival. Her attention narrows hard toward Tamber; let her miss things because of it.
 
 ### Jessamine
 - **Notices first:** status signals (forged cloth, borrowed manners), what people want from her father, and what she's being priced at.
 - **Misreads:** everyone's motive as being about her father or her marriage value. She also mistakes bluntness for honesty.
-- **Won't look at:** her father's guilt. She admits in Ch 13 that she *chose* not to know. That refusal is the centre of her arc.
+- **Won't look at:** her father's guilt. She admits in Ch 15 that she *chose* not to know. That refusal is the centre of her arc.
 - **Changing:** she has just decided something for herself for the first time (the office). Next she has to find out what deciding costs.
 
 ## Character architecture
@@ -52,12 +52,12 @@ The craft study's lesson from Durzo: give a dangerous person a belief they can d
 
 ## Charged situations to return to
 
-The study's strongest structural lesson (Ch 10 against Ch 41): bring a character back to an emotionally loaded situation after their resources and self-understanding have changed, and let the second response show the growth without a speech.
+The study's strongest structural lesson (Ch 12 against Ch 43): bring a character back to an emotionally loaded situation after their resources and self-understanding have changed, and let the second response show the growth without a speech.
 
 | First time | Return | What the difference should show |
 |---|---|---|
 | Jonah buys Sable from a cage (Ch 3/5) | Tamber, where Jonah must play her owner, or faces Ysolde's cage | Whether "I don't keep people" survives having to pretend |
 | Jess on the balcony: "You should leave" (Ch 4) | Jess has to warn him again, or he has to warn her | Who protects whom has flipped |
 | Jonah grabs Mary's wrist on the docks (Ch 1) | Mary's hand in somebody else's coat, with Jonah watching, or Jonah letting her take | Trust and partnership |
-| Lina dressed as Mary (Ch 7) | Someone offers to stand in for someone else again | Whether Jonah will use a substitute now |
-| Sable spares Fenn (Ch 14) | Fenn turns up again, as witness or ally | The cost or reward of mercy |
+| Lina dressed as Mary (Ch 9) | Someone offers to stand in for someone else again | Whether Jonah will use a substitute now |
+| Sable spares Fenn (Ch 16) | Fenn turns up again, as witness or ally | The cost or reward of mercy |

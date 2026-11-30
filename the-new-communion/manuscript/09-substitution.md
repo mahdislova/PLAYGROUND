@@ -1,4 +1,4 @@
-# Chapter Seven: Substitution
+# Chapter Nine: Substitution
 
 He didn’t make it to the warehouse.
 
@@ -178,7 +178,7 @@ Lina lay across the table, breathing. Long, ragged inhales. Slow, shuddering exh
 
 She didn’t look offended. She looked *satisfied*. The satisfaction of a professional who has been given a difficult brief and executed it flawlessly.
 
-“It’s the small one, isn’t it,” she said. “The one Mary told me about. Green eyes. Quick mouth. Pickpocket.”
+“It’s the small one, isn’t it,” she said. “The one Mary told me about. Green eyes. Quick mouth. Pickpocket.” She wiped her mouth. “Last time it was somebody else. Somebody with money, I thought. You get around, dock boy.”
 
 He pulled out. Slow. Stepped back. His legs almost went. He caught the bed frame. Sat down heavily.
 

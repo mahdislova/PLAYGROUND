@@ -1,4 +1,4 @@
-# Chapter Six: Storm Country
+# Chapter Eight: Storm Country
 
 The job was supposed to be simple. Mary’s word, not his. *Simple.*
 
@@ -6,7 +6,7 @@ A cargo intercept on the northern rail line — a shipment of Khett silk coming 
 
 Simple.
 
-What Mary hadn’t accounted for — what nobody had accounted for, because the weather service in Veranesse was about as reliable as a drunk compass — was the storm.
+What Mary hadn’t accounted for — what nobody had accounted for, except a Felinara everybody had laughed at — was the storm.
 
 It came out of the northwest like the sky had a grudge. One hour they were crouched in the bracken beside the switching station, watching the sky for the locomotive’s smoke trail. The next, the sky was black as a bruise from horizon to horizon and the wind was shaking the trees so hard the branches sounded like bones breaking. *CRACK. CRACK. CRACK.* Then the rain — not rain, not really, more like the ocean had been picked up and dropped sideways — sheets of water so dense you couldn’t see ten feet, hammering the canopy above them in a roar that swallowed every other sound.
 
@@ -118,13 +118,13 @@ She went still.
 
 “What do you want me to say?”
 
-“I want you to say something *honest* for once in your damned life.” She turned in his arms. Rolled over, facing him now, and in the dark he could feel the geometry of her — the smallness, the sharpness, the angry heat of her breath on his collarbone. Her hand was on his chest, palm flat, fingers spread. Not pushing him away. Not pulling him closer. Holding position. “You’ve been here a week. One week. And you’ve already fucked a whore, robbed a ball, freed a cat-girl, and fallen for a noble who wouldn’t spit on you if you were on fire. And I’m the one who set all of it up. Every single piece. I found you the room, the work, the fence, the invitation, the contact at the Burnt Rose. Me. Mary. And you look at me like I’m — like I’m *furniture*. Like I’m the table you put things on.”
+“I want you to say something *honest* for once in your damned life.” She turned in his arms. Rolled over, facing him now, and in the dark he could feel the geometry of her — the smallness, the sharpness, the angry heat of her breath on his collarbone. Her hand was on his chest, palm flat, fingers spread. Not pushing him away. Not pulling him closer. Holding position. “You’ve been here two weeks. Two weeks. And you’ve already fucked a whore, robbed a ball, freed a cat-girl, and fallen for a noble who wouldn’t spit on you if you were on fire. And I’m the one who set all of it up. Every single piece. I found you the room, the work, the fence, the invitation, the contact at the Burnt Rose. Me. Mary. And you look at me like I’m — like I’m *furniture*. Like I’m the table you put things on.”
 
 “That’s not how I look at you.”
 
 “Then how? Tell me. Because from where I’m lying — and I’m lying *very* close to you right now, Jonah, in case you hadn’t noticed — from where I’m lying, it seems like I’m good enough to plan your heists and find your contacts and save your ass, but when it comes to anything else, you’d rather pay two coppers at the Burnt Rose.”
 
-The rain hammered. Lightning flashed. In the strobe he saw her face — not angry. Not exactly. Something rawer than anger. Something that had been sitting behind the smirks and the ghost-smiles and the stolen apples for longer than a week.
+The rain hammered. Lightning flashed. In the strobe he saw her face — not angry. Not exactly. Something rawer than anger. Something that had been sitting behind the smirks and the ghost-smiles and the stolen apples for longer than two weeks.
 
 “And I *know*, by the way,” she said.
 
@@ -224,7 +224,7 @@ Her cheek was on his chest. Her fingers were tracing the burn scar on his ribs. 
 
 “I don’t have a harem.”
 
-“Jonah. You have three women in your orbit and you’ve been in this city a week. You have a harem. You just haven’t admitted it yet.”
+“Jonah. You have three women in your orbit and you’ve been in this city two weeks. You have a harem. You just haven’t admitted it yet.”
 
 She tilted her chin up. He looked down. In the dark, her green eyes caught the faintest ambient light filtering through the canvas — just enough to see the expression on her face, which was complicated. Angry and tender and scared and satisfied and already building the walls back up, brick by brick, because Mary Grieve didn’t leave her walls down for anyone, not even the man she’d just fucked in a rainstorm.
 
@@ -248,7 +248,7 @@ He kissed her forehead. She let him. For about three seconds. Then she flicked h
 
 The storm howled. The rain hammered. The tent held, barely.
 
-Jonah stared at the canvas ceiling and felt Mary’s breathing slow against his ribs and the warmth build between them in the narrow space and he thought about Jessamine’s navy eyes and Sable’s amber ones and Mary’s green ones — three colors, three women, three entirely different kinds of trouble — and he was in over his head and sinking fast and the strangest part, the part he couldn’t explain even to himself, was that he didn’t want to come up for air.
+Jonah stared at the canvas ceiling and felt Mary’s breathing slow against his ribs and the warmth build between them in the narrow space and he thought, for no reason he could defend, about Jessamine standing on a fitting box with pins in her hem, and he was in over his head and sinking fast and the strangest part, the part he couldn’t explain even to himself, was that he didn’t want to come up for air.
 
 The storm raged on through the night, and the tent held, and the wolves — which definitely didn’t exist — howled somewhere in the distant treeline like they were laughing at him.
 

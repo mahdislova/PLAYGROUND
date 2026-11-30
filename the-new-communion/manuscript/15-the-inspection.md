@@ -1,4 +1,4 @@
-# Chapter Thirteen: The Inspection
+# Chapter Fifteen: The Inspection
 
 The cab was a proper one this time, with a crest scraped off the door and painted over in a brown that didn't quite match. Jessamine was in it already when Jonah got to the bottom of Mercer Steps. She had on a dark blue walking dress buttoned to the throat, and her hair had been done properly by somebody who wasn't her. She looked at him through the window for a second before she opened the door.
 
@@ -124,7 +124,7 @@ Jonah looked at the lock on the little door until he was sure he'd remember it, 
 
 * * *
 
-There was sherry upstairs afterwards in a long room with windows onto the rail platform. Jonah had a glass and didn't drink it. He stood by a window and watched a goods train back in, very slowly, with a man walking in front of it waving a green flag, and tried to think about the lock.
+There was sherry upstairs afterwards in a long room with windows onto the rail platform. Jonah had a glass and didn't drink it. He stood by a window and watched a goods train back in, very slowly, with a man walking in front of it waving a green flag, and tried to think about the lock. Behind him Ashburn was telling a clerk to warn the night porter he'd be in late on the eleventh, he had a gentleman who wanted to see the strongroom before the transfer, and the clerk was writing it down.
 
 Jessamine came and stood next to him. She didn't look at him. She looked at the train.
 

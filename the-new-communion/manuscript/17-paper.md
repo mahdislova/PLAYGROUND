@@ -1,4 +1,4 @@
-# Chapter Fifteen: Paper
+# Chapter Seventeen: Paper
 
 The office had smelled of cigars and of somebody's dinner. Mary noticed the dinner first, before anything, because she was hungry and because it shouldn't have been there. There was a plate on the corner of Ashburn's desk with a chop bone on it and a smear of mustard, and the mustard was still wet.
 
@@ -82,7 +82,7 @@ Then she heard Ashburn laughing at the top of the stairs. She pulled the grate s
 
 * * *
 
-The sewer under the Exchange ran north for a quarter of a mile and then joined the old Corvis culvert, which went down to the river. That was the way they'd come and it was the way out. Brander had a barge at the outfall till first light. It was a long way, carrying gold.
+The sewer under the Exchange ran north for a quarter of a mile and then joined the old Corvis culvert, which went down to the river. That was the way they'd come and it was the way out. Mary hadn't liked it. The Corvis ran past the Underbelly, and the Khett used it at night, everybody in the Lowers knew that; she'd picked it because there wasn't another. Brander had a barge at the outfall till first light. It was a long way, carrying gold.
 
 Jonah had two sacks on a pole across his shoulders and his shoulders had stopped telling him about it some time ago. He was thinking about the dog in the gear behind the wheel. Whether the hook was still in the channel. He'd left the rod. He'd left the brace, and the oil can, which was Rosso's. Somebody would find a brace and a little oil can and a rod of spring steel with a hook in the end that a man had bent on a doorstep, and they'd know it was somebody who understood Harrow doors. And then there'd be a list of men in Veranesse who understood Harrow doors, and it would be a short list.
 
@@ -150,7 +150,7 @@ Nobody said anything for a while. The water knocked on the slipway.
 
 Then Sable reached across and opened the tin box.
 
-There were papers in it, folded small, and a few of them had been bound with string. She took them out one at a time and unfolded them. They were bills of sale. Jonah saw that from where he was sitting. Printed headings in Khett and in Common, and spaces filled in by hand, and at the bottom a mark like a scrawled vine. Sable read them all the way through, every one. She read slowly, moving her lips like Mary. He hadn't known she could read either. He thought, she's been in my room nearly three weeks, and he didn't know if she could read.
+There were papers in it, folded small, and a few of them had been bound with string. She took them out one at a time and unfolded them. They were bills of sale. Jonah saw that from where he was sitting. Printed headings in Khett and in Common, and spaces filled in by hand, and at the bottom a mark like a scrawled vine. Sable read them all the way through, every one. She read slowly, moving her lips like Mary. He hadn't known she could read either. He thought, she's been in my room a month, and he didn't know if she could read.
 
 She stopped on one.
 

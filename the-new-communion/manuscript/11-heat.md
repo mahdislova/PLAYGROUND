@@ -1,4 +1,4 @@
-# Chapter Nine: Heat
+# Chapter Eleven: Heat
 
 Three days after the alley.
 
@@ -80,11 +80,11 @@ The word landed in the room like a dropped glass.
 
 Jonah blinked. The spinning ceiling paused. “You’re —”
 
-“In heat. Yes. It happens. Felinara biology. Every three months, give or take, depending on stress and — and proximity to —” She looked away. Her ears flattened fully. Her tail was lashing now — short, agitated strokes. “To males. Proximity to males accelerates the cycle. And I’ve been sleeping six feet from you for a *week* and you come home every night smelling like sweat and iron and — and *yourself*, whatever that is, and my body has been —” She pressed her palms against her thighs, hard, like she was trying to hold herself still. “It’s been difficult.”
+“In heat. Yes. It happens. Felinara biology. Every three months, give or take, depending on stress and — and proximity to —” She looked away. Her ears flattened fully. Her tail was lashing now — short, agitated strokes. “To males. Proximity to males accelerates the cycle. And I’ve been sleeping six feet from you for two *weeks* and you come home every night smelling like sweat and iron and — and *yourself*, whatever that is, and my body has been —” She pressed her palms against her thighs, hard, like she was trying to hold herself still. “It’s been difficult.”
 
 “Sable, I can’t — you don’t owe me —”
 
-“I don’t *owe* you anything. I’ve been very clear about that. This isn’t payment. This isn’t gratitude. This isn’t a cage-girl doing what she’s been trained to do.” She turned back to face him, and the look in those amber eyes was fierce — the same ferocity he’d seen through the bars of the cage in the Underbelly, except now it was pointed at him, and underneath the ferocity was something raw and trembling and *hungry*. “I’ve wanted you to touch me since the second night. When you came back from the docks and took your shirt off to wash at the pump and I watched you through the window and I — I *wanted* — and I hated myself for wanting because wanting is what gets you put in a cage, wanting is how they *control* you, they breed Felinara to want, to need, to go into heat and become compliant and — and I’m not *compliant*, Jonah, I’m not, I’ll bite your fucking hand off if you try to *own* me, but I —”
+“I don’t *owe* you anything. I’ve been very clear about that. This isn’t payment. This isn’t gratitude. This isn’t a cage-girl doing what she’s been trained to do.” She turned back to face him, and the look in those amber eyes was fierce — the same ferocity he’d seen through the bars of the cage in the Underbelly, except now it was pointed at him, and underneath the ferocity was something raw and trembling and *hungry*. “I’ve wanted you to touch me since the evening at the pump. When you came back from the docks and took your shirt off to wash and I watched you through the window and I — I *wanted* — and I hated myself for wanting because wanting is what gets you put in a cage, wanting is how they *control* you, they breed Felinara to want, to need, to go into heat and become compliant and — and I’m not *compliant*, Jonah, I’m not, I’ll bite your fucking hand off if you try to *own* me, but I —”
 
 Her voice broke. Not tears. Something more structural. A load-bearing wall giving way.
 
@@ -94,7 +94,17 @@ She looked at him with those amber eyes that were wet and blazing.
 
 “I’m choosing you. Right now. While I can still think clearly enough to choose, because in about two hours the heat gets worse and I won’t be *choosing* anything, I’ll just be *needing*, and I’d rather the first time be a choice.”
 
-Jonah sat up. Slowly. The alcohol was still in his blood, but something about the last sixty seconds had burned through the fog like sunlight through cloud cover — not sober, not even close, but *present* in a way he hadn’t been all evening.
+Jonah sat up. Slowly. The room was still going round and he said so. He said he was drunk, and that she should go back to her corner, and that if she still wanted this in the morning she could tell him then.
+
+Sable looked at him for a long moment. Then she got up and went to the basin and came back with the water jug, and held it out.
+
+“Drink it,” she said. “All of it.”
+
+He drank it. She took the jug down to the yard pump — he heard her bare feet on the stairs, down and up — and made him drink that too, and then she pushed his head down over the basin and poured the last of it over the back of his neck, cold enough to make him swear. She sat on her heels and watched him drip.
+
+“I’m not waiting for morning,” she said. “Morning’s worse. But I’m not having you like that either. I want you *here*.”
+
+He was here. Seven hours of gin didn’t wash out with a jug of pump water, but the room had stopped turning, and he could see her clearly, and he knew what she was asking and what it had cost her to ask it twice.
 
 He looked at her. Really looked.
 
@@ -234,7 +244,7 @@ Sable nestled against his chest. Her ear pressed flat over his heart, listening 
 
 He kissed the top of her head, between the ears. She purred harder. Her claws — retracted, this time — kneaded absently against his chest, pressing and releasing, pressing and releasing, an ancient feline reflex that meant comfort, that meant safety, that meant *home*.
 
-He stared at the dark ceiling and felt her heartbeat against his ribs and added a fourth face to the spinning carousel behind his eyes — amber, now, alongside green and navy and brown — and the ceiling didn’t spin, and the alcohol had burned off, and the shame was still there but it had moved over to make room for something else. Something with claws and a purr and a smart mouth and a tail wrapped around his thigh like she was afraid he’d leave in the night.
+He stared at the dark ceiling and felt her heartbeat against his ribs, and the ceiling didn’t spin, and the alcohol had burned off, and the shame was still there but it had moved over to make room for something else. Something with claws and a purr and a smart mouth and a tail wrapped around his thigh like she was afraid he’d leave in the night.
 
 He wasn’t going anywhere. Not tonight. Not for three days, apparently.
 
@@ -398,8 +408,6 @@ She extended one small hand. He took it. She pulled — or tried to, she was hal
 “Don’t go back to Lina for this. Come to me.” Her purring deepened. “I’ll always take you deeper.”
 
 He stared at the ceiling. The coastline crack. The afternoon light. The slaughterhouse stink drifting through the window, somehow less offensive than usual, or maybe his nose had finally surrendered.
-
-Four women. Two he’d hurt. One who charged by the hour. And one who was purring against his chest with her tail around his thigh and her claws gentle on his skin and her ruined voice making promises his body was already signing contracts for.
 
 He closed his eyes. Sable purred. The city hummed.
 

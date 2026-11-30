@@ -1,4 +1,4 @@
-# Chapter Fourteen: Two O'Clock
+# Chapter Sixteen: Two O'Clock
 
 The shaft smelled of mice, and old mice at that, and of the coal smoke that came up it from the boiler room every time somebody downstairs opened the stove door. Sable had been in it since the midnight bell. Her hip had gone to sleep. She'd had to come in head first, because there was no turning round in a shaft eleven inches wide, and she'd been lying along it on her stomach ever since with her chin on her hands and the corridor grating a foot from her nose.
 
@@ -36,7 +36,7 @@ They went into the boiler room, the three of them, and pulled the drain grate sh
 
 The plan was Mary's. Most of it. The six minutes were for getting in, not for working. Nobody could drill a Harrow slug in six minutes, Jonah had said so at the cooperage, and Mary had sat looking at Jessamine's rotation for a whole evening afterwards with her lips moving and then said: *the toddy*.
 
-Every night at two, when the corridor pairs went up to sign the watch book, the night kitchen sent up a jug of hot gin and lemon. It had been Corley's idea, years ago, and nobody had ever stopped it. There was a kitchen girl called Hetty who carried it. Mary had found her through a cousin of a cousin and given her eight silvers and a bottle of poppy syrup from a Calleni apothecary on Lantern Street, and Hetty had looked at the eight silvers for a long time and said all right.
+Every night at two, when the corridor pairs went up to sign the watch book, the night kitchen sent up a jug of hot gin and lemon. It had been Corley's idea, years ago, and nobody had ever stopped it. There was a kitchen girl who carried it, and it was Hetty, from Furnace Lane, Peter's sister, who'd kept Jonah's silver and told him she hoped the Crescent choked. Mary had gone up her ladder with eight more silvers and a bottle of poppy syrup from a Calleni apothecary on Lantern Street, and Hetty had looked at the eight silvers for a long time and said all right.
 
 Twenty minutes, the apothecary had said. For a man Corley's size, maybe twenty-five.
 

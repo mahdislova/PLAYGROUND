@@ -1,4 +1,4 @@
-# Chapter Eight: Business
+# Chapter Ten: Business
 
 He found her at the Kettle — a dockside gin house three streets south of Bent Street that smelled like boiled cabbage and bad decisions. The sign above the door had been a copper kettle once but salt air and neglect had turned it into a green lump that looked more like a tumor than a utensil. Inside, the light was the color of old piss, filtered through windows so caked with grime they might as well have been painted shut.
 
@@ -6,13 +6,9 @@ Mary was in the back, at a table that had been positioned specifically so its oc
 
 She wasn’t alone.
 
-Brander took up most of the booth. Not figuratively — *literally*. The man was enormous. Six-five, three hundred and change, with shoulders that could have served as a shelf for a moderately sized child. His head was shaved to stubble, revealing a scalp that was a topographical map of old scars — a knife wound above the left ear, a burn scar along the back of his skull, and something that looked like a bite mark on his right temple, which Jonah chose not to think about. His face was surprisingly delicate for a man his size — small dark eyes set deep beneath a prominent brow, a nose that had been broken and reset at least four times, and a mouth that was almost feminine in its fullness, currently pursed around the stub of a cigarillo that smoldered between fingers thick as sausages.
+Brander took up most of the booth, the same as the first time, with the ebony stick leaning beside him and a cigarillo going.
 
-He wore a coat — black, leather, long enough to brush his calves — over a waistcoat of dark burgundy that strained across his barrel chest. Gold chain. Gold rings — four of them, two per hand, heavy enough to double as knuckledusters. A walking stick leaned against the booth beside him — ebony, silver-capped, with a weighted head that was absolutely, definitely a weapon.
-
-This was Brander. Brander Delaine, technically, but nobody called him Delaine because nobody who called him that tended to keep their teeth. The Lowers called him Big Brander, which was unimaginative but accurate. He ran the south docks — smuggling, fencing, protection, and a loan operation that charged interest rates best described as *theological*. Not the biggest kingpin in Veranesse. Not the most dangerous. But the most *accessible* — the man you went to when you needed work that paid real coin and didn’t mind that the work involved breaking several Communion laws simultaneously.
-
-Mary had introduced Jonah to Brander on day four. Brander had looked at Jonah the way a man looks at a new hammer — evaluating weight, grip, and how much damage it could do to a specific surface. He’d apparently liked what he saw, because the cargo intercept — the job that had ended in the storm and the tent and the whole catastrophe — had been a Brander job. First of several, if things went well.
+The silk job — the one that had ended in the storm and the tent and the whole catastrophe — had been Brander’s. First of several, if things went well.
 
 Things had not gone well. But not because of the job.
 
@@ -24,11 +20,9 @@ Brander looked up. The cigarillo glowed orange as he inhaled. *Fffhhhh.* Smoke c
 
 Jonah sat. The bench creaked under even his weight, which meant it was performing a daily miracle holding Brander.
 
-“Mary’s been filling me in on the Concord haul,” Brander said, tapping ash onto the floor. “Forty silvers’ haul. Twenty-two to you after her cut. Impressive, for a first-timer.” Those small dark eyes fixed on Jonah with the evaluative patience of a man who’d been in the crime business long enough to know that first impressions were usually wrong and second impressions were usually worse. “Means you can move through the Crescent without shitting yourself. That’s useful.”
+“Shame about the silk,” Brander said, tapping ash onto the floor. “Weather.” He said it like weather was a man who owed him money. Those small dark eyes fixed on Jonah with the patience of a man who’d been in the crime business long enough to know that first impressions were usually wrong and second impressions were usually worse. “Never mind the silk. I’ve got something that makes the silk look like pocket lint.”
 
-“Thanks.”
-
-“Wasn’t a compliment. It’s a job requirement.” Brander leaned forward. The table groaned. He tapped the charcoal map with one massive finger. “The Meridian Exchange. Central hub for the northern rail network. Handles all freight manifests, customs declarations, and — more relevantly — the payroll vault for the Communion Rail Authority.”
+Brander leaned forward. The table groaned. He tapped the charcoal map with one massive finger. “The Meridian Exchange. Central hub for the northern rail network. Handles all freight manifests, customs declarations, and — more relevantly — the payroll vault for the Communion Rail Authority.”
 
 Jonah looked at the map. The building was big — three stories, multiple wings, a rail platform on the east side. A vault was marked in the basement level, behind what looked like two security doors and a guard station.
 
@@ -153,8 +147,6 @@ Jonah stood in the alley. The cat crept back onto the crates. The gaslights hiss
 *Then you should have come to me this morning.*
 
 She was right. She was always right. He hated that about her. He hated it more right now because the rightness of it was sitting on his chest like an anvil, and the worst part — the part that made the shame metastasize from his stomach into his throat — was that even now, even standing in this alley with her words still ringing off the bricks, a part of his brain was already wondering when he’d see Jessamine again.
-
-Three women. Two mistakes. One man who wasn’t good enough for any of them and was too stupid to stop wanting all three.
 
 He walked home. The Lowers swallowed him the way they swallowed everything — without interest, without judgment, without the faintest suggestion that the city gave a shit about one more man who’d fucked up the only good thing that had happened to him since he’d stepped off a boat with eleven coppers and no plan.
 

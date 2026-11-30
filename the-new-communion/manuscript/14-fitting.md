@@ -1,4 +1,4 @@
-# Chapter Twelve: Fitting
+# Chapter Fourteen: Fitting
 
 Ferris had a customer who wanted the buttons off her dead husband's coat sewn onto her new one, and he'd been complaining about her since Jonah walked in.
 

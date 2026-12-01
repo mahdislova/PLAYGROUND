@@ -69,7 +69,7 @@ The repetition problem (four of the original seven scenes are throat-focused) go
 
 6. **A Jess interlude after the ball, between Ch 5 and Ch 8, from her point of view.** The cloakroom robbery is discovered. Thorne is furious. Jess knows exactly who did it and says nothing. That's her first choice to protect him, and it explains her Ch 12 visit. It also fixes her five-chapter disappearance properly.
 7. **A week of living with Sable, between Ch 5 and Ch 11.** A quiet scene with a small change: domestic friction, apples, her nightmares, her watching him wash at the pump (she mentions this in Ch 11, but we never see it). This makes "I'll take your eyes out" turning into "I'm choosing you" believable. The craft study: quiet scenes earn later intensity.
-8. **Sober up the Ch 11 heat scene.** Still open from C-1. A beat where she makes him drink water and wait, or the heat smell sobers him. One paragraph.
+8. **Ch 11 timing, revised.** Jonah sleeps and works the following day before Sable initiates.
 
 ### The prose pass (P-1 to P-7, unchanged)
 Do this *last*, after the plants and inserts, so the new and old text gets smoothed together in one go.
@@ -108,19 +108,9 @@ Harem readers stay for the group. Right now the web is thin:
 
 ---
 
-## 7. Priority order
+## 7. Current drafting position
 
-1. Ch 18 from Jess's point of view: she learns the truth. *(Her scene is owed; it opens Act IV.)*
-2. Cheap plants 1–5 in Ch 1–11.
-3. Inserts 6–8.
-4. Act IV, Ch 19 onward.
-5. The prose pass across the whole book.
-
----
-
-## Status (Dec 2026)
-Section 4's plants and inserts are done in the restructure, except the Jess interlude, which was replaced at Patrick's request by Ch 6 "Pins": no Jess point of view, but a Jess-and-Jonah storyline at Ferris's (mutual secrets, Peter, Hetty). The book is now 17 chapters, about 53,600 words. Next: Act IV.
-
+Chapters 18–19 are in the manuscript. Continue at Chapter 20, **Lawful Insomnia**, using the chapter sequence in `plotline.md`. The earlier five-act sketch above records development history. The Exchange midpoint is Chapter 17. Lantern Street, the Thursday handover and the car-nine copy are established on the page.
 
 ## Update (Dec 2026): Lina removed
 Lina and the Burnt Rose are out of the book. References to them above are superseded; see `bible.md`, "Lina removed." The book now opens on the ship with Hadrin Sul and on Osric Fell at the Registry, and the first sex is Mary in the storm.

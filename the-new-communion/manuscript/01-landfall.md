@@ -86,7 +86,7 @@ Over at the other door the Lupara man had got to the front. The clerk there was 
 
 The thin man got down. He did it with a lot of dignity and then nearly fell over the end of the bench, and caught himself on Jonah's arm, and held on. He had one clouded eye and one very sharp grey one, and he smelled of lampblack and linseed oil, and something in the deep pocket of his coat was moving.
 
-"Fourth Article," he said to Jonah, as if they'd been talking for some time. "Section two. It's the stamp. It isn't a brand, you see, legally, because it's ink. It's a registration mark. The Parliament spent three weeks on the difference." He let go of Jonah's arm and looked at his hand instead. Turned it over. Looked at the white scars on the knuckles and the burns. "Ironwork."
+"Fourth Article," he said to Jonah. "Put a hot iron to a man's arm and you're breaking the law. Use ink and you're a civil servant. Are those iron burns?"
 
 "Yes."
 

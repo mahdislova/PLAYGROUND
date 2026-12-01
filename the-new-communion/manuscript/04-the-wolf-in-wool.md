@@ -90,15 +90,13 @@ He scanned the room. Mapped it. The coatrooms would be off the main foyer — he
 
 He was running the angles — timing, exits, what he could carry without bulging the suit — when the crowd near the grand staircase shifted, and his planning stopped.
 
-She came down the stairs like the building had been built for this specific moment.
-
 Jess, though he wouldn’t know her name for another forty minutes, was tall, and carried it like a woman who’d decided long ago not to apologize for it. Emerald silk, poured on. A neckline that plunged further than Jonah had known necklines went, held up by what he could only assume was engineering and aristocratic willpower. Freckles across her collarbone like scattered copper. Her hair was blonde, pale honey going to ash, pinned up to leave a long neck bare, and her mouth was painted dark red and set in the kind of boredom only the very rich can afford. Her eyes were navy. They went over the room the way a woman’s eyes do when she’s been looked at all her life and has learned to decide what people see.
 
 She was flanked by two older women in similar finery — mother and aunt, maybe, or chaperones — and trailed by a man in military dress who was either a suitor or a bodyguard. She ignored all of them with the effortless cruelty of someone who’d been ignoring people since birth.
 
-She was the most beautiful woman Jonah had ever seen, and he hated her immediately. Hated her because she was everything the Crescent was — polished, pristine, untouched by the grime and the hunger and the stink that defined everything below the rail line. Hated her because the emerald silk she wore cost more than he’d earn in a year on the docks. Hated her because she was looking out over the ballroom with those dark blue eyes and seeing exactly nothing worth her attention, and he was standing in a borrowed suit with another man’s name in his pocket, planning to rob her kind blind.
+A month at Fenwick’s wouldn’t buy the piece of green silk touching the bottom stair. Someone behind her stooped to lift it clear.
 
-And hated her most of all because his cock stirred in the perfectly tailored Calleni-blend trousers, and the timing was phenomenally fucking inconvenient.
+He ought to have been watching the coatroom.
 
 She reached the bottom of the staircase. The crowd parted for her. Not consciously — nobody stepped aside with visible deference — but the space opened around her the way space opens around heat. She took a glass of champagne from a tray without looking at the servant holding it, brought it to those dark red lips, sipped, and her eyes swept the room one more time.
 
@@ -115,8 +113,6 @@ Jonah drained his champagne. Set the glass on the nearest surface.
 The coatrooms could wait.
 
 He straightened the borrowed cravat, adjusted the counterfeit cufflinks, and walked into the crowd after her — a wolf in Calleni wool, eight coppers of forgery between him and exposure, with fifteen silvers to steal and a name that wasn’t his and the lingering, inconvenient, absolutely unhelpful image of dark blue eyes and freckled collarbone burning in the front of his skull like a brand.
-
-The orchestra swelled into a waltz. The chandeliers blazed. And Jonah Wren — *Lord Ashmore Vell* — crossed the marble floor toward the most dangerous woman in the room with the dim awareness that he was no longer entirely sure what he was there to steal.
 
 * * *
 

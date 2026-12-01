@@ -198,9 +198,13 @@ Mary didn't look up from the sheets.
 
 Sable stretched in the warm chair till her spine popped.
 
-"She likes you," she told Mary. "She liked you the whole time. It made her sad. She smelled sad about it, like you do at night." She thought for a bit. "You both smell like that about him, and you both smell like that about each other. It's very confusing. I might go to sleep."
+“You’ve got a pin digging into your leg,” Sable said.
 
-She went to sleep. Mary stared at the top of her head for a long time with the pencil in her hand.
+Mary shifted. “There’s a whole shop full of the bloody things.”
+
+“Yes,” Sable said. She shut her eyes.
+
+Mary left the pin where it was.
 
 Jonah took the spectacles off and rubbed the marks they'd left on his nose and Ferris shouted from the back that if he bent the arms he was paying for them.
 

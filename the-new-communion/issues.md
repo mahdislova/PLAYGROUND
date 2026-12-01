@@ -3,7 +3,7 @@
 Tick `[x]` when fixed. Refer to items by ID ("fix C-6").
 
 ## P0: Must fix before anyone else reads it
-- [x] **C-1 Sable's age and youth-coding.** State her adult age early (cage scene, Ch 3). Remove "leverage of a child" (Ch 11), "runt stock," and "She's young." Recast the "so small / slight" passages as petite-adult. (Ch 3, 5, 11) *Done: Sable is 22, stated twice; child comparisons removed. Drunk-consent beat fixed in the restructure: Sable makes him drink water first.*
+- [x] **C-1 Sable's age and youth-coding.** State her adult age early (cage scene, Ch 3). Remove "leverage of a child" (Ch 11), "runt stock," and "She's young." Recast the "so small / slight" passages as petite-adult. (Ch 3, 5, 11) *Done: Sable is 22, stated twice; child comparisons removed. Drunk-consent beat fixed in the restructure: Jonah sleeps, eats and works a shift before Sable initiates the following evening.*
 - [x] ~~**C-2 Lina's line**~~ *(obsolete: Lina removed)* "since I was old enough to charge for it" (Ch 2). Reword it.
 
 ## P1: Continuity

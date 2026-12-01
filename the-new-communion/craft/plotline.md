@@ -51,7 +51,7 @@ A win is never clean. Someone pays: the hero, someone he loves, or someone innoc
 
 ## Part 2: Where the book stands
 
-About 49,500 words now. **Target length: about 100,000.** Our structure *already* lines up:
+Seventeen chapters lead to the midpoint. Chapters 18–19 open the second half. **Target length: about 100,000.** Our structure *already* lines up:
 
 | Mark | Where it falls | What happens | Check |
 |---|---|---|---|
@@ -84,33 +84,33 @@ The phases are staggered: Mary resolves first, then Sable, then Jess. That gives
 
 ---
 
-## Part 3: The plotline from here (draft, Ch 18–33)
+## Part 3: The plotline from here (draft, Ch 18–33; 18–19 drafted)
 
 ### Quarter 3: Attack (Ch 18–25, about 50–75%)
 Jonah stops reacting. Every chapter is a "yes, but" or a "no, and."
 
 | Ch | Title (working) | What happens | Try-fail | Reward |
 |---|---|---|---|---|
-| 18 | **The Open Gate** | The heist money rents a narrow house on Lantern Street. Everyone picks a room; Mary's has a lock, and the lease is in **her** name. Osric arrives with Clause and demands the ledger for his press. Jess, by note: it's *hers*, the price agreed. A three-way fight. Jonah decides the ledger stays hidden until Tamber is done, and backs **Mary's** plan in front of everyone. | Yes, but Osric storms out | Team, Seen (Mary) |
-| 19 | **The Lock** | Mary's payoff. A night in the room with her own key. Shared control: neither leads. *"I want to be the one you think about."* The book's biggest emotional reward. | — | Heat, Seen |
-| 20 | **Lawful Insomnia** | **Second pinch.** Thorne raids Osric's press (Pell's list, plus the abandoned tools, lead to "Harrow men"). Osric goes to the Greystone with Clause in his pocket. Arno is questioned at the warehouse and lies for Jonah, then takes Thorne's card. | No, and | Justice denied |
-| 21 | **Forty Years** | To take Sable north as Hargrieve's ironwright, Jonah has to register her on a **forty-year employment contract**. He signs his name to the thing he swore never to do. Sable makes him: *"It's paper. You said so."* | Yes, but | Anti-reward |
+| 18 | **The Open Gate** | Drafted. Mary signs the Lantern Street lease with her share. Sable and Jess agree to withhold the originals until Thursday evening. With Mary checking, Jess copies the car-nine leaf into a loose sheet that Annet conceals in her laundry book. Osric objects to the delay. | Yes, but another train can run | Team, trust |
+| 19 | **The Lock** | Drafted. Cards in Mary’s room. She and Jonah choose privacy, honest notice about other partners, and supper at the ferry. Mary extends that promise to Sable; Jonah keeps the appointment. | An ordinary promise kept | Heat, home |
+| 20 | **Lawful Insomnia** | Thorne shows the abandoned hooked rod to the man who took minutes at the inspection. The record of Wren explaining the Harrow door gives him a name. The Registry records Wren arriving from Aldworth; its guard saw him leave with Fell. The raid nets Osric. A northern station delays wages after the theft. Osric sets the worker’s account alongside the totals before the raid. Thorne questions Arno, who lies for his friend and keeps the reward card. | No, and | Pursuit |
+| 21 | **Forty Years** | Registration requires the forty-year employment paper. Sable negotiates how to travel; she keeps Ysolde’s bill on her person. Jonah signs knowing the record puts his real name at both the Exchange and Tamber. | Yes, but | Complicity |
 | 22 | **Tamber** | The colliery town. Hargrieve is delighted with him. Jonah fixes the winding gear (competence). Beast-kin work the deep seams. "Edmund's man," the manager **Corvane**, runs the house. | Yes, but | Competence |
-| 23 | **Ysolde** | Sable finds her mother: old, tortoiseshell, running Corvane's household, with another daughter born here. **She doesn't want to be rescued.** The engine fails on purpose. That night, the reframed **Scorpion**: Sable reclaiming her mother's lesson on her own terms. | No, and | Reveal, Heat |
-| 24 | **Ownership** | Corvane demands Jonah discipline "his" Felinara publicly. Jonah refuses, and the cover cracks. Hargrieve walks in, and the kind clock-man learns what his house is built on. Does he choose to see? | Yes, but | Seen, Justice |
-| 25 | **The Thursday Car** | **Second plot point.** A telegram from Jess: Thorne has taken **Mary** (Pell's tip) and seized the ledger from the boathouse. He's bargaining with Ashburn, and Mary hangs Friday. Everything falls. | No, and | Anti-reward |
+| 23 | **Ysolde** | Sable finds her mother and younger sister. Ysolde has made a life caring for the children on the night shift. She will arrange her own travel once the children have somewhere staffed to go. She declines the Thursday car. Give mother and daughter time alone, including a recollection on which they disagree. Any private intimacy later is Sable’s to initiate, independent of what Corvane demands. | No, and | Reunion |
+| 24 | **Ownership** | Corvane orders Jonah to discipline Sable before the shift. Sable steps among the workers and asks who will witness her complaint in their own names. She decides when her name and her mother’s can be spoken. Jonah backs her testimony on the record; Hargrieve withdraws the job and access to the works. Ysolde refuses to let her daughter volunteer the younger girl as a witness. | Yes, but | Solidarity at a cost |
+| 25 | **The Thursday Car** | Pell previously gave up Mary’s name and old rooms. Arno, having seen her go to the boathouse for the agreed Thursday handover, sells the current location to clear his debt. Thorne takes her with the originals before Jess can receive them. Jess wires Tamber. Mary faces the gallows on Friday. | No, and | Capture |
 
 ### Quarter 4: Resolution (Ch 26–33, about 75–100%)
 
 | Ch | Title (working) | What happens |
 |---|---|---|
-| 26 | **South** | Hargrieve gives them the Thursday car. The coal car that brought people north carries them south: Jonah, Sable, Ysolde, and the beast-kin who choose to come. The trade's own machinery, reversed. |
-| 27 | **Furnace** | Arno's reckoning: *he* sold Mary's hiding place to Thorne for the twenty silvers, to clear his debt. He confesses. Jonah's choice: forgive him, or not. Arno, a former sergeant, knows the Greystone night guard. |
-| 28 | **Jess** | Jess's choice. She made a second copy of the ledger in a lavatory, of course. She gives it to Osric's press, ruining her father to save Mary and to make the ledger *mean* something. She tells Ashburn to his face. |
-| 29 | **The Greystone** | Getting Mary and Osric out, with Arno, Ferris's uniforms, Sable on the walls, and Hetty and Fenn on the inside. Thorne in person. Thorne loses what he owns: his ring, his command, his claim on Jess. |
-| 30 | **Thursday** | Osric's pamphlet reaches the Assembly: *THE FOURTH ARTICLE, AND WHAT IS DONE TO IT*, with the ledger as the appendix. Ashburn falls. The Khett retaliate. |
-| 31 | **The Gate** | **Climax.** Khaddar's men come for the Open Gate house and the beast-kin sheltering there. Jonah's defining choice: he opens the gate and keeps it open, at real cost. It's Tam Rook's gate, unbarred at last. The crew fights as one: Mary plans, Sable is on the roofs, Jess holds the street, Osric is in the doorway reading Article IV at men with knives. |
-| 32 | **Sovereign** | The aftermath. Who paid. Mary's lease, Sable and Ysolde, Jess free of Hargrieve, Arno forgiven or not. The household is real. |
+| 26 | **South** | Sable negotiates places for the workers who choose to travel. Hargrieve releases a car despite having dismissed Jonah. Ysolde stays with her younger daughter pending arrangements she controls. Sable and her mother agree how to exchange letters without the house opening them. |
+| 27 | **Furnace** | Arno confesses what he sold. Jonah can decide whether to work with him. Mary owns the decision about personal forgiveness. Arno supplies his knowledge of the Greystone guard and risks being identified in the escape. |
+| 28 | **Jess** | Annet produces the car-nine sheet she kept from Chapter Eighteen. Its figures show what and when; they cannot by themselves prove who the freight was. Jess chooses to sign a public account of her father’s books and gives the sheet to the press. Annet chooses to put her own name down as witness to the copying. Their combined evidence puts the original records beyond a private family settlement. |
+| 29 | **The Greystone** | The crew frees Mary and Osric. Fenn can identify the Harrow crew. When Thorne questions him he publicly owns his part in lifting the wheel and loses his position. Hetty gets him out with the others. Arno helps Mary reach safety and accepts her refusal of personal contact afterward. |
+| 30 | **Thursday’s Freight** | Osric prints the car-nine figures with Jess’s signed account. Freight workers corroborate the Thursday run from their own records. Their testimony supplies what the copied page could never establish. The Assembly acts; Ashburn falls and the Khett retaliate. |
+| 31 | **The Gate** | The Khett arrive while the Open Gate shelters workers. Opening the yard exposes the people already inside. Mary asks those sheltering how to move the children upstairs; one adult chooses to stay at the door with her. Only after the people at risk have a say does Jonah lift the bar. The household loses its safe address. Sable takes the roofs, Jess holds the street, Osric reads Article IV in the doorway. |
+| 32 | **Sovereign** | The household reckons with its exposed address. Mary controls the lease and whether to receive Arno. A letter arrives in Ysolde’s own time and on her terms. Jess has openly chosen who gets to share in her life. |
 | 33 | **Registry** | Epilogue and series hook. Osric traces the vine mark beyond the Registry clerk, into the Parliament itself. *"Every soul… sovereign."* It's dawn. |
 
 ### Thread closure check (MICE, in reverse order)
@@ -127,11 +127,11 @@ Jonah stops reacting. Every chapter is a "yes, but" or a "no, and."
 ## Decisions locked (Dec 2026)
 - **Arno: betrays, then redeems.** He sells Mary's hiding place to Thorne for the 20s reward to clear his debt to Fat Dossie (Ch 25 off-page; confessed Ch 27), then uses his sergeant's knowledge of the Greystone night guard to help break her out (Ch 29). His forgiveness is not automatic; Mary's is the hardest.
 - **Series: book one with a closed ending and a hook.** Ch 30–32 close every thread of this book; Ch 33 opens the Parliament / vine-mark thread for book two.
-- **Ysolde won't be rescued.** She has built a life at Tamber and has a second daughter there. She refuses Sable in Ch 23 and comes south only at the end, by her own choice (Ch 26 or later). Sable has to see her mother as a person.
+- **Ysolde won't be rescued.** She has built a life at Tamber and has a second daughter there. She refuses Sable in Ch 23 and stays at Tamber when the Thursday car goes south. Their correspondence belongs to Ysolde as much as Sable. Sable has to see her mother as a person.
 
 ## Additions after the Truk study (Dec 2026)
 - **New character: Annet Vey.** Jess's lady's maid, about 26, daughter of Jess's old nurse, raised alongside her; Jess pays her wages out of the gown money. On her nights off she's wild and nobody's servant.
   - **Ch 7:** she teases Jonah at the Rope Street baths, giving a false name ("Nettie"), and leaves him wanting. It's the slow-burn build before Ch 8.
   - **Ch 15:** at the Exchange she's holding Jess's cloak. Jonah recognises her and she winks.
   - **Act IV:** she knows things about Jonah's body Jess doesn't, and things about Jess's family Jonah needs. A fourth woman, or Jess's dangerous confidante, to be decided.
-- **Full-team setpieces:** Ch 24 (Tamber's house: Corvane demands a public "discipline"; refusing fails; Sable negotiates a third way she chooses herself, a heat scene that pays a price), Ch 29 (the Greystone), Ch 31 (the gate).
+- **Full-team setpieces:** Ch 24 (Sable makes Corvane’s demand a witnessed complaint; the cover and Jonah’s job are lost), Ch 29 (the Greystone), Ch 31 (the gate).

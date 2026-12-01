@@ -46,31 +46,31 @@ He didn’t answer. The arm across his face was doing important work — blockin
 
 “Shut up. Please. Just — for ten minutes. Shut up.”
 
-Silence. Merciful, beautiful silence. The slaughterhouse exhaled through the window. A cart rattled past on the street below. The moonlight inched across the floor as the world turned without his permission.
+He woke to the sound of a barrow going over the broken drain in the yard. Sunlight filled the room. Somebody had put the basin by his head. It had been used.
 
-Then he heard her move.
+Sable had gone out. He washed the basin, got through a bowl of barley at Rosso’s and went down to the quay to see about a shift. Goss gave him the afternoon unloading tiles. He carried them until his hands stopped shaking and for a good while after that.
 
-Not the usual shifting — the small adjustments she made in her corner, the tail-repositioning, the ear-twitching. This was different. Deliberate. The soft pad of bare feet on floorboards, moving toward him. He felt her weight settle onto the edge of the mattress. Close. The straw compressed under her. He could feel the warmth of her — not touching, but near enough that the heat bridged the gap.
+When he got home that evening there was bread on the step and Sable was sitting on the mattress with the blanket drawn up to her waist. The bread was his. She’d already eaten her end.
 
-He moved his arm from his face.
+He washed and sat beside her.
 
-She was sitting beside him, cross-legged, looking down at him with an expression he hadn’t seen before. None of the hostility or the sarcasm or the defensive bristle of a creature that had spent its life being grabbed and caged and used. Something softer. Cautious, but softer — like a hand reaching toward a flame, testing the distance.
+She took a flake of red tile out of his hair. He felt her hand stop there.
 
 “You look terrible,” she said quietly.
 
 “Thanks.”
 
-“No — I mean —” Her ears folded back. Not flat — half-mast. The uncertain position. “You look *hurt*. Like something’s broken inside you and you’re hoping the alcohol will float the pieces back together.” She bit her lip. Her canines pressed into the flesh — sharper than human, leaving small indentations. “I know what that looks like. I’ve seen it in the mirror.”
+“I wanted you last night,” she said. “You fell asleep with one boot on. It was quite a performance.”
 
 “Sable —”
 
-“Let me —” She stopped. Started again. Her tail was doing something he’d never seen — curling and uncurling in a slow, rhythmic pattern, like a heartbeat made visible. “Let me help.”
+“I’d like to try again.”
 
 “You don’t have to help. That’s not your job. That’s not why I —”
 
-“I know why you freed me. You’ve told me. Repeatedly. *Ad nauseam.* You’re a good man with a savior complex and a guilty conscience and you freed me because slavery is wrong and you believe in sovereignty and it was the right thing to do. I *know*.” Her eyes held his. The slit pupils were wide in the dark — nearly round, the irises glowing faintly, the way cat eyes glow when the light catches the tapetum behind the retina. “But I’m not doing this because you bought me. I’m doing this because —”
+“You can forget what you paid for me for five minutes, can’t you? I can.” Her hand came away from his hair.
 
-She stopped again. Her cheeks flushed — he could see it even in the moonlight, a darkening across her cheekbones, spreading to the tabby markings on her nose.
+“I came home early,” she said. “Because.”
 
 “Because what?”
 
@@ -78,37 +78,29 @@ She stopped again. Her cheeks flushed — he could see it even in the moonlight,
 
 The word landed in the room like a dropped glass.
 
-Jonah blinked. The spinning ceiling paused. “You’re —”
+“First I’ve heard of it,” he said.
 
 “In heat. Yes. It happens. Felinara biology. Every three months, give or take, depending on stress and — and proximity to —” She looked away. Her ears flattened fully. Her tail was lashing now — short, agitated strokes. “To males. Proximity to males accelerates the cycle. And I’ve been sleeping six feet from you for two *weeks* and you come home every night smelling like sweat and iron and — and *yourself*, whatever that is, and my body has been —” She pressed her palms against her thighs, hard, like she was trying to hold herself still. “It’s been difficult.”
 
 “Sable, I can’t — you don’t owe me —”
 
-“I don’t *owe* you anything. I’ve been very clear about that. This isn’t payment. This isn’t gratitude. This isn’t a cage-girl doing what she’s been trained to do.” She turned back to face him, and the look in her eyes was fierce — the same ferocity he’d seen through the bars of the cage in the Underbelly, except now it was pointed at him, and underneath the ferocity was something raw and trembling and *hungry*. “I’ve wanted you to touch me since the evening at the pump. When you came back from the docks and took your shirt off to wash and I watched you through the window and I — I *wanted* — and I hated myself for wanting because wanting is what gets you put in a cage, wanting is how they *control* you, they breed Felinara to want, to need, to go into heat and become compliant and — and I’m not *compliant*, Jonah, I’m not, I’ll bite your fucking hand off if you try to *own* me, but I —”
+“I watched you at the yard pump. Remember? You poured the rest of the bucket down your trousers when you saw me. I had to put my face in the blanket so you wouldn’t hear me laughing.”
 
-Her voice broke. Not tears. Something more structural. A load-bearing wall giving way.
+“I wondered what happened to you.”
 
-“I want you to use me,” she whispered. “Roughly. Not careful. You came back from that forest smelling of her and of *holding back* — all that holding back, I can smell it on your hands, it’s been coming off you for days —” Her nostrils flared. Her pupils blew wide. “I want that. I’ve never had it. I’ve been *touched* — the traders, the handlers, they touch you when they — to check your teeth, your —” She shuddered. A full-body tremor. “But nobody’s ever — I’ve never been with anyone the way I *want* to be with someone. It’s always been hands on me that I didn’t choose.”
+“I wanted you to look up again.” She put the chip of tile on the windowsill. “I want you rough with me, Jonah. I’ve had plenty of hands laid on me. I want to pick the man attached to them this time.”
 
 She looked at him. Her eyes were wet and blazing.
 
-“I’m choosing you. Right now. While I can still think clearly enough to choose, because in about two hours the heat gets worse and I won’t be *choosing* anything, I’ll just be *needing*, and I’d rather the first time be a choice.”
+“If you want to wait, say so. I can manage my own three days. I’ve done it before.”
 
-Jonah sat up. Slowly. The room was still going round and he said so. He said he was drunk, and that she should go back to her corner, and that if she still wanted this in the morning she could tell him then.
+“I’d have missed this if you’d asked me last night.”
 
-Sable looked at him for a long moment. Then she got up and went to the basin and came back with the water jug, and held it out.
+“I did miss it,” she said. “You owe me a clean pillowcase.”
 
-“Drink it,” she said. “All of it.”
+He turned his hand palm up on the blanket. She slid hers into it.
 
-He drank it. She took the jug down to the yard pump — he heard her bare feet on the stairs, down and up — and made him drink that too, and then she pushed his head down over the basin and poured the last of it over the back of his neck, cold enough to make him swear. She sat on her heels and watched him drip.
-
-“I’m not waiting for morning,” she said. “Morning’s worse. But I’m not having you like that either. I want you *here*.”
-
-He was here. Seven hours of gin didn’t wash out with a jug of pump water, but the room had stopped turning, and he could see her clearly, and he knew what she was asking and what it had cost her to ask it twice.
-
-He looked at her. Really looked.
-
-She was trembling. Not from cold — the night was warm, the room was stuffy — but from the inside out, like something was vibrating beneath her skin at a frequency he couldn’t hear. Her copper-auburn hair was mussed, sticking up in choppy tufts around her ears, which were rotating in small circles — forward, back, sideways — processing input from every direction. The rough-spun shift she wore — still the same one, threadbare now, washed in the pump water so many times it had gone translucent at the seams — clung to her small frame in the humidity. He could see the shape of her underneath. The slight curve of small breasts, the narrow waist, the jut of hipbones that were too prominent, the long line of her thighs. Her tail was wrapped around her own wrist, tight, self-restraining, the dark tip twitching.
+Her tail had curled round her wrist. He’d never seen her do that. She unwound it with her free hand.
 
 She smelled different. He couldn’t have articulated it if asked — his human nose wasn’t built for the subtleties — but there was something new in the air around her, something warm and musky and sweet that hadn’t been there before, like honey left in the sun, like ripe fruit, like *want* made chemical.
 
@@ -244,7 +236,7 @@ Sable nestled against his chest. Her ear pressed flat over his heart, listening 
 
 He kissed the top of her head, between the ears. She purred harder. Her claws — retracted, this time — kneaded absently against his chest, pressing and releasing, pressing and releasing, an ancient feline reflex that meant comfort, that meant safety, that meant *home*.
 
-He stared at the dark ceiling and felt her heartbeat against his ribs, and the ceiling didn’t spin, and the alcohol had burned off, and the shame was still there but it had moved over to make room for something else. Something with claws and a purr and a smart mouth and a tail wrapped around his thigh like she was afraid he’d leave in the night.
+Sable put her cold nose against his ribs. He made a noise and felt her smile.
 
 He wasn’t going anywhere. Not tonight. Not for three days, apparently.
 

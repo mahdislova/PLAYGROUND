@@ -116,8 +116,8 @@ Canon as it stands in the October 2026 draft. Entries marked **⚠** conflict wi
 - Day 4: (originally met Brander; now first met in Ch 7, at the Kettle).
 - About 3 nights later: the ball. That same night: buys Sable (Ch 4–5).
 - About a week in: the storm job and the tent (Ch 8).
-- Next morning: the walk back; Mary sets noon at the Kettle; Jess's note; Tanner's Cross; Peter freed; Mary waits, then asks Sable through the door (Ch 9). That evening: the Kettle briefing and the alley (Ch 10).
-- 3 days later: Sable's heat, Day 1 (Ch 11). Next afternoon: Day 2.
+- Next morning: the walk back; Mary sets noon at the Kettle; Jess's note; Tanner's Cross; Peter freed; Mary waits until 1:30 and reaches Sable just before two (Ch 9). That evening: the Kettle briefing and the alley (Ch 10).
+- Three days later Jonah comes home drunk and sleeps. The following day he eats, works a tile shift, and returns sober that evening. Sable tells him about the heat then (Ch 11).
 - About 4 days after the heat breaks: posters go up; Jess visits Bent Street; the boathouse that night (Ch 12–13). Next day: the cooperage meeting (Ch 13).
 
 ## The Meridian job
@@ -133,7 +133,7 @@ Canon as it stands in the October 2026 draft. Entries marked **⚠** conflict wi
 - Exit: north through the sewer to the old Corvis culvert, then the river outfall and Brander's barge. On the way they hid in a side channel from a Khett party moving a captive Felinara.
 - **The ledger:** 14 months of payments to "K." matching the station shortfalls. The freight columns show "livestock" in the coal cars to **Tamber**, e.g. car fourteen with 22 head. Ashburn ships beast-kin north with the Authority's coal; Hargrieve's Tamber operation buys them ("Edmund's man"; it's unclear whether Hargrieve himself knows). Thursday's car goes north with the coal.
 - **Brander** refused the paper ("three things I don't touch, and the eastern gentlemen are two of them"; he never says the word *Khett*; the third is unexplained). He took his share at the boathouse.
-- **Shares were reduced to match the partial haul; exact figures are still to be settled.** Originally: Jonah 4,000s; Sable 1,000s plus desk finds; Mary raised (amount unstated); Brander's share unstated. The ledger goes to Jess.
+- **Shares were reduced to match the partial haul; exact figures are still to be settled.** Originally: Jonah 4,000s; Sable 1,000s plus desk finds; Mary raised (amount unstated); Brander's share unstated. Jess was promised the ledger. See the Thursday handover agreement below.
 
 ## Restructure (Dec 2026)
 - New **Ch 7 "Bent Street"** covers about days 9–14. The storm job is about day 14, so "two weeks" in the tent.
@@ -155,3 +155,9 @@ Lina, Della, Bruno and the Burnt Rose are gone from the book. Ch 2 is now "The P
 - **Ch 7:** gives the false name "Nettie." Asks "Can I?", sits in Jonah's lap in the hot pool and strokes him under the water, stops before he finishes: "That was mine. What *I* wanted. Not what you wanted." Kisses him once and leaves. Arno: "You look like a man who lost." Sable smells the orange-flower oil.
 - **Ch 8:** Jonah slept two hours; Rope Street followed him into the storm job.
 - **Ch 15:** waiting by the Ashburn carriage at the Exchange; settles Jess's wrap; winks at Jonah. Jess: "Annet, we won't need you till four." Annet knows Jonah's face, and that he's no ordinary guest of her mistress.
+
+## Lantern Street (Ch 18–19)
+
+- The day of the ledger discovery, Mary rents 12 Lantern Street in her own name from Mrs Bell with her share and Ferris’s reference. Sable chooses the room by the roof and carves THE OPEN GATE on the yard jamb. Mary’s bedroom locks from within. Cyril is Mrs Bell’s brother.
+- Sable keeps Ysolde’s bill. The original books and remaining evidence return to the boathouse until Mary’s promised handover to Jess on Thursday evening. Jess copies one car-nine leaf, both sides, with Mary checking. Annet keeps the sheet in her laundry book. It establishes the payments and dates; identifying people shipped as freight still requires testimony. Osric knows the figures and objects to delaying publication.
+- Sable asks Mary to let her choose when they next face a captive. Jess learns Annet knows about her wages; Annet learned from Ferris. Mary and Jonah agree on discretion and sending word when a date must change. She speaks to Sable herself. On the evening after their first night in the house Jonah keeps his appointment with Mary at the old ferry.

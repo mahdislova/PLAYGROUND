@@ -24,6 +24,16 @@ She stared at him.
 
 "We do," she said. "Every spring. Old Toller. He's been doing it since I was a girl." She turned and looked out of the window. "I really didn't think you'd know."
 
+He caught her looking at his left hand. He'd been making little hinges of his finger joints while he worked it out.
+
+"Do I always do that?"
+
+"With your hands? Yes. You've just got old Toller down to one visit in every two years with your left hand. What's the right one for?"
+
+"That's Toller. He's putting in for a rise."
+
+She laughed, and for the next two streets she made him tell her how Toller's interview with her father went. When the cab stopped he was halfway through being offered Toller’s old job and she was wiping her eyes inside her glove.
+
 * * *
 
 The Meridian Exchange was bigger in daylight than on Brander's map, and uglier. Somebody had been told to build a temple to rail and had done their best with the money. There were columns along the front that didn't hold anything up, and over the doors a big iron relief of a locomotive with wings, which Jonah looked at for a while because he wanted to know who'd cast it. He found the maker's mark eventually, half hidden by pigeon muck. Carrow & Sons, Harwick. Second-rate. The left wing had a bubble in it the size of a thumb.
@@ -218,7 +228,7 @@ Jonah didn't trust his voice, so he just looked at her.
 
 "I know," she said. "I'm sorry. I'm not, actually. I'm not sorry at all." She picked his spectacles up off the desk and held them out to him. "Put these on. Count to a hundred before you come down. Go by the back stairs, they come out by the cloakroom." A very small pause. "You know where cloakrooms are."
 
-Then she went out, and he heard her heels go away down the corridor, quick and even.
+Then she went out, and he heard her heels go away down the corridor, quick and even. A clerk on the landing asked if she’d found the prospectus. A second voice asked who’d gone up with her. Jonah heard her answer the first man. Then a door shut.
 
 He sat in Lord Ashburn's chair with his hand still wet and the spectacles in his lap. After a while he put them on. One of the arms had bent a little when she'd put them down, and he straightened it carefully because Ferris would charge him. He got to about forty before he gave up counting.
 

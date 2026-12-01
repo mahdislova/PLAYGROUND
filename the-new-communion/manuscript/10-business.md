@@ -6,9 +6,7 @@ She wasn’t alone.
 
 Brander took up most of the booth, the same as the first time, with the ebony stick leaning beside him and a cigarillo going.
 
-The silk job — the one that had ended in the storm and the tent and the whole catastrophe — had been Brander’s. First of several, if things went well.
-
-Things had not gone well. But not because of the job.
+Brander set his stick across his knees to give Jonah room at the end.
 
 Mary didn’t look up when Jonah approached the table. She was studying a hand-drawn map spread across the surface — charcoal on brown paper, detailed, showing what looked like the interior layout of a building. Rail station, maybe. Or a warehouse. Her dark auburn hair was tied back in the usual messy knot, the bent nail glinting dull in the lamplight. She wore the man’s shirt. The corset. The cut-off trousers. Same as always. As if nothing had changed. As if there hadn’t been a tent and a storm and her mouth on his cock and her voice saying *I want to be the one you think about.*
 
@@ -100,13 +98,9 @@ He caught up. Walked beside her. She didn’t speed up, didn’t slow down, didn
 
 “That’s not what happened and you know it.”
 
-“Do I?” She turned into an alley — narrow, dark, the walls close enough to touch on both sides. She stopped walking. Turned around. And the blankness cracked.
-
-Not a lot. A hairline fracture. But enough. Underneath it, he could see what was actually there — the same thing he’d seen in the tent, except now it had been through a full day of being ignored and abandoned and confirmed in every suspicion she’d had about herself and about him.
+“Do I?” She turned into the alley behind the fishmonger and stopped there.
 
 “You went to her,” she said.
-
-Not a question. A fact. Delivered with the precision of a knife placed on a table.
 
 “Mary —”
 
@@ -122,17 +116,13 @@ Jonah didn’t have an answer ready.
 
 “DON’T.” The word bounced off the alley walls. A cat bolted from a stack of crates. Mary’s chest heaved, the oversized shirt rising and falling, and her eyes were bright — not with tears, Mary Grieve did not cry, but with something hotter than tears, something that burned rather than flowed. “Don’t you *dare* make it noble. Maybe you got some poor bastard out of the Greystone. Good. Lovely. You still *chose*. You had two places to be and you picked hers, and you didn’t send so much as a boy to tell me. I might not be a Crescent lady, but I’m not *stupid*, Jonah. Don’t insult me by pretending I am.”
 
-He didn’t say anything. There was nothing to say. She was right. He could have sent a boy. He could have gone to the Kettle first and told her and gone up the hill after. He hadn’t, because the note had said *please*, and because some part of him had wanted to be in that cab more than it had wanted to sit across a table from Mary and talk about the night before. Standing here in this alley with the truth of it hanging between them like smoke, he felt something he hadn’t felt since the foundry burned.
+Ferris’s boy had been right there on the landing. He could picture him waiting for a copper, keeping well clear of Sable’s corner.
 
-Shame.
-
-Actual shame. The kind that sits in your stomach like a stone and doesn’t move.
-
-“It was a one-time thing,” Mary said. Quieter now. The fire banking. Not extinguished — Mary’s fire never went out — but tamped down, controlled, directed inward where it would burn slow and steady and do damage only to her. “The tent. You and me. It was a one-time thing. I got cold, you were there, it happened. Operational necessity.” She straightened her shoulders. Lifted her chin. “It won’t happen again.”
+“It was a one-time thing,” Mary said. She had a nail mark in the heel of her hand. She rubbed it on her trousers. “Operational necessity. Won’t happen again.”
 
 “Mary —”
 
-“It *won’t happen again*.” Each word placed like a brick. He could watch the wall going back up. “We work together. Brander has a job. It’s a big job and the payout is real and I’m not going to let whatever *this* was —” She gestured between them, a sharp, dismissive flick of the wrist. ” — compromise a four-thousand-mark score. So. We’re professionals. We’re partners. And what happened in the tent stays in the tent. Dead and buried.”
+“We work together. Brander’s money is real and I want my share of it. You can have my answer about the rest now, if it’s convenient to you. What happened in the tent stays there.”
 
 “And if I don’t want it dead and buried?”
 
@@ -141,10 +131,6 @@ Actual shame. The kind that sits in your stomach like a stone and doesn’t move
 She turned. Walked out of the alley. *Tak-tak-tak-tak.* That rhythm. Those boots. That narrow frame disappearing into the gaslit dusk of the Lowers, shoulders squared, chin up, walking the way she always walked — like she had somewhere to be and you were not invited.
 
 Jonah stood in the alley. The cat crept back onto the crates. The gaslights hissed. Somewhere above, a rail-coach rattled past on its iron trestle, trailing white steam into the purple sky.
-
-*Then you should have come to me this morning.*
-
-She was right. She was always right. He hated that about her. He hated it more right now because the rightness of it was sitting on his chest like an anvil, and the worst part was that even now, even standing in this alley with her words still ringing off the bricks, a part of his brain was already wondering when he’d see Jessamine again.
 
 He walked home the long way, past the fish market, where they were sluicing down the slabs for the night.
 
@@ -155,8 +141,6 @@ Sable was awake when he got back. Cross-legged by the door. Eating an apple — 
 “Six minutes.”
 
 “I counted. I count everything.” Her ears rotated forward. The curious position, not the hostile one. “She smelled like salt. The kind that comes from eyes, not the sea.”
-
-Something in Jonah’s chest cracked. Not broke — cracked. The way a load-bearing wall cracks when you put too much weight on one side. Still standing. But compromised.
 
 “Go to sleep, Sable.”
 
@@ -171,7 +155,5 @@ He put the pillow over his face. It smelled like straw and tallow and the fainte
 Sable chewed her apple, loudly.
 
 “You’re terrible at this,” she said. “All of it. Women. Choices. Being a person. Just comprehensively, impressively terrible.”
-
-He didn’t argue. There was nothing to argue with. The truth doesn’t care if you agree with it. It just sits there, crunching an apple, staring at you, waiting for you to catch up.
 
 Sable finished the apple and threw the core out of the window into the slaughterhouse yard, and something down there ate it.

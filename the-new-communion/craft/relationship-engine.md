@@ -19,8 +19,8 @@ Then the engine repeats one level deeper. The most important part: **he has to f
 
 | | Wound | Her misread of him | Seen so far | The next act of seeing (to write) | Her tell |
 |---|---|---|---|---|---|
-| **Mary** | Unseen. Useful but never *wanted* ("like I'm furniture") | He'll take what she gives and go elsewhere (and in Ch 9 he did) | Ch 13 apology, owned plainly | He chooses *her* plan over his own instinct in front of the crew. Then he gives her the room with the lock, with **her name** on the lease and not his | Counts things; goes red to the ears; "shut up" when she has no answer |
-| **Sable** | Owned. Bred to want, handled without choosing | Every man is working toward owning her | Freed her; the unlatched door (Ch 7); sobered up before the heat (Ch 11) | At Tamber he has to *play* her owner. He refuses one public act of ownership even though it risks the cover | Ears and tail; purring she can't control; eats when frightened |
+| **Mary** | Unseen. Useful but never *wanted* ("like I'm furniture") | He'll take what she gives and go elsewhere (and in Ch 9 he did) | Ch 13 apology; Ch 18 backs her evidence compromise; Ch 19 keeps their date | Ask what she wants to risk at the yard gate before lifting the bar | Counts things; goes red to the ears; "shut up" when she has no answer |
+| **Sable** | Owned. Bred to want, handled without choosing | Every man is working toward owning her | Freed her; the unlatched door (Ch 7); slept, worked a shift, and returned sober before the heat encounter (Ch 11) | At Tamber he has to *play* her owner. Sable calls for witnesses; he signs her account and loses his position | Ears and tail; purring she can't control; eats when frightened |
 | **Jess** | Priced. "For sale since I was eighteen" | Everyone wants her father, or her marriage value | Held the lamp and looked at the floor (Ch 6); let her lead in the office (Ch 15) | When the ledger could save or destroy her family, he gives *her* the choice and doesn't make it for her | Her neck flushes; she smooths a glove; the silence trick |
 
 **Rule:** the act of seeing has to **cost** Jonah something: money, the cover, his pride, or a plan he wanted. If it's free, it's just flattery.
@@ -42,9 +42,9 @@ It's a mirror of Hargrieve's "private household," which *buys* people. Nobody in
 | *Around them* | Ferris (disguise), Hetty (inside the Exchange), Brander (money and boats, never Khett), Fenn (a guard who owes Sable) | | |
 
 **Team rules** (from *Prestige*, adapted):
-- **The women matter to each other, not just to Jonah.** Each pair gets at least one scene *without him*. *(Done: Mary and Sable at the boathouse; Mary and Jess at Ferris's. To come: Sable and Jess.)*
+- **The women matter to each other, not just to Jonah.** Each pair gets at least one scene *without him*. *(Done: Mary and Sable at the boathouse; Mary and Jess at Ferris's. Sable and Jess negotiate directly over the originals in Ch 18.)*
 - **Plans get built out loud, as a crew.** Everyone contributes the thing only she can do (Ch 13 is the model).
-- **Jonah is the centre, not the boss.** Mary plans; he decides when it's a matter of conscience.
+- **Jonah is the centre, not the boss.** Mary plans. When a decision puts somebody else at risk, that person has a say.
 - **Rivalry, not cattiness.** They compete over being *useful* and over being *seen*, never by tearing each other down to him.
 
 ---
@@ -80,18 +80,18 @@ Not every chapter needs one, and quiet chapters earn the big ones. But a reader 
 | 15 | Competence + heat + seen (Jess leads) + reveal (the Khett lock) | ●●● |
 | 16 | Competence + win (the heist) | ●●● |
 | 17 | Reveal (Ysolde) + team (Mary and Sable) | ●●● |
-
-**The gap:** Ch 9 and 10 are a deliberate low, which is fine. But since Ch 11 there has been **no heat that fully lands**: Ch 15 is Jess's alone, with Jonah left unfinished. **Act IV needs to pay that off early.**
+| 18 | Home, evidence bargain, first shared supper | ●●● |
+| 19 | Mary and Jonah choose each other; the ferry appointment kept | ●●● |
 
 ### Planned rewards for Act IV (Tamber)
 
 | Beat | Payoff | Notes |
 |---|---|---|
-| **The Open Gate founded** | Team + win | Heist money and a rented house. Everyone picks a room. Mary's has a lock with her name on the lease. Early in Act IV, as a breather before Tamber |
-| **Mary, the payoff** | Heat + seen | Shared control: neither leads. Comes *after* he chooses her plan in front of the crew. The book's biggest emotional reward |
+| **The Open Gate founded** | Team + win | Drafted in Ch 18. Mary rents with her own share and invites them upstairs. |
+| **Mary, the payoff** | Heat + seen | Drafted in Ch 19. She sets terms for discretion and notice; both initiate; he turns up the next evening. |
 | **Jonah refuses to "own" Sable at Tamber** | Seen + justice | It costs the cover; Sable's response is the reward |
-| **Ysolde** | Reveal + anti-reward | She may not want rescuing. The engine fails on purpose; Sable has to *see* her mother |
-| **Jess decides the ledger** | Seen + reveal | Jonah gives her the choice. What she chooses is the Act V turn |
+| **Ysolde** | Reveal + anti-reward | She stays with her younger daughter and arranges correspondence herself. |
+| **Jess decides the ledger** | Seen + reveal | Jess and Annet choose to testify publicly to the page they copied. |
 | **Thorne loses something he owns** | Justice | Readers have wanted this since the poster |
 
 ---

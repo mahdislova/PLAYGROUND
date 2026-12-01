@@ -98,7 +98,7 @@ The Khett guard looked at him. Looked at the cage. Looked back.
 
 “The Felinara?” A shrug. “Small stock. Low labor value. Twenty-two, by her teeth — old for unregistered. Caught her topside three weeks ago, living in a drain pipe, stealing fish from the market. No training, no breeding papers, no compliance conditioning. She bites.” He held up his left hand. A fresh scar ran across the meat of his palm. “Fifteen silvers.”
 
-Jonah had no silvers. He had coppers. Fifteen silvers was — he did the math — a hundred and fifty coppers. Nearly ten weeks of dock wages, assuming he didn’t eat or pay rent.
+A hundred and fifty coppers. Thirty-eight shifts on Goss’s dock, if he could live on the odd two coppers left over.
 
 “Ten,” Jonah said.
 
@@ -118,9 +118,9 @@ Jonah looked at the cage one more time. The girl looked back. Something passed b
 
 Her ears lifted a fraction of an inch. Not relaxed. *Listening.*
 
-He turned and walked back through the cistern, past the weapons stalls and the drug vendors and the oil lamps throwing shadows on sweating brick, back up the left channel through the dripping dark, out through the rusted grate into the alley behind the tannery, where the night air hit him like a slap.
+He turned and walked back through the cistern, past the weapons stalls and the drug vendors and the oil lamps throwing shadows on sweating brick, back up the left channel through the dripping dark, out through the rusted grate into the alley behind the tannery, where the night air hit him like a slap. At the first cage the grey Lupara put a hand through the bars. Jonah moved his shoulder out of reach. It was an ordinary thing to do in a crowd. Halfway up the tunnel he realised he’d done it.
 
-A hundred and fifty coppers. Ten weeks of wages. Or —
+Thirty-eight shifts. He had until the end of the week.
 
 He thought of Mary. Mary who knew people. Mary who knew *things*. Mary who could turn eleven coppers into a roof and a job in an afternoon.
 

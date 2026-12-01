@@ -8,11 +8,7 @@ They’d parted at Bent Street. She went left. He went right. At the corner she 
 
 He went to his room. Sat on the mattress. Sable was curled in the corner by the door — her spot, the one she’d claimed and defended with a hiss when he’d tried to put a pillow there — sleeping in a tight ball with her tail over her nose, ears flat, dead to the world. She’d eaten everything in the room while he was gone. Three apples, half a loaf, and a wedge of cheese he’d been saving. He was too wrecked to be annoyed.
 
-He sat there for twenty minutes. His cock was still hard. Not fully — it had dropped to that miserable half-state during the walk, the kind that sits heavy between your legs like an unfinished argument — but every time he closed his eyes he was back in the tent. Mary’s mouth. The wet heat. Her tongue, stiff and unpracticed, pressing against the underside of his shaft. The gagging — *GHHK* — and the way she’d pulled off, humiliated, furious, her voice scraped raw: *I want to be the one you think about.*
-
-And deeper than that, underneath the memory of Mary, the thing that shamed him — the image his brain kept reaching for when his cock pulsed: not Mary’s face but Jessamine’s. Navy eyes looking up at him. That full, dark-red mouth opening. That aristocratic jaw going slack. The fantasy was involuntary and persistent and he hated himself for it and it didn’t stop.
-
-There was nothing to be done about it. Not with Mary — that was a wound he couldn’t reopen without bleeding out. Not with his own hand — he’d tried on the walk, stepped behind a tree while Mary was ahead, managed three strokes before the angle and the discomfort and the sheer fucking *indignity* of jerking off in a forest made him stop. So he sat there with it, which was its own kind of penance, and he was still sitting there when somebody knocked.
+He kept seeing Mary’s face in the tent. When he tried to imagine what he ought to have said to her, he got as far as her asking him about Jessamine. After that he was back where he’d started. Somebody knocked.
 
 It was Ferris's boy. The one Sable had scratched. He stood a good yard back from the door with his eyes on her corner, where she was asleep, and held out a folded paper at the full length of his arm.
 
@@ -56,7 +52,7 @@ Tanner's Cross smelled of the tanneries and of wet wool and of a great many peop
 
 Moss was a fat man with a cold, behind a table at the side of the dais, with a stack of charge sheets under his elbow. Jonah couldn't get near him. There was a constable at each end of the table and a queue of people with business, and the business was all done in mutters, and every time Jonah got close the queue closed up again.
 
-Noon came. He heard it from a church somewhere up the hill, twelve strokes, and he was standing in a queue in Tanner's Cross with nine silvers in another woman's purse.
+Noon came. He heard it from a church somewhere up the hill, twelve strokes, and he was standing in a queue in Tanner's Cross with eleven silvers in Jessamine's purse.
 
 He thought about leaving. He thought about Mary at a table at the Kettle with her back to the wall, where she could see both doors, watching the one he wasn't coming through. He stayed in the queue.
 
@@ -110,11 +106,11 @@ He took the long way back, because the short way went past the Kettle and he did
 
 Sable was awake when he got in, sitting cross-legged by the door, chewing on something she'd scavenged — bread, it looked like — her eyes tracking him as he dropped onto the mattress.
 
-"You smell like the Crescent," she said flatly. Her ears rotated backward. Disapproval, apparently, had a specific ear position. "That flower. And a cab. And a courthouse, all those people waiting, and a fat man with a cold."
+"You smell like the Crescent," she said flatly. Her ears rotated backward. Disapproval, apparently, had a specific ear position. "That flower. And a cab. Wet wool. Cheap tobacco. Somebody’s spilled chestnuts down your coat."
 
 "Yep."
 
-"And the forest still. And her." She took another bite of bread. Chewed. She didn't blink. "The small angry one. Mary. She was here at one o'clock. Asked through the door where you were, and I told her, because I don't lie for people. Then she sat on the steps for twenty minutes. Didn't knock again. Left."
+"And the forest still. And her." She took another bite of bread. Chewed. She didn't blink. "The small angry one. Mary. She was here just before two. Asked through the door where you were, and I told her, because I don't lie for people. Then she sat on the steps for twenty minutes. Didn't knock again. Left."
 
 Something twisted in his chest. A knot pulling tighter.
 

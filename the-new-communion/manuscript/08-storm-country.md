@@ -4,19 +4,19 @@ The job was supposed to be simple. Mary’s word, not his. *Simple.*
 
 He’d slept about two hours. It wasn’t the job that kept him up. Rope Street had followed him home, and every time he closed his eyes there was steam and orange-flower oil and a small sure hand under the water, stopping.
 
-A cargo intercept on the northern rail line — a shipment of Khett silk coming down from the mountain passes, rerouted through a switching station twelve miles outside Veranesse where the security was light and the terrain was dense forest. Mary had a buyer. Jonah had the muscle. Get in, crack the cargo hold, take four bolts of silk worth six silvers each, disappear into the treeline before the next rail-coach passed.
+They lay in the bracken above the switching station. Four bolts of silk, Mary had said. The old man on the platform had brought his dog, and the dog had brought an old shoe. Every time the man threw it, Mary counted how long he had his back to the line. By the third throw Jonah was counting too.
 
-Simple.
+On the fourth the dog dropped the shoe and crawled underneath the platform.
 
 What Mary hadn’t accounted for — what nobody had accounted for, except a Felinara everybody had laughed at — was the storm.
 
-It came out of the northwest like the sky had a grudge. One hour they were crouched in the bracken beside the switching station, watching the sky for the locomotive’s smoke trail. The next, the sky was black as a bruise from horizon to horizon and the wind was shaking the trees so hard the branches sounded like bones breaking. Then the rain — not rain, not really, more like the ocean had been picked up and dropped sideways — sheets of water so dense you couldn’t see ten feet, hammering the canopy above them in a roar that swallowed every other sound.
+Jonah heard rain striking the tin roof across the tracks. A moment later it reached their side. The bracken flattened over his boots. Down below, the old man had gone in for his dog.
 
 “WE NEED TO MOVE!” Mary screamed, two feet from his ear, and he could barely hear her.
 
-They ran. The forest floor turned to mud inside of ninety seconds, sucking at their boots with every step, and the rain hit so hard it stung — like being slapped by something cold and endless and furious. Lightning split the sky — *KRRACK* — close enough that the thunder didn’t follow, it *arrived*, simultaneous, a wall of sound that shook his ribs.
+They ran uphill. Behind them a train whistled once and kept going. There went Brander’s silk.
 
-Mary had a tent. Because Mary had everything. She pulled it from her pack — a small canvas thing, military surplus, barely big enough for one person, certainly not designed for two — and they wrestled it up between three trees, driving the stakes into mud that didn’t want to hold anything, the canvas flapping and snapping like a living thing trying to escape.
+Mary had a one-man tent in her pack. He held the canvas while she drove the pegs. The first came out in her hand and she put it back a foot further up the bank.
 
 They crawled inside. Soaked. Both of them. Drenched to the fucking marrow, shaking, gasping, lying on their sides in a space roughly the size of a coffin built for a child.
 
@@ -208,7 +208,7 @@ She was tight — almost painfully so, her body clenching around him in waves of
 
 He grabbed her hips and thrust up into her and she cried out — loud, raw, the sound swallowed by the storm — and her head dropped back and her spine arched and the canvas pressed against her shoulders and outside the thunder rolled and the rain hammered and neither of them heard any of it.
 
-It was fast. It was messy. It was elbows and knees and the tent pole nearly collapsing twice and her biting his chest and him biting her neck and both of them making sounds that would have been embarrassing in any context except this one — two cold, soaked, angry, desperate people fucking in a canvas coffin in the middle of a storm because they’d waited too long and couldn’t wait anymore.
+Her elbow knocked the pole crooked. They both caught it. For a few seconds they carried on with one hand apiece holding up the roof.
 
 She came first — clenching hard around him, her whole body locking up, a strangled sound tearing out of her — *“NNH — FUCK — JONAH —”* — his name, his actual name, ripped out of her like a confession she’d been holding back under torture. He followed ten seconds later, grabbing her hips hard enough to bruise, burying himself as deep as he could, spilling into her with a groan that started in his chest and ended somewhere outside his body.
 
@@ -228,7 +228,7 @@ Her cheek was on his chest. Her fingers were tracing the burn scar on his ribs. 
 
 “Jonah. You have three women in your orbit and you’ve been in this city two weeks. You have a harem. You just haven’t admitted it yet.”
 
-She tilted her chin up. He looked down. In the dark, her green eyes caught the faintest ambient light filtering through the canvas — just enough to see the expression on her face, which was complicated. Angry and tender and scared and satisfied and already building the walls back up, brick by brick, because Mary Grieve didn’t leave her walls down for anyone, not even the man she’d just fucked in a rainstorm.
+She found the seam in his collar and worked a loose thread between her nails.
 
 “Don’t break my heart,” she said. “I’ll survive it, because I survive everything, but I’d rather not.”
 
@@ -248,11 +248,7 @@ He kissed her forehead. She let him. For about three seconds. Then she flicked h
 
 “Twenty minutes. Set a mental clock.”
 
-The storm howled. The rain hammered. The tent held, barely.
-
-Jonah stared at the canvas ceiling and felt Mary’s breathing slow against his ribs and the warmth build between them in the narrow space and he thought, for no reason he could defend, about Jessamine standing on a fitting box with pins in her hem, and he was in over his head and sinking fast and the strangest part, the part he couldn’t explain even to himself, was that he didn’t want to come up for air.
-
-The storm raged on through the night, and the tent held, and the wolves — which definitely didn’t exist — howled somewhere in the distant treeline like they were laughing at him.
+He could feel her counting under her breath against his ribs. He thought of Jessamine on the fitting box and was glad Mary couldn’t see his face.
 
 * * *
 
@@ -276,8 +272,6 @@ At what he estimated was eighteen minutes, she spoke.
 “I’ve never done it. I’ve only heard it told.”
 
 “Then we’ll both be bad at it. Teach me what you heard.”
-
-There was something in her voice — underneath the bravado, underneath the sharp edges and the profanity — something small and fierce and honest. Mary Grieve didn’t ask for help. Mary Grieve didn’t admit she didn’t know things. The fact that she was doing both, here, in the dark, naked against him in a canvas tent with a storm trying to tear the world apart outside — that meant something. He wasn’t stupid enough to waste it.
 
 “Okay,” he said. “Okay. First thing — it’s not like regular. You don’t move. I do. That’s the whole point. You kneel, you open, and you let me set the pace.”
 

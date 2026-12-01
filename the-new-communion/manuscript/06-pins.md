@@ -124,7 +124,7 @@ Jonah said he was a friend of a friend and put a silver on the table.
 
 Hetty looked at it. She asked who it was from. He said he couldn't say. She said then he could take it back to whoever it was and tell them where to put it. Peter said "Het," quietly, and looked at the silver the way a man looks at a meal through a window.
 
-In the end Hetty kept it. She didn't thank him. She told him the Exchange paid a copper and a half a night for scrubbing pans till dawn, and a silver was most of a month, and that if he was from the Crescent he could tell them she hoped they choked. Jonah said he wasn't from the Crescent. She looked at his hands and his boots and said no, she supposed not.
+In the end Hetty kept it. She didn't thank him. She told him the Exchange paid a copper and a half a night for scrubbing pans till dawn, and a silver was nearly seven nights’ work, and that if he was from the Crescent he could tell them she hoped they choked. Jonah said he wasn't from the Crescent. She looked at his hands and his boots and said no, she supposed not.
 
 He went down the ladder feeling worse than when he'd gone up it, which wasn't how he'd thought giving away money would feel.
 

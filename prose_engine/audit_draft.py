@@ -30,6 +30,10 @@ so the script can gate a pipeline.
 
 Drafts under ~800 words give noisy numbers; the report says so.
 
+A line <!-- set-piece: banter — reason --> declares a set piece (CREATIVE_PARTNER
+§3a): up to two comeback toppers and one short-volley run are covered, once per
+~3,000 words, and the declaration is printed in the report.
+
 --register retrospective scores a memory passage with the structural checks in
 register_retrospective.py (REGISTER_RETROSPECTIVE.md) instead of the baseline
 bands; the line-level hygiene still applies.
@@ -267,7 +271,21 @@ def audit(path: Path, baseline: dict) -> dict:
     chapters = textio.load(path)
     paras = [p for _, ps in chapters for p in ps]
     text = path.read_text(encoding="utf-8", errors="replace") if path.suffix.lower() != ".epub" else "\n\n".join(paras)
+    # declared set pieces (CREATIVE_PARTNER §3a): <!-- set-piece: banter — reason -->
+    set_pieces = re.findall(r"<!--\s*set-piece:\s*(.*?)\s*-->", text, re.I)
+    paras = [p for p in paras if not re.fullmatch(r"<!--.*?-->", p.strip())]
+    text = re.sub(r"<!--.*?-->", "", text, flags=re.S)
     m = compute_metrics(paras, detail=False)
+    sp_notes = []
+    if set_pieces:
+        # one banter duel earns up to 2 comeback toppers and 1 short-volley run beyond the budget
+        n_sp = len(set_pieces)
+        for key, per_piece in (("comeback_toppers_per_10k_words", 2), ("short_volley_runs_per_10k_words", 1)):
+            raw = m.get(key, 0) or 0
+            count = round(raw * m["words"] / 10000.0)
+            allowed = min(count, per_piece * n_sp)
+            m[key] = round(10000.0 * (count - allowed) / max(1, m["words"]), 2)
+            sp_notes.append(f"{key.split('_per')[0].replace('_', ' ')}: {count} in draft, {allowed} covered by the set piece")
     # section breaks (---, ***, * * *, #) for the scene-close device count
     breaks, k = [], -1
     for block in re.split(r"\n\s*\n", text):
@@ -321,6 +339,12 @@ def audit(path: Path, baseline: dict) -> dict:
         total_w += weight
     metric_score = round(total / total_w, 1) if total_w else 0.0
     flags = line_flags(text)
+    for sp in set_pieces:
+        if not re.search(r"[—–-]\s*\S+.*\S", sp):
+            flags.append(f"Set piece declared without a reason (“{sp}”): write <!-- set-piece: banter — why this scene "
+                         "earns it -->")
+    if len(set_pieces) > max(1, m["words"] // 3000):
+        flags.append(f"{len(set_pieces)} set pieces declared in {m['words']} words: the allowance is one per ~3,000 words")
     for sc in scene_senses:
         if len(sc["nonvisual_senses"]) < 2:
             got = ", ".join(f"{k}: {'/'.join(v[:3])}" for k, v in sc["nonvisual_senses"].items()) or "none"
@@ -347,6 +371,7 @@ def audit(path: Path, baseline: dict) -> dict:
             "phrase_cleanliness": cleanliness, "banned_hits": banned_hits, "metrics": rows,
             "filter_core_per_500_words": m["filter_core_per_500_words"], "flags": flags, "device_ledger": ledger,
             "scene_senses": scene_senses, "weak_paragraph_endings": weak_ends,
+            "set_pieces": set_pieces, "set_piece_notes": sp_notes,
             "short_sample": m["words"] < 800}
 
 
@@ -409,6 +434,11 @@ def print_report(r: dict) -> None:
     print(f"MATCH SCORE: {r['score']}/100  ->  {grade(r['score'])}")
     print(f"  (stylometry {r['metric_score']} × 0.75  +  phrase cleanliness {r['phrase_cleanliness']} × 0.25; "
           f"{r['banned_hits']} banned-phrase/tag hits)\n")
+    if r.get("set_pieces"):
+        print("SET PIECES DECLARED: " + " | ".join(r["set_pieces"]))
+        for n in r["set_piece_notes"]:
+            print(f"  ({n})")
+        print()
     print(f"{'metric':<58}{'draft':>9}{'band p10–p90':>18}{'score':>7}")
     for row in sorted(r["metrics"], key=lambda x: x["score"]):
         band = f"{row['p10']}–{row['p90']}"

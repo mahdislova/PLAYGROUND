@@ -68,6 +68,27 @@ Keep this running across the scenes of a chapter, and across chapters in a sessi
 | narrator explaining the subtext ("There it was.") | 0 |
 | scene ending on two short sentences | at most 1 in 3 scenes (the books: 41 of 140 chapters) |
 
+## 3a. Scene engines and set pieces
+
+From the Gyre gate case study (`04_case_study_gyre_gate.md`). Each one is an engine for a whole scene, not a line-level device. Rotate them like the ledger: one per scene at most, and don't run the same engine in consecutive chapters.
+
+| Engine | How it works |
+|---|---|
+| **Verdict ladder** | The POV judges a newcomer two or three times in one scene, and each verdict is overturned by what the newcomer does. The last revision comes from an action. |
+| **Withheld riddle** | Information has to be delivered, so give it to someone who enjoys withholding it. The POV pries it out line by line ("gone and not gone"). |
+| **Private clock** | One private stake surfaces three or four times under a light scene, rising each time, and is settled by an action or a line, never by an announced decision. |
+| **Setup ≫ fight** | For mastery, spend roughly ten times the fight's words on build-up, told through other people's reactions. The fight itself is a few verbs. |
+| **Humiliation → grace** | Test a character with a public loss. The response is the characterization; hold a silence instead of giving a speech. |
+| **Outsider's verdict** | Describe a place through someone who disapproves. A funny catalog lands on a verdict, then the judge gets complicated. |
+
+**Set pieces.** Averages describe ordinary scenes. A scene whose whole purpose is one device (a banter duel, an overload sequence) may go over that device's budget **once per ~3,000 words** if you can say why in a sentence. Mark it in the draft on its own line:
+
+```
+<!-- set-piece: banter — the gate duel turns a hostile guard into an ally -->
+```
+
+The audit then covers up to two comeback toppers and one short-volley run for that piece, prints the declaration, and flags it if no reason is given. The fan-favourite Gyre chapter breaks three averages for exactly this reason. Without the marker, that would be a template; with it, it's a choice.
+
 ## 4. The sense check (while drafting)
 
 Ask these as you go. Fix anything that fails before moving on.

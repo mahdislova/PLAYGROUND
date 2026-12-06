@@ -7,7 +7,8 @@ This engine is measured from *The Way of Shadows* and *Shadow's Edge* (Brent Wee
 | `analyze_metrics.py` | Phase 1. Measures any .txt, .md or .epub corpus and writes the baseline. |
 | `01_stylometric_baseline.json` / `.md` | Measured fingerprint, plus chapter-level p10–p90 bands that the audit scores against. |
 | `02_craft_forensics.md` | Phase 2. A 15-scene qualitative analysis covering distance, subtext, pacing, imagery and the anti-style. |
-| `03_exemplar_bank.md` | Phase 3. 21 anchored passages in four modes, with key lines and annotations. |
+| `03_exemplar_bank.md` | Phase 3. 25 anchored passages in four modes, with key lines and annotations. |
+| `04_case_study_gyre_gate.md` | Why WOS ch. 7 (Solon at the Gyre gate) is a fan favourite: ten mechanics turned into rules, the scene engines, and the set-piece rule it prompted. |
 | `extract_exemplars.py` | Resolves those anchors against your own EPUBs into `exemplars_full.local.md` (git-ignored). |
 | `STYLE_BIBLE.md` | The rulebook: behavioral constraints with numeric bands, plus the three-pass verification. |
 | `LINE_CRAFT.md` | Sentence-level tension: specificity, distance, earned modifiers, punctuation as meaning, stressed endings, friction inside lines, paragraph handoff, sensory friction. Each rule is reconciled against the measured books. |
@@ -55,6 +56,7 @@ python3 prose_engine/analyze_metrics.py manuscripts/
 | First sample chapter (robotic dialogue), before the dialogue checks existed | 98 then, 82.7 now |
 | Rewritten sample chapter after the dialogue fix and the line-craft passes | 97.6 |
 | A typical generic AI fantasy passage | 55 (17 banned-phrase hits) |
+| WOS ch. 7, the fan-favourite Gyre gate chapter | 92.1; 96.3 with its banter duel declared as a set piece |
 
 Retrospective register (`--register retrospective`):
 

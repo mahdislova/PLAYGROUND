@@ -20,7 +20,9 @@ Be honest about what it is. The engine is built from published Brent Weeks novel
    - B: subtext dialogue
    - C: atmosphere and grief
    - D: interiority and wit
+   (A6, B6, B7 and C6 come from the Gyre gate chapter: the four-sentence fight, the insult duel, humiliation answered with grace, and architecture as opinion.)
 3. **If `prose_engine/exemplars_full.local.md` exists, read the 2–4 passages in the mode(s) the scene needs.** These are the full verbatim passages, generated locally from the user's own copies. If the file is missing and the EPUBs are present, run `python3 prose_engine/extract_exemplars.py` to make it. **Never commit or publish that file, and never quote it at length in output.**
+3a. **Read `prose_engine/04_case_study_gyre_gate.md`** when a scene involves a banter duel, a first meeting, a demonstration of mastery or a character taking a public loss. It holds the scene engines (verdict ladder, withheld riddle, private clock, setup ≫ fight, humiliation → grace) and the set-piece rule.
 4. **Read `prose_engine/02_craft_forensics.md`** only when you need the reasoning behind a rule, or for an EDIT that needs justification.
 5. **If the task involves an existing manuscript, confirm the POV, the tense, the preceding events and canon** from the user's files first. Canon beats style.
 
@@ -32,6 +34,7 @@ Settle these before drafting. Don't show them unless asked.
 - **a voice card for every speaking character** (CREATIVE_PARTNER §2): talk volume (make them differ), habit when cornered, verbal fingerprint, what they'd never say
 - **the ledger choices for each scene** (CREATIVE_PARTNER §3): opening type, what carries the feeling, subtext tool, ending type and kind of wit. Each must differ from the scene before.
 - **the one rule this scene breaks on purpose, and why**
+- **the scene engine, if any** (CREATIVE_PARTNER §3a), different from the last chapter's, and whether the scene is a declared set piece (`<!-- set-piece: kind — reason -->`)
 - **for a retrospective passage** (REGISTER_RETROSPECTIVE §5): the object it rings back to, the strange true reading it lands on, 8–12 named particulars, and a one-line connective spine
 
 ## 3. Draft from the people, then edit toward the rules

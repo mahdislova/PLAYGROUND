@@ -103,6 +103,7 @@ Each rule comes from `01_stylometric_baseline` (numbers), `02_craft_forensics` (
   7. talking about logistics instead of the real subject
   8. a misunderstanding nobody corrects
   9. an anecdote that runs too long and gets cut off
+- **Banter duels** (`04_case_study_gyre_gate.md`, exemplar B6): insults can run long and crafted, little stories built from culture, so the joke also builds the world. The reply matches the form and climbs one step. A duel that makes a friend is won by a self-deprecating topper ("She was blind."). Declare a duel that goes over the topper or volley budget as a set piece (CREATIVE_PARTNER §3a).
 - **Never explain the subtext in narration.** No "There it was." and no "It wasn't a question, so she didn't answer it." The reader heard it.
 - **Power-read:** in group scenes, the POV watches the audience. Who shifts, who laughs to stay safe, who the speaker is really performing for.
 - **Register:** street slang, class markers and dialect in the grammar ("You want to keep living, you be a monster"). Profanity is part of the voice (damn 44, hell 35, gods 34, fuck 25, shit 21 per 100k words). Dropping words ("Brought bread.") is a habit for one character, not a tough-guy register for everyone.

@@ -1,6 +1,6 @@
 # 03 — Golden Exemplar Bank
 
-There are 21 passages (163–324 words each) from *The Way of Shadows* (WOS) and *Shadow's Edge* (SE), sorted into four modes.
+There are 25 passages (163–324 words each) from *The Way of Shadows* (WOS) and *Shadow's Edge* (SE), sorted into four modes.
 
 ## How this bank is stored (read first)
 
@@ -48,6 +48,11 @@ That writes `prose_engine/exemplars_full.local.md`, which is git-ignored. Every 
 **Key lines:** "Durzo emptied the quiver of twenty arrows in less than ten seconds. It was, Durzo thought, some damn fine shooting." / "Count Drake's mouth opened to bestow a blessing. Durzo couldn't take it. He was already gone."
 **Annotation:** The feat comes as an ordered kill list (the giant, then the meisters, then the officers) with hard numbers, and then the man who did it gives it a dry review in his own idiom. The scene turns on what Durzo can't bear, which is being thanked. Three short sentences carry him out of frame before the blessing lands.
 
+### A6 · WOS ch. 7 · 242 words · *Ten minutes of setup, four sentences of fight*
+**From** "“I don’t want to spar at all…" **to** "…He didn’t offer to help Lord Gyre stand."
+**Key lines:** "Before Logan could react, Solon jabbed his fingers through the boy’s visor and grabbed the nosepiece." / "He didn’t offer to help Lord Gyre stand."
+**Annotation:** The stakes are stacked by other people's reactions (hooting men, a troubled Marcus, Logan's own second thoughts) until the reader expects a long duel. Then the fight is one dirty trick in four sentences, and the courtesy Solon withholds afterward is the real blow.
+
 ---
 
 ## Mode B — Subtext-heavy dialogue and blocking
@@ -77,6 +82,16 @@ That writes `prose_engine/exemplars_full.local.md`, which is git-ignored. Every 
 **Key lines:** "“Rat didn't mutilate Doll Girl,” Durzo said. “I did.”" / "Kylar couldn't move. Couldn't breathe. Couldn't even protest."
 **Annotation:** The worst revelation in the book is set up by a snack, Durzo's garlic habit, and lands in two words after a long, rambling confession. The environment takes over the pulse (the fan "chopped into pieces"), and then a triple fragment and a self-indicting question move the horror from Durzo to Kylar's own blindness.
 
+### B6 · WOS ch. 7 · 230 words · *The insult duel that ends in friendship*
+**From** "“The duke?” the guard asked…" **to** "…he decided he liked him."
+**Key lines:** "*Not a simpleton, an ass.*" / "“She was blind,” Solon said, and when the man laughed, he decided he liked him."
+**Annotation:** Solon's verdict on the guard is revised in italics three times, and the exposition (gone and not gone) is withheld as a game. The insults are long, crafted ethnographies that build the world, and the duel is won by the shortest line, which turns the insult on himself.
+
+### B7 · WOS ch. 7 · 257 words · *Humiliation answered with grace*
+**From** "Logan removed his helmet, and he was red-faced…" **to** "…“Yes, sir!”"
+**Key lines:** "He said, “I, I deserved that." / "Logan let the pained silence sit and grow."
+**Annotation:** The scene's peak is not the win but how the loser takes it: an apology with a stammer, then a command that punishes the men with their own idea of entertainment. A held silence does what a speech would have spoiled.
+
 ---
 
 ## Mode C — Quiet atmosphere / worldbuilding / grief
@@ -105,6 +120,11 @@ That writes `prose_engine/exemplars_full.local.md`, which is git-ignored. Every 
 **From** "Looking at that treasure, part of Azoth…" **to** "…He knew who he'd kill first."
 **Key lines:** "He was so ashamed. He was so afraid. Afraid of Rat. Afraid of Durzo Blint. Always afraid." / "He knew who he'd kill first."
 **Annotation:** The passage admits the ugly impulse first (he wanted to rob his friend) so that the gift lands as grace, not sentiment. The cascade of fragments gets shorter as the fear builds, and then a six-word chapter button changes the boy from victim to killer.
+
+### C6 · WOS ch. 7 · 192 words · *Architecture as moral opinion*
+**From** "Solon Tofusin led the nag…" **to** "…The squalor there made the wealth here obscene."
+**Key lines:** "These had been made by those hoping their money could purchase culture." / "Slave money, he thought."
+**Annotation:** The street is a catalog of borrowed exotic styles, satirized by an outsider and landed on a two-word verdict. The next paragraph complicates the POV instead of flattering him: slavery doesn't appal him, only this kind does.
 
 ---
 

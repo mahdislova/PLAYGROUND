@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sixty-One Stairs</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,600;1,7..72,400&family=Archivo+Narrow:wght@500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: a quiet galley proof of a dark scene; reading first, tools second.
+   IDEA: the washer's stairwell; the scene's clock is sixty-one treads.
+   PICTURE: the staircase drawn as a strip, with the beats marked on the treads.
+   COLOUR and TYPE: white paper, wet-slate band, blood-in-the-quick red for flags; Literata + Archivo Narrow.
+   LAYOUT: band with title and stair, then numbered paragraphs in one column, notes after. */
+:root{color-scheme:light dark;
+--bg:light-dark(#ffffff,#141817);--ink:light-dark(#1b1d1c,#e6e3dd);--mute:light-dark(#5d625f,#9da39f);
+--band:light-dark(#2f3b3a,#1d2625);--bandink:#eef0ec;--rule:light-dark(#e3e5e2,#2a302e);
+--flag:light-dark(#a23b2a,#e0745f);--flagbg:light-dark(#fbefec,#2a1b18);--brass:#c09a45;--retro:light-dark(#f3f5f2,#1b2120)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.62 Literata,Georgia,serif;overflow-x:clip}
+.band{padding:clamp(28px,4vw,56px) max(5vw,16px)}
+header.band{background:var(--band);color:var(--bandink)}
+.wrap{max-width:1040px;margin:0 auto}
+h1{font-weight:600;font-size:clamp(34px,5vw,50px);line-height:1.05;margin:0 0 10px;text-wrap:balance}
+.meta{font:500 15px/1.4 "Archivo Narrow",system-ui,sans-serif;color:#c9cfca;display:flex;flex-wrap:wrap;gap:6px 18px;margin:0}
+.meta b{color:var(--brass);font-weight:600}
+.fig{position:relative;min-height:230px;margin-top:22px}
+.fig>svg{position:absolute;inset:0;width:100%;height:100%}
+.cap{font:500 14px/1.4 "Archivo Narrow",system-ui,sans-serif;color:#b9c0bb;margin:6px 0 0}
+main{max-width:760px;margin:0 auto;padding:clamp(24px,4vw,48px) max(5vw,16px) 120px}
+.how{font:500 15px/1.5 "Archivo Narrow",system-ui,sans-serif;color:var(--mute);border-bottom:1px solid var(--rule);padding-bottom:16px;margin:0 0 28px}
+.p{position:relative;padding-inline-start:52px;border-inline-start:3px solid transparent;margin:0 0 2px;border-radius:2px}
+.p p{margin:0;padding:6px 0 12px}
+.p .n{position:absolute;inset-inline-start:4px;top:6px;width:38px;height:30px;border:1px solid var(--rule);border-radius:15px;background:none;color:var(--mute);font:600 13px "Archivo Narrow",system-ui,sans-serif;cursor:pointer}
+.p .n:hover{border-color:var(--flag);color:var(--flag)}
+.p .n:focus-visible{outline:2px solid var(--flag);outline-offset:2px}
+.p.on{background:var(--flagbg);border-inline-start-color:var(--flag)}
+.p.on .n{background:var(--flag);border-color:var(--flag);color:#fff}
+.retro{background:var(--retro)}
+.reg{display:block;font:500 13px "Archivo Narrow",system-ui,sans-serif;color:var(--mute);padding:0 0 10px}
+.end{margin:32px 0 0;padding-top:20px;border-top:1px solid var(--rule)}
+h2{font-size:24px;line-height:1.15;margin:40px 0 12px;font-weight:600}
+.notes{font-size:16px}
+.notes ul{padding-inline-start:20px;margin:8px 0}
+.notes li{margin:4px 0}
+table{border-collapse:collapse;width:100%;font-size:15px;margin:10px 0}
+th,td{text-align:start;vertical-align:top;padding:8px 10px;border-bottom:1px solid var(--rule)}
+th{font:600 14px "Archivo Narrow",system-ui,sans-serif;color:var(--mute)}
+.bar{position:fixed;inset-inline:0;bottom:0;background:var(--band);color:var(--bandink);display:flex;align-items:center;gap:12px;justify-content:center;flex-wrap:wrap;padding:10px 16px calc(10px + env(safe-area-inset-bottom));font:500 15px "Archivo Narrow",system-ui,sans-serif;transform:translateY(110%);transition:transform .25s}
+.bar.show{transform:none}
+.bar button{min-height:44px;padding:0 16px;border-radius:22px;border:1px solid #6d7a78;background:none;color:inherit;font:inherit;cursor:pointer}
+.bar button.pri{background:var(--brass);border-color:var(--brass);color:#1b1d1c}
+.bar button:focus-visible{outline:2px solid #fff;outline-offset:2px}
+@media(prefers-reduced-motion:reduce){.bar{transition:none}}
+@media(max-width:600px){body{font-size:16px}.p{padding-inline-start:46px}.p .n{width:34px}table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;color:var(--mute)}.stack td:empty{display:none}}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+<header class="band">
+  <div class="wrap">
+    <h1>Sixty-One Stairs</h1>
+    <p class="meta"><span>Lower Saltreach · the morning after “Two to Wash”</span><span>POV Mara Venn</span><span>2,351 words</span><span>Audit <b>94.2</b> · memory paragraph <b>100</b> (retrospective register)</span></p>
+    <div class="fig" id="stairfig" role="img" aria-label="The four flights of Mara's stairs, 61 treads, with the scene's beats marked: Kesh's boots on the first tread, Lady Asterly pausing at the first landing, the captain's knock resting at the thirtieth tread, and the captain under the lintel at the sixty-first."><svg id="stairs"></svg></div>
+    <p class="cap">The scene's clock: Mara counts the captain up her stairs.</p>
+  </div>
+</header>
+<main>
+  <p class="how">Tap a paragraph number to flag it; flagged paragraphs turn red. Flags stay in this browser, so use <b>Copy flags</b> to paste them to me. For notes, use the artifact's comment tool on any paragraph. I can read those.</p>
+  <article id="scene">
+<div class="p" id="p1"><button class="n" data-i="1" aria-pressed="false" aria-label="Flag paragraph 1">1</button><p>Dead men were worse than children about sleeves. A child at least went soft if you sang to it. Pim Asterly had set in the night like a glued joint, and Mara had to work his arm into his grandfather's shirt a little at a time, like threading a needle with cold hands, swearing under her breath.</p></div>
+<div class="p" id="p2"><button class="n" data-i="2" aria-pressed="false" aria-label="Flag paragraph 2">2</button><p>"Nearly there," she told him. "Your mother wants you in this, and I want my fee. Help me, love."</p></div>
+<div class="p" id="p3"><button class="n" data-i="3" aria-pressed="false" aria-label="Flag paragraph 3">3</button><p>He didn't, but the arm went in. She did the buttons from the bottom up, because her mother had, and turned the collar so the old mend sat against his neck where nobody would see it.</p></div>
+<div class="p" id="p4"><button class="n" data-i="4" aria-pressed="false" aria-label="Flag paragraph 4">4</button><p>The other work lay along the wall under her second-best sheet. She'd washed him at first light, once her hands had stopped shaking enough to be any use: the wine sweat off his face, the soap scum out of his beard, the blood out of the hollow under his arm. She had closed his eyes with two coppers and then taken the coppers back, because nobody was paying for those either. The wrist she couldn't do much about. It made a shape under the sheet that she kept not looking at.</p></div>
+<div class="p" id="p5"><button class="n" data-i="5" aria-pressed="false" aria-label="Flag paragraph 5">5</button><p>She'd mopped the floor four times. It still smelled of lye, and under the lye, of him.</p></div>
+<div class="p" id="p6"><button class="n" data-i="6" aria-pressed="false" aria-label="Flag paragraph 6">6</button><p>Down in the street, the stair door opened.</p></div>
+<div class="p" id="p7"><button class="n" data-i="7" aria-pressed="false" aria-label="Flag paragraph 7">7</button><p>Mara knew her stairs. Sixty-one treads, four flights, and the seventh and the thirtieth complained. The boots that started up were young and quick and kept stopping to wait. Behind them came a sound her stairs had never made.</p></div>
+<div class="p" id="p8"><button class="n" data-i="8" aria-pressed="false" aria-label="Flag paragraph 8">8</button><p>A step. A knock. A step.</p></div>
+<div class="p" id="p9"><button class="n" data-i="9" aria-pressed="false" aria-label="Flag paragraph 9">9</button><p><em>So he does do stairs.</em></p></div>
+<div class="p retro" id="p10"><button class="n" data-i="10" aria-pressed="false" aria-label="Flag paragraph 10">10</button><p>She had washed his men for twenty years and never once heard him on her stairs. So she knew him as you know a river, by what fetches up below the weir. They came to her in ones and twos in the hard winters and by the boatload the summer of the Redwater fight, men with his anchor burned into their forearms and his coin sewn into their collars for the ferryman, bodies that stank of tar and bilge, and she had learned his temper from their knuckles and his luck from their numbers. Everyone in Lower Saltreach knew about the leg, how the chain that gave the Chain its name had taken it off below the knee the year he stole his second barge. Even so, he'd had the stump tarred and gone back to work that same week. But he hadn't climbed a stair since: not the magistrate's, not his own, not the temple's on his wedding day, so that his bride had come down to him. Somewhere around the thirtieth stair, the knock stopped to rest. Which made it a compliment, a captain on her stairs, and nobody had ever handed her anything so dangerous.</p><span class="reg">memory register</span></div>
+<div class="p" id="p11"><button class="n" data-i="11" aria-pressed="false" aria-label="Flag paragraph 11">11</button><p>The quick boots arrived first. A boy came round the door with his cap already off, fifteen or sixteen, all wrists and neck, one of the new ones. His eyes found the table, then the sheet along the wall, then the floor, and stayed on the floor.</p></div>
+<div class="p" id="p12"><button class="n" data-i="12" aria-pressed="false" aria-label="Flag paragraph 12">12</button><p>So this was the one who'd cleaned the nails. Careless, she had thought all night. A careless boy with a rag, in a hurry to be done.</p></div>
+<div class="p" id="p13"><button class="n" data-i="13" aria-pressed="false" aria-label="Flag paragraph 13">13</button><p>"Captain's coming up, mistress," he said. "He says you're not to trouble about a chair."</p></div>
+<div class="p" id="p14"><button class="n" data-i="14" aria-pressed="false" aria-label="Flag paragraph 14">14</button><p>"I've only got the one stool."</p></div>
+<div class="p" id="p15"><button class="n" data-i="15" aria-pressed="false" aria-label="Flag paragraph 15">15</button><p>"He says not to trouble about it."</p></div>
+<div class="p" id="p16"><button class="n" data-i="16" aria-pressed="false" aria-label="Flag paragraph 16">16</button><p>The knocking reached the landing and stopped. Mara heard a man draw a long breath through his nose, the breath you take before you lift something, and then Halloran Asterly ducked under her lintel and filled the room.</p></div>
+<div class="p" id="p17"><button class="n" data-i="17" aria-pressed="false" aria-label="Flag paragraph 17">17</button><p>He was bigger than she remembered, or the room was smaller with him in it. Gray at the temples, gray in the beard, a coat of good blue wool gone black across the shoulders with river damp. The ironwood foot below his left knee was capped in brass, and it had left a line of little half-moons in the wet of her floor from the door to the table.</p></div>
+<div class="p" id="p18"><button class="n" data-i="18" aria-pressed="false" aria-label="Flag paragraph 18">18</button><p>She gave him what she gave everyone: the first pass. Hands: broad, knuckles scarred white, a counting man's callus on the right forefinger. Nails: bitten to the quick, every one, and two of them bleeding. The note had said the captain thanks you. Nobody had said the captain had spent the night eating his own fingers.</p></div>
+<div class="p" id="p19"><button class="n" data-i="19" aria-pressed="false" aria-label="Flag paragraph 19">19</button><p>"Mistress Venn." His voice was quieter than the rest of him. "I won't keep you. You'll have a great deal to do today, and I've no wish to be underfoot."</p></div>
+<div class="p" id="p20"><button class="n" data-i="20" aria-pressed="false" aria-label="Flag paragraph 20">20</button><p>"You're not in my way, Captain."</p></div>
+<div class="p" id="p21"><button class="n" data-i="21" aria-pressed="false" aria-label="Flag paragraph 21">21</button><p>"That's kind." Then he saw his son. He stood over him a long while, and his face did nothing at all, and by the door the boy turned his cap round and round by the brim. "The shirt," Halloran said. "That was his grandfather's."</p></div>
+<div class="p" id="p22"><button class="n" data-i="22" aria-pressed="false" aria-label="Flag paragraph 22">22</button><p>"Your wife brought it."</p></div>
+<div class="p" id="p23"><button class="n" data-i="23" aria-pressed="false" aria-label="Flag paragraph 23">23</button><p>"Yes. She would have." He turned his head, without hurry, toward the wall. "And this?"</p></div>
+<div class="p" id="p24"><button class="n" data-i="24" aria-pressed="false" aria-label="Flag paragraph 24">24</button><p>"That's extra," Mara said.</p></div>
+<div class="p" id="p25"><button class="n" data-i="25" aria-pressed="false" aria-label="Flag paragraph 25">25</button><p>The boy by the door made a sound, not quite a laugh, and swallowed the rest of it. Halloran didn't look round at him.</p></div>
+<div class="p" id="p26"><button class="n" data-i="26" aria-pressed="false" aria-label="Flag paragraph 26">26</button><p>"Extra," he said.</p></div>
+<div class="p" id="p27"><button class="n" data-i="27" aria-pressed="false" aria-label="Flag paragraph 27">27</button><p>"Washing, laying out, and a sheet I'll not see again. Same rate as your boy." She wiped her hands on her apron. "I don't charge more for friends. I don't charge less, either."</p></div>
+<div class="p" id="p28"><button class="n" data-i="28" aria-pressed="false" aria-label="Flag paragraph 28">28</button><p>It sat in the room between them, the sum of it. Halloran had built the Chain from two barges and a temper without ever learning his letters, and she watched him do the arithmetic in his head. She wasn't asking him for silence. She was sending him a bill, and a woman who sends you a bill means to keep working for you.</p></div>
+<div class="p" id="p29"><button class="n" data-i="29" aria-pressed="false" aria-label="Flag paragraph 29">29</button><p>"That seems very fair," he said. "Very fair indeed. I'd want to be certain, naturally, that the work was done to the same standard."</p></div>
+<div class="p" id="p30"><button class="n" data-i="30" aria-pressed="false" aria-label="Flag paragraph 30">30</button><p>"Six stitches on your boy. One on him, and he'll not need more. You'd never find either."</p></div>
+<div class="p" id="p31"><button class="n" data-i="31" aria-pressed="false" aria-label="Flag paragraph 31">31</button><p>"Duro would have found them."</p></div>
+<div class="p" id="p32"><button class="n" data-i="32" aria-pressed="false" aria-label="Flag paragraph 32">32</button><p>"He said so."</p></div>
+<div class="p" id="p33"><button class="n" data-i="33" aria-pressed="false" aria-label="Flag paragraph 33">33</button><p>Halloran gave her his whole attention then, and she had the cold, odd feeling of being read in order, hands first. He had been doing this longer than she had.</p></div>
+<div class="p" id="p34"><button class="n" data-i="34" aria-pressed="false" aria-label="Flag paragraph 34">34</button><p>"What else did he say?"</p></div>
+<div class="p" id="p35"><button class="n" data-i="35" aria-pressed="false" aria-label="Flag paragraph 35">35</button><p>She thought about the answer next to it, the polite one. Then she thought about the boy in his grandfather's shirt.</p></div>
+<div class="p" id="p36"><button class="n" data-i="36" aria-pressed="false" aria-label="Flag paragraph 36">36</button><p>"He said you cried."</p></div>
+<div class="p" id="p37"><button class="n" data-i="37" aria-pressed="false" aria-label="Flag paragraph 37">37</button><p>The boy at the door stopped turning his cap.</p></div>
+<div class="p" id="p38"><button class="n" data-i="38" aria-pressed="false" aria-label="Flag paragraph 38">38</button><p>Halloran didn't answer. He stood with his weight on the good leg and his bitten hands hanging open at his sides, and for the space of three breaths he was only an old man in a wet coat, in a room that smelled of lye. Then, below them, the stair door opened again, and good boots started up, light and quick, and paused on the first landing, just as they had yesterday.</p></div>
+<div class="p" id="p39"><button class="n" data-i="39" aria-pressed="false" aria-label="Flag paragraph 39">39</button><p>"She doesn't know," Halloran said. All the polish had gone out of his voice.</p></div>
+<div class="p" id="p40"><button class="n" data-i="40" aria-pressed="false" aria-label="Flag paragraph 40">40</button><p>"I know she doesn't."</p></div>
+<div class="p" id="p41"><button class="n" data-i="41" aria-pressed="false" aria-label="Flag paragraph 41">41</button><p>"Then tell me what you want, Mistress Venn."</p></div>
+<div class="p" id="p42"><button class="n" data-i="42" aria-pressed="false" aria-label="Flag paragraph 42">42</button><p>Mara picked up the comb and turned back to the table, and combed Pim Asterly's hair off his forehead into the parting his mother would want, and didn't answer him. The boots came on. The latch lifted without a sound.</p></div>
+<div class="p" id="p43"><button class="n" data-i="43" aria-pressed="false" aria-label="Flag paragraph 43">43</button><p>"Hal? You came <em>up</em>?" Lady Asterly stood in the doorway with her gloves half off. "You came up all those stairs. Gods, your leg, sit down. Mistress Venn, I'm sorry, may he have the—oh, there's only the one, isn't there, and I've—" She saw the table. Whatever she'd been about to say went out of her. "You put him in it."</p></div>
+<div class="p" id="p44"><button class="n" data-i="44" aria-pressed="false" aria-label="Flag paragraph 44">44</button><p>"I said I would."</p></div>
+<div class="p" id="p45"><button class="n" data-i="45" aria-pressed="false" aria-label="Flag paragraph 45">45</button><p>Lady Asterly came across the floor slowly, past her husband, and touched the collar. She turned it a quarter-inch, so the mend sat lower, though it had sat low enough already. Then she smoothed it flat with her thumb and left her thumb there.</p></div>
+<div class="p" id="p46"><button class="n" data-i="46" aria-pressed="false" aria-label="Flag paragraph 46">46</button><p>"He looks well," she said. "He looks like himself. Isn't that strange? He never looked like himself when he was sleeping." Her eyes went past Mara's shoulder to the wall. "Who's that?"</p></div>
+<div class="p" id="p47"><button class="n" data-i="47" aria-pressed="false" aria-label="Flag paragraph 47">47</button><p>"Wenna, love," Halloran said, "that's nothing you need to—"</p></div>
+<div class="p" id="p48"><button class="n" data-i="48" aria-pressed="false" aria-label="Flag paragraph 48">48</button><p>"One of the captain's," Mara said. "The sweat took him in the night."</p></div>
+<div class="p" id="p49"><button class="n" data-i="49" aria-pressed="false" aria-label="Flag paragraph 49">49</button><p>It was the same clay she'd worked into Pim's face. It went on just as easily.</p></div>
+<div class="p" id="p50"><button class="n" data-i="50" aria-pressed="false" aria-label="Flag paragraph 50">50</button><p>"In the night? <em>Here?</em>"</p></div>
+<div class="p" id="p51"><button class="n" data-i="51" aria-pressed="false" aria-label="Flag paragraph 51">51</button><p>"He came up to sit with the boy. Sat down against the wall about midnight and didn't get up again." Mara folded the comb into her apron pocket. "It's quick at the end. You'll have heard that, haven't you?"</p></div>
+<div class="p" id="p52"><button class="n" data-i="52" aria-pressed="false" aria-label="Flag paragraph 52">52</button><p>"Who?"</p></div>
+<div class="p" id="p53"><button class="n" data-i="53" aria-pressed="false" aria-label="Flag paragraph 53">53</button><p>Halloran answered. "Duro."</p></div>
+<div class="p" id="p54"><button class="n" data-i="54" aria-pressed="false" aria-label="Flag paragraph 54">54</button><p>"Duro." Lady Asterly put her hand flat on her chest, as if she'd been pushed. "Duro's never had a sick day in his life. He carried Pim on his shoulders at the Midsummer, he was—he was fine, he was at the house on Tuesday, he ate two of everything." She turned to her husband. "Oh, Hal. Both of them. In one week."</p></div>
+<div class="p" id="p55"><button class="n" data-i="55" aria-pressed="false" aria-label="Flag paragraph 55">55</button><p>She crossed to him and took his arm. And Halloran Asterly let her. He stood in his wet coat and let his wife hold his arm and be sorry for him, and he put his own bitten hand over hers. Mara had washed a great many things off a great many people. If anyone had asked her, that was the one she'd have scrubbed first.</p></div>
+<div class="p" id="p56"><button class="n" data-i="56" aria-pressed="false" aria-label="Flag paragraph 56">56</button><p>The boy at the door was studying his own hands, and now Mara studied them too. The skin round every nail was scrubbed red and split. New washers had hands like that their first month, when they took a brush and lye to themselves after every body because they couldn't believe they'd ever be clean. A boy in a hurry didn't scrub like that afterward.</p></div>
+<div class="p" id="p57"><button class="n" data-i="57" aria-pressed="false" aria-label="Flag paragraph 57">57</button><p>Not careless, then. Frightened.</p></div>
+<div class="p" id="p58"><button class="n" data-i="58" aria-pressed="false" aria-label="Flag paragraph 58">58</button><p>"Your door's stopped squealing," Lady Asterly said, from her husband's arm. She said it as people talk in sickrooms, to have something to say. "It went right through my teeth yesterday."</p></div>
+<div class="p" id="p59"><button class="n" data-i="59" aria-pressed="false" aria-label="Flag paragraph 59">59</button><p>"Somebody oiled it," Mara said.</p></div>
+<div class="p" id="p60"><button class="n" data-i="60" aria-pressed="false" aria-label="Flag paragraph 60">60</button><p>"That's a mercy." Lady Asterly let go of the arm and pulled one glove back on, then stopped halfway and frowned at the hand inside it. "Hal. Pim's ring. Mistress Venn says it wasn't on him when he came. Did your lads take it off him? They'll have done it to keep it safe, I know, I'm not accusing anybody, but I want it on him at the Saltgate. He never took it off. Not once, not even to wash."</p></div>
+<div class="p" id="p61"><button class="n" data-i="61" aria-pressed="false" aria-label="Flag paragraph 61">61</button><p>"I'll ask after it, love." The polish was back. "The lads have had a great deal to manage this week. I'm sure it's somewhere quite safe."</p></div>
+<div class="p" id="p62"><button class="n" data-i="62" aria-pressed="false" aria-label="Flag paragraph 62">62</button><p>His wife studied him for a long moment.</p></div>
+<div class="p" id="p63"><button class="n" data-i="63" aria-pressed="false" aria-label="Flag paragraph 63">63</button><p>"You're being polite," she said. "You're being very polite, Hal." She turned to Mara, and there was the flat, plain voice again, the one that had said <em>I wiped his arse for three years</em>. "Was it on him? Truly?"</p></div>
+<div class="p" id="p64"><button class="n" data-i="64" aria-pressed="false" aria-label="Flag paragraph 64">64</button><p>The boy at the door had stopped breathing. So, Mara thought, had the captain. The whole room leaned on her, the way a body leans on the hook when you roll it.</p></div>
+<div class="p" id="p65"><button class="n" data-i="65" aria-pressed="false" aria-label="Flag paragraph 65">65</button><p>"No," she said. "It came off before he got to me." She turned to Halloran and held his eyes. "The captain knows where. He'll fetch it for you."</p></div>
+<div class="p" id="p66"><button class="n" data-i="66" aria-pressed="false" aria-label="Flag paragraph 66">66</button><p>Halloran said nothing for a moment. Then he did something she'd never heard him do, in twenty years of hearing about him. He answered the question he'd been asked.</p></div>
+<div class="p" id="p67"><button class="n" data-i="67" aria-pressed="false" aria-label="Flag paragraph 67">67</button><p>"Tonight," he said. "I'll put it in your hand tonight, Wenna. I'll fetch it myself."</p></div>
+<div class="p" id="p68"><button class="n" data-i="68" aria-pressed="false" aria-label="Flag paragraph 68">68</button><p>Lady Asterly let out a breath and nodded, and finished pulling on her glove. "Thank you," she said, to both of them, and to the room.</p></div>
+<div class="p" id="p69"><button class="n" data-i="69" aria-pressed="false" aria-label="Flag paragraph 69">69</button><p>Two of the captain's lads came up for Pim. Mara wrapped him herself, in a clean shroud over the shirt, and showed them how to take the stairs feet first so he wouldn't slide. Lady Asterly went down ahead to see to the cart. The captain waited by the door with his weight on the brass foot, and the boy waited beside him, cap in his hands, his eyes on the sheet along the wall.</p></div>
+<div class="p" id="p70"><button class="n" data-i="70" aria-pressed="false" aria-label="Flag paragraph 70">70</button><p>When the others had gone down a flight, the boy said, very low, "I missed one. Didn't I."</p></div>
+<div class="p" id="p71"><button class="n" data-i="71" aria-pressed="false" aria-label="Flag paragraph 71">71</button><p>"Only the one," Mara said.</p></div>
+<div class="p" id="p72"><button class="n" data-i="72" aria-pressed="false" aria-label="Flag paragraph 72">72</button><p>He nodded. His throat worked.</p></div>
+<div class="p" id="p73"><button class="n" data-i="73" aria-pressed="false" aria-label="Flag paragraph 73">73</button><p>"What do they call you?" she asked.</p></div>
+<div class="p" id="p74"><button class="n" data-i="74" aria-pressed="false" aria-label="Flag paragraph 74">74</button><p>"Kesh, mistress." He swallowed. "We did our letters together. Him and me. At the chandler's, when we were small." He turned his raw hands over. "I couldn't make them stop shaking. I kept getting the rag in the wrong place."</p></div>
+<div class="p" id="p75"><button class="n" data-i="75" aria-pressed="false" aria-label="Flag paragraph 75">75</button><p>Not careless. Not only frightened, either.</p></div>
+<div class="p" id="p76"><button class="n" data-i="76" aria-pressed="false" aria-label="Flag paragraph 76">76</button><p>"You did fine," she said. It was a lie, and the boy knew it was, and he took it anyway, and she liked him for that.</p></div>
+<div class="p" id="p77"><button class="n" data-i="77" aria-pressed="false" aria-label="Flag paragraph 77">77</button><p>Halloran took a purse from inside his coat and counted coins into her palm by feel, without looking down. Two silver half-crowns, and a third. He folded her fingers over them with his ruined hand.</p></div>
+<div class="p" id="p78"><button class="n" data-i="78" aria-pressed="false" aria-label="Flag paragraph 78">78</button><p>"For both," he said. "And the sheet. I'll send someone careful for the other this afternoon."</p></div>
+<div class="p" id="p79"><button class="n" data-i="79" aria-pressed="false" aria-label="Flag paragraph 79">79</button><p>"Send the boy," Mara said.</p></div>
+<div class="p" id="p80"><button class="n" data-i="80" aria-pressed="false" aria-label="Flag paragraph 80">80</button><p>Halloran considered her, then the boy, then her again.</p></div>
+<div class="p" id="p81"><button class="n" data-i="81" aria-pressed="false" aria-label="Flag paragraph 81">81</button><p>"Kesh, then," he said. "Mind you're here, Kesh." He ducked under the lintel. "Good day, Mistress Venn. I'll not be on your stairs again."</p></div>
+<div class="p" id="p82"><button class="n" data-i="82" aria-pressed="false" aria-label="Flag paragraph 82">82</button><p>She stood in her doorway and listened to them go down. The step and the knock, slower going down than coming up, and the boy's quick boots stopping every few treads to wait for it, and on the second landing Lady Asterly's voice drifting up the well, asking someone whether there were hours at the Saltgate or whether you simply went. The street door opened and shut. The latch behind Mara didn't make a sound. Nine years she'd listened to it, and now she couldn't hear it at all.</p></div>
+<div class="p" id="p83"><button class="n" data-i="83" aria-pressed="false" aria-label="Flag paragraph 83">83</button><p>She went to the chest for a plain shroud. She had it shaken out and folded on the stool before she noticed she'd folded it in thirds.</p></div>
+  </article>
+
+  <section class="notes end">
+    <h2>Delivery note</h2>
+    <ul>
+      <li><b>Audit 94.2</b> after two revision rounds. The first draft scored 88.6: it used “the way X” comparisons eight times (a template; the books manage 0.7 per 10k words) and leaned on “looked.” One “the way” survives, the body leaning on the hook.</li>
+      <li><b>Rule broken on purpose:</b> ¶10 is a memory paragraph in the retrospective register inside a close-third scene, while the captain climbs. It scores 100 on that register's checks (ring on “stairs”, a cascade, a connective spine, landing on “dangerous”) and is why the scene's sentence-length variety runs above the band.</li>
+      <li><b>Partner overrule:</b> the audit counts two comeback toppers (“That's extra.” / “Extra,” and “I missed one.” / “Only the one.”) against a budget of one. I kept both, because each moves status rather than scoring a point.</li>
+      <li><b>Dial:</b> the default blend, nothing turned up or down.</li>
+    </ul>
+
+    <h2>The four leads</h2>
+    <table class="stack">
+      <thead><tr><th>Lead</th><th>Talks</th><th>When cornered</th><th>Fingerprint</th></tr></thead>
+      <tbody>
+        <tr><td>Mara Venn</td><td>Little, dry</td><td>Turns it into trade: sends a bill</td><td>Reads the living in washer's order: hands, nails</td></tr>
+        <tr><td>Halloran Asterly</td><td>Quiet, formal</td><td>Goes very polite; answers the question next to yours</td><td>Bitten nails; counts by feel; breaks his habit once, for his wife</td></tr>
+        <tr><td>Wenna Asterly</td><td>A lot, in runs</td><td>Apologizes, then says it flat</td><td>Fixes the collar that didn't need fixing</td></tr>
+        <tr><td>Kesh</td><td>Almost none</td><td>Looks at the floor, at his hands</td><td>Hands scrubbed raw; Mara's verdict on him changes three times</td></tr>
+      </tbody>
+    </table>
+
+    <h2>What the blend did here</h2>
+    <ul>
+      <li><b>Status contest:</b> the captain arrives on top. Mara climbs by billing him (“That's extra”), takes the high ground with “He said you cried,” and then spends it on Wenna by making Halloran promise the ring.</li>
+      <li><b>Private clock:</b> the stairs. Mara counts the knock up the stairwell, the wife's boots interrupt the standoff, and the knock goes back down at the end.</li>
+      <li><b>Verdict ladder (Kesh):</b> careless, then frightened, then a grieving friend. Each change comes from his hands, not from anything he says.</li>
+      <li><b>Silence:</b> Halloran's “What do you want?” goes unanswered. Mara combs the boy's hair instead, and then the latch lifts.</li>
+      <li><b>Subtext read once:</b> ¶55 (“He let her…”) is the narration's one reading of the room. It adds the cost rather than repeating the line.</li>
+    </ul>
+  </section>
+</main>
+<div class="bar" id="bar" aria-live="polite"><span id="cnt">0 flagged</span><button id="copy" class="pri">Copy flags</button><button id="clear">Clear</button></div>
+<script>
+{
+const FIRST={"1": "Dead men were worse than children about sleeves. A child at least went", "2": "\"Nearly there,\" she told him. \"Your mother wants you in this, and I wa", "3": "He didn't, but the arm went in. She did the buttons from the bottom up", "4": "The other work lay along the wall under her second-best sheet. She'd w", "5": "She'd mopped the floor four times. It still smelled of lye, and under ", "6": "Down in the street, the stair door opened.", "7": "Mara knew her stairs. Sixty-one treads, four flights, and the seventh ", "8": "A step. A knock. A step.", "9": "So he does do stairs.", "10": "She had washed his men for twenty years and never once heard him on he", "11": "The quick boots arrived first. A boy came round the door with his cap ", "12": "So this was the one who'd cleaned the nails. Careless, she had thought", "13": "\"Captain's coming up, mistress,\" he said. \"He says you're not to troub", "14": "\"I've only got the one stool.\"", "15": "\"He says not to trouble about it.\"", "16": "The knocking reached the landing and stopped. Mara heard a man draw a ", "17": "He was bigger than she remembered, or the room was smaller with him in", "18": "She gave him what she gave everyone: the first pass. Hands: broad, knu", "19": "\"Mistress Venn.\" His voice was quieter than the rest of him. \"I won't ", "20": "\"You're not in my way, Captain.\"", "21": "\"That's kind.\" Then he saw his son. He stood over him a long while, an", "22": "\"Your wife brought it.\"", "23": "\"Yes. She would have.\" He turned his head, without hurry, toward the w", "24": "\"That's extra,\" Mara said.", "25": "The boy by the door made a sound, not quite a laugh, and swallowed the", "26": "\"Extra,\" he said.", "27": "\"Washing, laying out, and a sheet I'll not see again. Same rate as you", "28": "It sat in the room between them, the sum of it. Halloran had built the", "29": "\"That seems very fair,\" he said. \"Very fair indeed. I'd want to be cer", "30": "\"Six stitches on your boy. One on him, and he'll not need more. You'd ", "31": "\"Duro would have found them.\"", "32": "\"He said so.\"", "33": "Halloran gave her his whole attention then, and she had the cold, odd ", "34": "\"What else did he say?\"", "35": "She thought about the answer next to it, the polite one. Then she thou", "36": "\"He said you cried.\"", "37": "The boy at the door stopped turning his cap.", "38": "Halloran didn't answer. He stood with his weight on the good leg and h", "39": "\"She doesn't know,\" Halloran said. All the polish had gone out of his ", "40": "\"I know she doesn't.\"", "41": "\"Then tell me what you want, Mistress Venn.\"", "42": "Mara picked up the comb and turned back to the table, and combed Pim A", "43": "\"Hal? You came up?\" Lady Asterly stood in the doorway with her gloves ", "44": "\"I said I would.\"", "45": "Lady Asterly came across the floor slowly, past her husband, and touch", "46": "\"He looks well,\" she said. \"He looks like himself. Isn't that strange?", "47": "\"Wenna, love,\" Halloran said, \"that's nothing you need to\u2014\"", "48": "\"One of the captain's,\" Mara said. \"The sweat took him in the night.\"", "49": "It was the same clay she'd worked into Pim's face. It went on just as ", "50": "\"In the night? Here?\"", "51": "\"He came up to sit with the boy. Sat down against the wall about midni", "52": "\"Who?\"", "53": "Halloran answered. \"Duro.\"", "54": "\"Duro.\" Lady Asterly put her hand flat on her chest, as if she'd been ", "55": "She crossed to him and took his arm. And Halloran Asterly let her. He ", "56": "The boy at the door was studying his own hands, and now Mara studied t", "57": "Not careless, then. Frightened.", "58": "\"Your door's stopped squealing,\" Lady Asterly said, from her husband's", "59": "\"Somebody oiled it,\" Mara said.", "60": "\"That's a mercy.\" Lady Asterly let go of the arm and pulled one glove ", "61": "\"I'll ask after it, love.\" The polish was back. \"The lads have had a g", "62": "His wife studied him for a long moment.", "63": "\"You're being polite,\" she said. \"You're being very polite, Hal.\" She ", "64": "The boy at the door had stopped breathing. So, Mara thought, had the c", "65": "\"No,\" she said. \"It came off before he got to me.\" She turned to Hallo", "66": "Halloran said nothing for a moment. Then he did something she'd never ", "67": "\"Tonight,\" he said. \"I'll put it in your hand tonight, Wenna. I'll fet", "68": "Lady Asterly let out a breath and nodded, and finished pulling on her ", "69": "Two of the captain's lads came up for Pim. Mara wrapped him herself, i", "70": "When the others had gone down a flight, the boy said, very low, \"I mis", "71": "\"Only the one,\" Mara said.", "72": "He nodded. His throat worked.", "73": "\"What do they call you?\" she asked.", "74": "\"Kesh, mistress.\" He swallowed. \"We did our letters together. Him and ", "75": "Not careless. Not only frightened, either.", "76": "\"You did fine,\" she said. It was a lie, and the boy knew it was, and h", "77": "Halloran took a purse from inside his coat and counted coins into her ", "78": "\"For both,\" he said. \"And the sheet. I'll send someone careful for the", "79": "\"Send the boy,\" Mara said.", "80": "Halloran considered her, then the boy, then her again.", "81": "\"Kesh, then,\" he said. \"Mind you're here, Kesh.\" He ducked under the l", "82": "She stood in her doorway and listened to them go down. The step and th", "83": "She went to the chest for a plain shroud. She had it shaken out and fo"};
+const KEY='sixty-one-stairs-flags';
+let flags=new Set();
+try{flags=new Set(JSON.parse(localStorage.getItem(KEY)||'[]'))}catch(e){}
+const bar=document.getElementById('bar'),cnt=document.getElementById('cnt');
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify([...flags]))}catch(e){}};
+const paint=()=>{
+  document.querySelectorAll('.p').forEach(el=>{const i=el.id.slice(1),on=flags.has(i);el.classList.toggle('on',on);el.querySelector('.n').setAttribute('aria-pressed',on)});
+  cnt.textContent=flags.size+(flags.size===1?' paragraph flagged':' paragraphs flagged');
+  bar.classList.toggle('show',flags.size>0);
+};
+document.getElementById('scene').addEventListener('click',e=>{
+  const b=e.target.closest('.n');if(!b)return;
+  const i=b.dataset.i;flags.has(i)?flags.delete(i):flags.add(i);save();paint();
+});
+document.getElementById('copy').addEventListener('click',async()=>{
+  const list=[...flags].map(Number).sort((a,b)=>a-b).map(i=>'¶'+i+': '+FIRST[i]+'…').join('\n');
+  const txt='Flagged in Sixty-One Stairs:\n'+list;
+  try{await navigator.clipboard.writeText(txt);cnt.textContent='Copied '+flags.size+' flags'}catch(e){cnt.textContent='Copy blocked: select the paragraph numbers instead'}
+});
+document.getElementById('clear').addEventListener('click',()=>{flags.clear();save();paint()});
+paint();
+
+const s=document.getElementById('stairs');
+const beats=[{t:1,l:'Kesh’s quick boots',sl:'Kesh'},{t:16,l:'Wenna pauses, as yesterday',sl:'Wenna'},{t:30,l:'the knock stops to rest',sl:'rests'},{t:61,l:'the captain under the lintel',sl:'Halloran'}];
+const flights=[16,15,15,15];
+const draw=()=>{
+  const W=s.clientWidth,H=s.clientHeight;if(!W||!H)return;
+  const small=W<520,padX=small?8:16,padTop=small?44:52,padBot=26;
+  const land=small?8:18,total=61,treadW=(W-padX*2-land*3)/total,rise=(H-padTop-padBot)/total;
+  let x=padX,y=H-padBot,d='M'+x+' '+y,pos={},t=0;
+  flights.forEach((n,fi)=>{for(let k=0;k<n;k++){t++;y-=rise;d+=' L'+x+' '+y;pos[t]={x:x+treadW/2,y:y};x+=treadW;d+=' L'+x+' '+y}if(fi<3){x+=land;d+=' L'+x+' '+y}});
+  const base=d+' L'+x+' '+(H-padBot)+' L'+padX+' '+(H-padBot)+' Z';
+  let marks='';
+  beats.forEach((b,i)=>{
+    const p=pos[b.t],ly=p.y-(i%2?30:20),anchor=b.t>50?'end':b.t<5?'start':'middle';
+    marks+='<line x1="'+p.x+'" y1="'+p.y+'" x2="'+p.x+'" y2="'+(ly+4)+'" stroke="#c09a45" stroke-width="1"/>'+
+      '<circle cx="'+p.x+'" cy="'+p.y+'" r="4" fill="#c09a45"/>'+
+      '<text x="'+p.x+'" y="'+ly+'" text-anchor="'+anchor+'" paint-order="stroke" stroke="#2f3b3a" stroke-width="5" fill="#eef0ec" font-family="Archivo Narrow,system-ui,sans-serif" font-size="'+(small?12:14)+'">'+(small?b.sl:b.l)+' · '+b.t+'</text>';
+  });
+  s.innerHTML='<defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4a5958"/><stop offset="1" stop-color="#26302f"/></linearGradient></defs>'+
+    '<path d="'+base+'" fill="url(#g)"/><path d="'+d+'" fill="none" stroke="#9fb0ad" stroke-width="1.5"/>'+marks;
+};
+const ro=new ResizeObserver(draw);ro.observe(s);
+}
+</script>
+</body>
+</html>

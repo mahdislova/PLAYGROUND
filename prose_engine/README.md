@@ -44,9 +44,10 @@ python3 prose_engine/analyze_metrics.py manuscripts/
 
 | Text | Audit score |
 |---|---|
-| 136 source chapters of 800+ words (in-sample) | 82–100, median 96 |
+| 136 source chapters of 800+ words (in-sample) | 83–100, median 95.3 |
 | The `SYSTEM_PROMPT.md` demonstration passages | 98.9 |
 | First sample chapter (robotic dialogue), before the dialogue checks existed | 98 then, 82.7 now |
+| Rewritten sample chapter after the dialogue fix and the line-craft passes | 97.6 |
 | A typical generic AI fantasy passage | 55 (17 banned-phrase hits) |
 
 Because the bands come from the same chapters, the in-sample range is a sanity check, not proof that the audit generalizes. The score measures surface statistics. It can't tell whether the prose is good, so Passes 2 and 3 of the verification (the craft checklist and the creative-partner read) are not optional. The first sample chapter proved this: it scored 98 with dialogue nobody would speak.

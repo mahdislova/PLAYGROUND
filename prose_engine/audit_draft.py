@@ -4,7 +4,7 @@
 Usage:
     python3 prose_engine/audit_draft.py DRAFT.md [DRAFT2.txt ...]
             [--baseline prose_engine/01_stylometric_baseline.json]
-            [--json] [--min-score 70]
+            [--json] [--min-score 70] [--register retrospective]
 
 What it does
   1. Measures the draft with the same code that built the baseline
@@ -29,6 +29,10 @@ Exit status is 1 when any file scores below --min-score (default 0 = never),
 so the script can gate a pipeline.
 
 Drafts under ~800 words give noisy numbers; the report says so.
+
+--register retrospective scores a memory passage with the structural checks in
+register_retrospective.py (REGISTER_RETROSPECTIVE.md) instead of the baseline
+bands; the line-level hygiene still applies.
 """
 from __future__ import annotations
 
@@ -44,6 +48,7 @@ sys.path.insert(0, str(HERE))
 from analyze_metrics import (LC_PATTERNS, QUOTE_RE, WEAK_END_WORDS, compute_metrics, device_stats,  # noqa: E402
                              senses_present, split_sentences, words)
 import textio  # noqa: E402
+import register_retrospective  # noqa: E402
 
 # metric key -> (label, weight, what to do when high, what to do when low)
 SCORED = {
@@ -345,6 +350,53 @@ def audit(path: Path, baseline: dict) -> dict:
             "short_sample": m["words"] < 800}
 
 
+def audit_register(path: Path, baseline: dict, register: str) -> dict:
+    """Score a passage in a non-baseline register (see REGISTER_RETROSPECTIVE.md).
+
+    The baseline bands are skipped. The line-level hygiene (banned AI-isms, felt+emotion,
+    redundant modifiers, of-chains) still applies, but the flags that police the Night Angel
+    rhythm (40+ word sentences, 'not X but Y' frequency, monotone stretches) are dropped.
+    """
+    base = audit(path, baseline)
+    text = path.read_text(encoding="utf-8", errors="replace")
+    reg = register_retrospective.check(text)
+    keep = [f for f in base["flags"] if not f.startswith(("40+ word sentence", "Monotone stretch", "'It wasn't X"))
+            and "Device overuse" not in f and not f.startswith("Scene ")]
+    hits = sum(1 for f in keep if "banned phrase" in f or "-ly adverb" in f or "redundant modifier" in f
+               or "'felt + emotion'" in f)
+    clean = round(max(0.0, 100.0 - 25.0 * 1000.0 * hits / max(1, base["words"])), 1)
+    overall = round(0.75 * reg["structure_score"] + 0.25 * clean, 1)
+    return {"file": str(path), "register": register, "words": base["words"], "score": overall,
+            "structure_score": reg["structure_score"], "phrase_cleanliness": clean, "banned_hits": hits,
+            "checks": reg["checks"], "mean_sentence": reg["mean_sentence"], "flags": keep,
+            "baseline_score_for_reference": base["score"]}
+
+
+def print_register_report(r: dict) -> None:
+    print(f"\n=== {r['file']} — {r['words']:,} words — register: {r['register']} ===")
+    g = ("A — the register's moves are all there" if r["score"] >= 90 else "B — close; fix the failed checks"
+         if r["score"] >= 75 else "C — drifting toward summary or toward the baseline rhythm" if r["score"] >= 60
+         else "D — not in the register; reread REGISTER_RETROSPECTIVE.md")
+    print(f"REGISTER SCORE: {r['score']}/100  ->  {g}")
+    print(f"  (structure {r['structure_score']} × 0.75  +  phrase cleanliness {r['phrase_cleanliness']} × 0.25; "
+          f"{r['banned_hits']} banned-phrase hits)")
+    print(f"  Night Angel baseline score, for reference only: {r['baseline_score_for_reference']} "
+          "(this register is expected to fail the baseline's rhythm bands)\n")
+    for c in r["checks"]:
+        print(f"  {'ok' if c['pass'] else '! '} {c['label']}  [{c['detail']}]")
+    fails = [c for c in r["checks"] if not c["pass"]]
+    if fails:
+        print("\nFIXES:")
+        for c in fails:
+            print(f"  - {c['label']}: {c['advice']}")
+    if r["flags"]:
+        print(f"\nLINE FLAGS ({len(r['flags'])}):")
+        for f in r["flags"][:40]:
+            print(f"  - {f}")
+    else:
+        print("\nLINE FLAGS: none")
+
+
 def grade(score: float) -> str:
     return ("A — reads as the baseline voice" if score >= 90 else "B — close; fix the flagged metrics" if score >= 80
             else "C — recognisable but drifting" if score >= 65 else "D — off-voice; revise against STYLE_BIBLE.md")
@@ -398,14 +450,20 @@ def main() -> None:
     ap.add_argument("--baseline", default=str(HERE / "01_stylometric_baseline.json"))
     ap.add_argument("--json", action="store_true", help="print machine-readable JSON instead of the report")
     ap.add_argument("--min-score", type=float, default=0.0, help="exit 1 if any draft scores below this")
+    ap.add_argument("--register", choices=["baseline", "retrospective"], default="baseline",
+                    help="'retrospective' scores a memory/summary passage with REGISTER_RETROSPECTIVE.md's "
+                         "structural checks instead of the baseline bands")
     args = ap.parse_args()
     baseline = json.loads(Path(args.baseline).read_text())
-    results = [audit(Path(d), baseline) for d in args.drafts]
+    if args.register == "baseline":
+        results = [audit(Path(d), baseline) for d in args.drafts]
+    else:
+        results = [audit_register(Path(d), baseline, args.register) for d in args.drafts]
     if args.json:
         print(json.dumps(results, indent=2, ensure_ascii=False))
     else:
         for r in results:
-            print_report(r)
+            (print_report if args.register == "baseline" else print_register_report)(r)
     if any(r["score"] < args.min_score for r in results):
         sys.exit(1)
 

@@ -257,7 +257,7 @@ SENSE_LEX = {
     "sound": set("""creak creaked creaking ring rang ringing hiss hissed thud thudded clatter clattered scream screamed whisper whispered
 bell bells crack cracked snap snapped silence silent quiet loud gurgle squeal squealed rattle rattled groan groaned grunt grunted
 thump bang banged echo echoed tick ticked roar roared shout shouted hum hummed drip dripped splash splashed crunch crunched scrape
-scraped footsteps knock knocked rustle rustled wheeze wheezed""".split()),
+scraped footsteps knock knocked rustle rustled wheeze wheezed murmur murmured""".split()),
     "smell": set("""smell smelled smelt stink stank stench reek reeked scent garlic smoke smoky perfume rot rotten rotting sour musk urine
 sewage brimstone lye tallow vinegar""".split()),
     "touch_temperature": set("""cold warm hot wet damp rough smooth slick sticky heavy weight ice icy numb grip gripped chill chilled

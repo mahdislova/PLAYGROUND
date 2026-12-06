@@ -1,6 +1,6 @@
 ---
 name: my-prose-engine
-description: Use when drafting, rewriting, continuing or editing fiction in the gritty, darkly funny close-third Night Angel voice (Brent Weeks' The Way of Shadows / Shadow's Edge), or when asked to audit a chapter against that voice. Loads the measured style bible, exemplar bank, creative-partner protocol and line-craft guide, drafts from the characters, then runs a mandatory three-pass verification (stylometric audit, craft checklist, creative-partner read) before delivering prose.
+description: Use when drafting, rewriting, continuing or editing fiction in the gritty, darkly funny close-third Night Angel voice (Brent Weeks' The Way of Shadows / Shadow's Edge), or when asked to audit a chapter against that voice. Also covers retrospective memory passages (a narrator compressing time into one long, flowing paragraph that lands on a strange reading) via its second register. Loads the measured style bible, exemplar bank, creative-partner protocol and line-craft guide, drafts from the characters, then runs a mandatory three-pass verification (stylometric audit, craft checklist, creative-partner read) before delivering prose.
 ---
 
 # My Prose Engine (Night Angel voice)
@@ -14,6 +14,7 @@ Be honest about what it is. The engine is built from published Brent Weeks novel
 1. **Read `prose_engine/STYLE_BIBLE.md` in full.** It holds the rules and target bands.
 1a. **Read `prose_engine/CREATIVE_PARTNER.md` in full.** The partner is the inner writer that keeps the prose human and varied. Rules followed to the letter become a template, and the partner decides where to bend them. It outranks the bible and the audit whenever it can name a reason (never on banned phrases or canon).
 1b. **Read `prose_engine/LINE_CRAFT.md` in full.** It sets each sentence's intention: specific nouns and verbs, no distancing frames, earned modifiers, punctuation that means something, stressed endings, friction inside lines, two non-visual senses per scene, and paragraphs that frame, escalate and land.
+1c. **If any passage is retrospective** (a narrator looking back, compressing weeks or years into a paragraph, working out what a person or a moment meant), **read `prose_engine/REGISTER_RETROSPECTIVE.md` in full.** That passage runs on its own register: long cumulative sentences, a connective spine, owned interpretation, a ring back to the opening object, and a landing on the heaviest word. It overrides the bible's rhythm rules for that passage only. Never copy the reference passage's sentence order.
 2. **Read `prose_engine/03_exemplar_bank.md`.** It has the anchors, key lines and annotations, organized by mode:
    - A: kinetic
    - B: subtext dialogue
@@ -31,6 +32,7 @@ Settle these before drafting. Don't show them unless asked.
 - **a voice card for every speaking character** (CREATIVE_PARTNER §2): talk volume (make them differ), habit when cornered, verbal fingerprint, what they'd never say
 - **the ledger choices for each scene** (CREATIVE_PARTNER §3): opening type, what carries the feeling, subtext tool, ending type and kind of wit. Each must differ from the scene before.
 - **the one rule this scene breaks on purpose, and why**
+- **for a retrospective passage** (REGISTER_RETROSPECTIVE §5): the object it rings back to, the strange true reading it lands on, 8–12 named particulars, and a one-line connective spine
 
 ## 3. Draft from the people, then edit toward the rules
 
@@ -53,8 +55,8 @@ You may not deliver prose until all three passes are done.
 
 **Pass 1: stylometric audit (mechanical).**
 1. Write the draft to a file. Use the scratchpad, or `drafts/` if the user keeps drafts in the repo.
-2. Run `python3 prose_engine/audit_draft.py <draft-file>`.
-3. **Target: 85 or above, zero banned-phrase hits and no device overruns.** For calibration, the 136 source chapters of 800+ words score 82–100 with a median of 96. A generic AI-style passage scores about 55.
+2. Run `python3 prose_engine/audit_draft.py <draft-file>`. **For a retrospective passage, put it in its own file and run it with `--register retrospective`.** The baseline audit is expected to fail that register (the reference passage scores 61.6 there), so don't "fix" it toward the baseline. When a chapter mixes registers, audit the chapter without the passage and the passage on its own.
+3. **Target: 85 or above, zero banned-phrase hits and no device overruns.** For calibration, the 136 source chapters of 800+ words score 83–100 with a median of 95.3. A generic AI-style passage scores about 55.
 4. Fix every `!` metric and line flag **by rewriting**, then re-run. You get up to three revision rounds.
 5. **Never raise a number by damaging prose.** No bolted-on tags, no randomly chopped sentences. The first sample chapter scored 98 while its dialogue was robotic. The score can't hear people.
 6. If the draft is under 800 words, the numbers are rough. Weight Passes 2 and 3 more heavily, and say so.

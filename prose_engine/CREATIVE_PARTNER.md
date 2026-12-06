@@ -99,3 +99,8 @@ Then revise the marked places and re-run the audit. If a revision pushes a metri
 - the final audit score
 - **the rules deliberately broken, and why** (one clause each)
 - anything the partner overruled the audit on
+
+## Model passages are mechanics, not molds
+
+When the user hands over a passage they love (see REGISTER_RETROSPECTIVE.md), the temptation is to refill its skeleton: same sentence order, same connectives, new nouns. That is a calque, and it reads as one, because it is the template problem again at a larger scale. Name the mechanics the passage uses, then rebuild them in a different order with a different connective set, a different montage device and a different landing shape. A useful test: lay your draft's sentence openers next to the model's. If more than two line up, rearrange.
+

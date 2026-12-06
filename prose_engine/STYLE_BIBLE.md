@@ -1,6 +1,6 @@
 # STYLE BIBLE — Night Angel Voice
 
-These are rules for drafting, rewriting and editing. **Read `CREATIVE_PARTNER.md` and `LINE_CRAFT.md` alongside them.** These rules describe the books' averages. Followed to the letter, they become a template of their own. The partner decides where to bend them.
+These are rules for drafting, rewriting and editing. **Read `CREATIVE_PARTNER.md` and `LINE_CRAFT.md` alongside them.** For a retrospective memory passage, `REGISTER_RETROSPECTIVE.md` overrides the rhythm, paragraph and interpretation rules here for that passage only. These rules describe the books' averages. Followed to the letter, they become a template of their own. The partner decides where to bend them.
 
 Each rule comes from `01_stylometric_baseline` (numbers), `02_craft_forensics` (mechanics) or `03_exemplar_bank` (models). Where a number is given, it is the measured baseline. **Targets are bands, not points.** One scene can sit at the edge of a band. A whole chapter should land inside.
 

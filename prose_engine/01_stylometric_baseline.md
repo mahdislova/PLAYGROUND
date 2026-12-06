@@ -1,6 +1,6 @@
 # 01 — Stylometric Baseline
 
-Generated 2026-12-06T13:42:36 by `analyze_metrics.py`. Sources: *Shadow's Edge* (73 chapters, 163,669 words), *The Way of Shadows* (67 chapters, 168,057 words).
+Generated 2026-12-06T14:03:32 by `analyze_metrics.py`. Sources: *Shadow's Edge* (73 chapters, 163,669 words), *The Way of Shadows* (67 chapters, 168,057 words).
 
 All counts are measured, not estimated. Method notes are at the end. The `chapter_bands` block in the JSON (p10–p90 across chapters) is what `audit_draft.py` scores against.
 

@@ -87,9 +87,14 @@ Sidlin Way is a catalog of borrowed exotic styles ("Ladeshian spires or Friaki p
 
 ---
 
-## What the chapter gets away with (and the engine still limits)
+## Narration that reads the room (loosened at the user's request)
 
-The aftermath explains subtext twice: "They'd been letting him win because they loved him… The men weren't just pained, they were in misery." Coming from the book's author, after a reveal, it reads as Solon's reading of the room. In pastiche, this is the first habit to multiply. **The engine keeps its budget of zero** for narrator-explained subtext. If you want the effect, give it to the POV as a question ("How does this boy command such loyalty?"), the way the chapter does a few lines later.
+The aftermath reads the subtext twice: "They'd been letting him win because they loved him… The men weren't just pained, they were in misery." This works because the reader has already seen the reveal and the reading adds something: the men's love and their misery are the motive and cost behind the losing. The engine first set this at zero. At the user's request it now allows **0–2 per ~3,000 words**, under three conditions:
+- the reader heard the subtext first
+- the reading adds a motive, cost or consequence
+- it is never a paraphrase of the line just spoken, and never a stock tic ("There it was.")
+
+The audit only counts the stock tics, and it allows two. A question in the POV's head ("How does this boy command such loyalty?") is still often the stronger tool.
 
 ---
 
@@ -98,4 +103,5 @@ The aftermath explains subtext twice: "They'd been letting him win because they 
 - **Declared set pieces.** Put `<!-- set-piece: banter — reason -->` on its own line in a draft. One per ~3,000 words. It covers up to two toppers and one short-volley run in the audit, and the reason is required. With the marker, ch. 7 scores **96.3** instead of 92.1. The marker is a stated decision: the audit prints it, and a set piece with no reason gets flagged.
 - **CREATIVE_PARTNER §3a: scene engines.** The verdict ladder, the withheld-riddle exposition, the private clock, the setup:payoff ratio and humiliation→grace join the variation ledger, rotated like the other tools.
 - **STYLE_BIBLE §4:** a banter duel can use long crafted insult lines. The winning topper is self-deprecating when it makes a friend.
+- **Narration that reads the subtext:** loosened from zero to 0–2 per ~3,000 words, under the conditions above.
 - **Exemplars:** A6 (the four-sentence fight), B6 (the insult duel), B7 (humiliation and grace), C6 (Sidlin Way).

@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-06T14:03:32",
+  "generated": "2026-12-06T14:16:56",
   "sources": [
     {
       "file": "Shadow's Edge - Brent Weeks.epub",
@@ -184,10 +184,15 @@
     "felt_plus_emotion_per_1k": 0.04,
     "of_chains_per_1k": 0.08,
     "generic_verbs_per_1k": 4.24,
+    "named_emotion_per_1k": 0.2,
+    "it_seemed_per_1k": 0.11,
+    "rationed_ai_words_per_1k": 0.08,
     "weak_intensifiers_narration_per_1k": 3.71,
     "weak_intensifiers_dialogue_per_1k": 6.09,
     "weak_paragraph_endings_pct": 15.6,
     "nonvisual_senses_count": 4,
+    "participle_pileups_per_1k": 0.27,
+    "participle_openers_per_1k": 0.58,
     "top_50_verbs_narration": [
       [
         "said",
@@ -1241,10 +1246,15 @@
         "felt_plus_emotion_per_1k": 0.04,
         "of_chains_per_1k": 0.06,
         "generic_verbs_per_1k": 4.09,
+        "named_emotion_per_1k": 0.16,
+        "it_seemed_per_1k": 0.1,
+        "rationed_ai_words_per_1k": 0.08,
         "weak_intensifiers_narration_per_1k": 3.47,
         "weak_intensifiers_dialogue_per_1k": 6.14,
         "weak_paragraph_endings_pct": 15.0,
-        "nonvisual_senses_count": 4
+        "nonvisual_senses_count": 4,
+        "participle_pileups_per_1k": 0.29,
+        "participle_openers_per_1k": 0.48
       }
     },
     {
@@ -1419,10 +1429,15 @@
         "felt_plus_emotion_per_1k": 0.04,
         "of_chains_per_1k": 0.1,
         "generic_verbs_per_1k": 4.37,
+        "named_emotion_per_1k": 0.23,
+        "it_seemed_per_1k": 0.12,
+        "rationed_ai_words_per_1k": 0.08,
         "weak_intensifiers_narration_per_1k": 3.95,
         "weak_intensifiers_dialogue_per_1k": 6.04,
         "weak_paragraph_endings_pct": 16.18,
-        "nonvisual_senses_count": 4
+        "nonvisual_senses_count": 4,
+        "participle_pileups_per_1k": 0.26,
+        "participle_openers_per_1k": 0.68
       }
     }
   ],
@@ -1990,6 +2005,66 @@
       "p90": 4,
       "min": 1,
       "max": 4
+    },
+    "named_emotion_per_1k": {
+      "n": 136,
+      "mean": 0.19,
+      "median": 0.0,
+      "stdev": 0.33,
+      "p10": 0.0,
+      "p25": 0.0,
+      "p75": 0.35,
+      "p90": 0.62,
+      "min": 0.0,
+      "max": 1.72
+    },
+    "it_seemed_per_1k": {
+      "n": 136,
+      "mean": 0.09,
+      "median": 0.0,
+      "stdev": 0.2,
+      "p10": 0.0,
+      "p25": 0.0,
+      "p75": 0.0,
+      "p90": 0.43,
+      "min": 0.0,
+      "max": 0.93
+    },
+    "rationed_ai_words_per_1k": {
+      "n": 136,
+      "mean": 0.07,
+      "median": 0.0,
+      "stdev": 0.23,
+      "p10": 0.0,
+      "p25": 0.0,
+      "p75": 0.0,
+      "p90": 0.31,
+      "min": 0.0,
+      "max": 2.09
+    },
+    "participle_pileups_per_1k": {
+      "n": 136,
+      "mean": 0.26,
+      "median": 0.0,
+      "stdev": 0.34,
+      "p10": 0.0,
+      "p25": 0.0,
+      "p75": 0.53,
+      "p90": 0.74,
+      "min": 0.0,
+      "max": 1.32
+    },
+    "participle_openers_per_1k": {
+      "n": 136,
+      "mean": 0.57,
+      "median": 0.4,
+      "stdev": 0.69,
+      "p10": 0.0,
+      "p25": 0.0,
+      "p75": 0.72,
+      "p90": 1.6,
+      "min": 0.0,
+      "max": 3.24
     }
   }
 }

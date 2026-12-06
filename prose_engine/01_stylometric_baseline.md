@@ -1,6 +1,6 @@
 # 01 — Stylometric Baseline
 
-Generated 2026-12-06T14:03:32 by `analyze_metrics.py`. Sources: *Shadow's Edge* (73 chapters, 163,669 words), *The Way of Shadows* (67 chapters, 168,057 words).
+Generated 2026-12-06T14:16:56 by `analyze_metrics.py`. Sources: *Shadow's Edge* (73 chapters, 163,669 words), *The Way of Shadows* (67 chapters, 168,057 words).
 
 All counts are measured, not estimated. Method notes are at the end. The `chapter_bands` block in the JSON (p10–p90 across chapters) is what `audit_draft.py` scores against.
 
@@ -131,6 +131,11 @@ Filter-word breakdown (per 1,000 words): felt 0.97, feel 0.48, feels 0.02, feeli
 | generic_verbs_per_1k | 2.27 | 4.09 | 6.49 |
 | weak_paragraph_endings_pct | 10.0 | 15.35 | 21.43 |
 | nonvisual_senses_count | 2 | 3.0 | 4 |
+| named_emotion_per_1k | 0.0 | 0.0 | 0.62 |
+| it_seemed_per_1k | 0.0 | 0.0 | 0.43 |
+| rationed_ai_words_per_1k | 0.0 | 0.0 | 0.31 |
+| participle_pileups_per_1k | 0.0 | 0.0 | 0.74 |
+| participle_openers_per_1k | 0.0 | 0.4 | 1.6 |
 
 ## 6. Device ledger (signature moves per 10k words, whole corpus)
 
@@ -159,6 +164,11 @@ These are the voice's recognisable moves. Each is fine in its place; a draft tha
 | of_chains_per_1k | 0.08 |
 | generic_verbs_per_1k | 4.24 |
 | weak_paragraph_endings_pct | 15.6 |
+| named_emotion_per_1k | 0.2 |
+| it_seemed_per_1k | 0.11 |
+| rationed_ai_words_per_1k | 0.08 |
+| participle_pileups_per_1k | 0.27 |
+| participle_openers_per_1k | 0.58 |
 
 Weak intensifiers = very/really/just/slightly/suddenly/quite/somewhat/rather/totally/utterly/truly/extremely/incredibly. Weak paragraph ending = last word is a function word (it, of, to, up, there, them…) or an -ly adverb. Every source chapter uses at least two non-visual senses (sound, smell, touch/temperature, taste).
 

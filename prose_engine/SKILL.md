@@ -12,9 +12,11 @@ Be honest about what it is. The engine is built from published Brent Weeks novel
 ## 1. Load before writing (every time)
 
 1. **Read `prose_engine/STYLE_BIBLE.md` in full.** It holds the rules and target bands.
+0. **Read `prose_engine/INFLUENCES.md` §4 (the blend in one page) and §2's precedence list.** The base is the measured Night Angel voice. Influences the user has merged in (I1 line craft, I2 the retrospective register, I3 the Gyre gate scene engines, I4 dialogue/status/dual-track tension, and later ones in `prose_engine/influences/`) shape it into the user's own blend. If the user sets a dial ("more banter", "pure Weeks", "go full retrospective"), apply it and name it in the delivery note.
 1a. **Read `prose_engine/CREATIVE_PARTNER.md` in full.** The partner is the inner writer that keeps the prose human and varied. Rules followed to the letter become a template, and the partner decides where to bend them. It outranks the bible and the audit whenever it can name a reason (never on banned phrases or canon).
 1b. **Read `prose_engine/LINE_CRAFT.md` in full.** It sets each sentence's intention: specific nouns and verbs, no distancing frames, earned modifiers, punctuation that means something, stressed endings, friction inside lines, two non-visual senses per scene, and paragraphs that frame, escalate and land.
-1c. **If any passage is retrospective** (a narrator looking back, compressing weeks or years into a paragraph, working out what a person or a moment meant), **read `prose_engine/REGISTER_RETROSPECTIVE.md` in full.** That passage runs on its own register: long cumulative sentences, a connective spine, owned interpretation, a ring back to the opening object, and a landing on the heaviest word. It overrides the bible's rhythm rules for that passage only. Never copy the reference passage's sentence order.
+1c. **Read `prose_engine/influences/I4_dialogue_status_tension.md`** for any scene with a key exchange, since its merged rules (status contests, the beat ratio, silence, the anti-AI pass) apply everywhere.
+1d. **If any passage is retrospective** (a narrator looking back, compressing weeks or years into a paragraph, working out what a person or a moment meant), **read `prose_engine/REGISTER_RETROSPECTIVE.md` in full.** That passage runs on its own register: long cumulative sentences, a connective spine, owned interpretation, a ring back to the opening object, and a landing on the heaviest word. It overrides the bible's rhythm rules for that passage only. Never copy the reference passage's sentence order.
 2. **Read `prose_engine/03_exemplar_bank.md`.** It has the anchors, key lines and annotations, organized by mode:
    - A: kinetic
    - B: subtext dialogue
@@ -81,6 +83,14 @@ You may not deliver prose until all three passes are done.
 - **To make the engine match the user's own voice,** put their chapters in `manuscripts/` (alone, or alongside the Weeks books for a blend) and re-run. Then revise STYLE_BIBLE numbers that drift.
 - **If an exemplar anchor breaks** (a different EPUB edition), `extract_exemplars.py --check` names it. Fix the anchor strings in that script.
 
+- **Adding an influence.** When the user pastes a guide, passage or chapter and asks to add or incorporate it, follow `prose_engine/INFLUENCES.md` §2:
+  1. Store it in `prose_engine/influences/` using `_TEMPLATE.md`. A copyrighted passage gets anchors and short quotes only.
+  2. Analyse what makes it work, starting with whatever the user asked first.
+  3. Measure each rule against the books and mark it ADOPTED, EXTENDS, MERGED, REGISTER or DECLINED. MERGED rules are hybrids, not wins for either side.
+  4. Add audit checks for what can be measured, and re-run the source chapters. They should stay at roughly 83–100 with a median around 95 unless a drift is deliberate.
+  5. Wire it into the owning layer, SYSTEM_PROMPT.md and this skill, and update INFLUENCES.md §1, §3 and §4.
+- **Loosening or tightening a rule** at the user's request: change it everywhere it's stated (the bible, partner, system prompt, audit), and log it in the INFLUENCES.md §3 drift table.
+
 ## 6. Portable use
 
-For Claude Projects or API pipelines with no file access, paste the block in `prose_engine/SYSTEM_PROMPT.md`. It packs the rules, the creative-partner protocol, original demonstration passages and the self-critique checklist into about 3,300 tokens.
+For Claude Projects or API pipelines with no file access, paste the block in `prose_engine/SYSTEM_PROMPT.md`. It packs the rules, the creative-partner protocol, original demonstration passages and the self-critique checklist into about 4,500 tokens.

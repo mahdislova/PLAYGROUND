@@ -53,13 +53,15 @@ Never vary sentence length at random. **Match syntax and punctuation to the char
 |---|---|---|
 | **Period** | Hard stop: finality, shock, stubbornness, emotional shutdown. | the default |
 | **Em-dash** | Interruption, an intrusive thought, a sliding pivot, breathless urgency. | 1.8–6.4 |
-| **Semicolon** | Controlled, analytical link between two tightly joined clauses. | 0–1.3: rare, so it belongs to analytical minds and moments of cold assessment |
+| **Semicolon** | Controlled, analytical link between two tightly joined clauses, or an **ironic** one where the juxtaposition is the joke or the judgment (I4). | 0–1.3: rare, so it belongs to analytical minds and moments of cold assessment; one or two per chapter |
 | **Comma run and "and… and…"** | Gathering momentum, overwhelm, obsessive listing, hypnotic flow. | about 1–2 overload chains per chapter |
 
 **Rhythm:**
 - **Alternate** winding, hypnotic subordinate clauses with clipped, punchy statements. Do it because the character's state changed, not to hit a number.
 - **Control endings.** End on a stressed syllable (a noun, a strong verb, an image) for impact and certainty. End on an unstressed syllable or a trailing clause for hesitation, vulnerability or creeping dread.
   - **Measured:** only **15.6%** of the books' paragraphs end on a function word or an -ly adverb. Most paragraphs land on stressed words. The audit lists weak endings so you can check that each one is meant.
+- **Scansion (merged with I4).** Stressed endings are the default. Unstressed endings are the varied note: use them at least once a page, for trailing, hesitation, softness or dread. Save two or three hard-stressed short sentences in a row for verdicts and impacts.
+- **No participle pile-ups (I4).** "Running down the street, shouting his name, feeling the cold…" is an AI tic. The books do it about once per 3,700 words. Keep it to one per chapter, and keep sentences that open on an *-ing* phrase under ~1.6 per 1,000 words. The audit flags both.
 - **Cut dead prepositional clutter** so long sentences keep their momentum. "Of the X of the Y" chains: 0.08 per 1,000 words in the books.
 - **Read it aloud.** A sentence should have a shape a voice can carry: rising toward its stressed word, or falling away on purpose. If you run out of breath before the meaning lands, restructure.
 
@@ -74,7 +76,7 @@ Never vary sentence length at random. **Match syntax and punctuation to the char
 
 - **The paragraph handoff** (for paragraphs of two or more sentences; the books' one-sentence paragraphs are turns in their own right):
   1. **Frame.** Open with a sentence that sets the scale, the physical orientation or the emotional premise.
-  2. **Escalate or pivot.** Each following sentence moves the beat on: progression, contrast, clarification, or a shift in scale (zoom into a small detail, or pull back to a wide truth).
+  2. **Escalate or pivot.** Each following sentence moves the beat on. Test each join against the four handoffs (I4): **escalation, contradiction, clarification, or a shift in zoom** (into a small detail, or out to a wide truth). A join that is none of these is probably filler.
   3. **Land.** End on an image, an action or a turn in the subtext that pushes into the next beat. **Never end on a flat summary of what just happened.**
 
 ---

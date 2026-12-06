@@ -12,10 +12,12 @@ This engine is measured from *The Way of Shadows* and *Shadow's Edge* (Brent Wee
 | `extract_exemplars.py` | Resolves those anchors against your own EPUBs into `exemplars_full.local.md` (git-ignored). |
 | `STYLE_BIBLE.md` | The rulebook: behavioral constraints with numeric bands, plus the three-pass verification. |
 | `LINE_CRAFT.md` | Sentence-level tension: specificity, distance, earned modifiers, punctuation as meaning, stressed endings, friction inside lines, paragraph handoff, sensory friction. Each rule is reconciled against the measured books. |
+| `INFLUENCES.md` | The registry of everything merged into the base voice, the merge protocol (ADOPTED / EXTENDS / MERGED / REGISTER / DECLINED), precedence, dials, the drift log, and **the blend in one page**. Start here. |
+| `influences/` | One file per new influence (I4 onward), plus `_TEMPLATE.md`. I4: dialogue, status and dual-track tension. |
 | `REGISTER_RETROSPECTIVE.md` | A second register for memory passages, built from a reference passage the user supplied: ring structure, concrete-before-abstract, cumulative cascades, a connective spine, owned interpretation, and landing on the heaviest word. It has its own audit checks (`--register retrospective`) and an original demonstration. |
 | `register_retrospective.py` | The structural checks for that register, used by `audit_draft.py`. |
 | `CREATIVE_PARTNER.md` | The inner writer: voice cards, a variation ledger, a device budget and a sense check, so following the rules doesn't become a template of its own. |
-| `SYSTEM_PROMPT.md` | A paste-anywhere master prompt (about 4,000 tokens) with the creative-partner protocol, original demonstration passages and a self-critique checklist. |
+| `SYSTEM_PROMPT.md` | A paste-anywhere master prompt (about 4,500 tokens) with the creative-partner protocol, original demonstration passages and a self-critique checklist. |
 | `SKILL.md` | A Claude Code Skill, mirrored at `.claude/skills/my-prose-engine/SKILL.md`. |
 | `audit_draft.py` | Linter. Scores a draft from 0 to 100 against the baseline, including dialogue shape (spoken-line length, clipped volleys, comeback toppers), and keeps a device ledger that flags signature moves used as a template. |
 | `textio.py` | Shared loader for EPUB, TXT and MD. |
@@ -51,8 +53,8 @@ python3 prose_engine/analyze_metrics.py manuscripts/
 
 | Text | Audit score |
 |---|---|
-| 136 source chapters of 800+ words (in-sample) | 83–100, median 95.3 |
-| The `SYSTEM_PROMPT.md` demonstration passages | 98.9 |
+| 136 source chapters of 800+ words (in-sample) | 83–100, median 95.2 |
+| The `SYSTEM_PROMPT.md` demonstration passages (all four, one file) | 95.4 |
 | First sample chapter (robotic dialogue), before the dialogue checks existed | 98 then, 82.7 now |
 | Rewritten sample chapter after the dialogue fix and the line-craft passes | 97.6 |
 | A typical generic AI fantasy passage | 55 (17 banned-phrase hits) |

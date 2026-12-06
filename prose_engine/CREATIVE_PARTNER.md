@@ -65,7 +65,7 @@ Keep this running across the scenes of a chapter, and across chapters in a sessi
 | "It wasn't X. It was Y." | 0–1 |
 | "and… and… and…" overload chain | 1–2 |
 | italic one-line thought | 1–3 |
-| narrator explaining the subtext ("There it was.") | 0 |
+| narrator reading the subtext (the POV's read of the room after a reveal) | 0–2, never right after the line it explains, never "There it was." |
 | scene ending on two short sentences | at most 1 in 3 scenes (the books: 41 of 140 chapters) |
 
 ## 3a. Scene engines and set pieces
@@ -76,7 +76,7 @@ From the Gyre gate case study (`04_case_study_gyre_gate.md`). Each one is an eng
 |---|---|
 | **Verdict ladder** | The POV judges a newcomer two or three times in one scene, and each verdict is overturned by what the newcomer does. The last revision comes from an action. |
 | **Withheld riddle** | Information has to be delivered, so give it to someone who enjoys withholding it. The POV pries it out line by line ("gone and not gone"). |
-| **Private clock** | One private stake surfaces three or four times under a light scene, rising each time, and is settled by an action or a line, never by an announced decision. |
+| **Private clock** (default second track for every scene over ~800 words, I4) | One private stake surfaces three or four times under a light scene, rising each time, and is settled by an action or a line, never by an announced decision. |
 | **Setup ≫ fight** | For mastery, spend roughly ten times the fight's words on build-up, told through other people's reactions. The fight itself is a few verbs. |
 | **Humiliation → grace** | Test a character with a public loss. The response is the characterization; hold a silence instead of giving a speech. |
 | **Outsider's verdict** | Describe a place through someone who disapproves. A funny catalog lands on a verdict, then the judge gets complicated. |

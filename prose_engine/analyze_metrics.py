@@ -250,7 +250,17 @@ LC_PATTERNS = {
                          r"guilty|ashamed|lonely|excited|relieved|confused|overwhelmed|uneasy|calm|hopeful|hopeless)\b",
     "of_chains": r"\bof (?:the|a|an|his|her|their) \w+ of (?:the|a|an|his|her|their)\b",
     "generic_verbs": r"\b(?:walked|went|moved|looked|got)\b",
+    # named emotion without "felt" (felt+emotion is above): "was terrified", "grew angry"
+    "named_emotion": r"\b(?:was|were|grew|became|looked)\s+(?:so\s+|very\s+|suddenly\s+)?(?:ashamed|terrified|angry|furious|sad|"
+                     r"afraid|scared|embarrassed|nervous|guilty|jealous|happy|anxious|frightened|humiliated|relieved|horrified)\b",
+    "it_seemed": r"\bit seemed\b",
+    # words LLM prose overuses that the books use literally and rarely (about 2 per 100k words each)
+    "rationed_ai_words": r"\b(?:linger(?:s|ed|ing)?|echo(?:es|ed|ing)?|tapestr(?:y|ies))\b",
 }
+# participial phrases: ", running…" trailing a clause, or a sentence opening on "Running…,"
+PARTICIPLE_TRAIL = re.compile(r",\s+(?:\w+ly\s+)?(?!during|nothing|something|anything|everything|morning|evening|king|thing|"
+                              r"string|ring|wing|bring|sing|sting|spring|swing|cling|sling|being)[a-z]{2,}ing\b")
+PARTICIPLE_OPEN = re.compile(r"^(?!During|Nothing|Something|Anything|Everything|Morning|Evening|King|Thing|Being)[A-Z][a-z]+ing\b[^,.!?]{0,60},")
 WEAK_END_WORDS = set("it of to up there then in on at for with by from him her them me us you that this the a an and but or as "
                      "out off down over".split())
 SENSE_LEX = {
@@ -289,6 +299,9 @@ def line_craft_stats(paragraphs: list[str]) -> dict:
             ends.append(last in WEAK_END_WORDS or (last.endswith("ly") and len(last) > 4))
     out["weak_paragraph_endings_pct"] = pct(sum(ends), len(ends))
     out["nonvisual_senses_count"] = len(senses_present("\n\n".join(paragraphs)))
+    sents = [s for p in paragraphs for s in split_sentences(norm(p))]
+    out["participle_pileups_per_1k"] = per_k(sum(1 for s in sents if len(PARTICIPLE_TRAIL.findall(s)) >= 2), n_words)
+    out["participle_openers_per_1k"] = per_k(sum(1 for s in sents if PARTICIPLE_OPEN.match(s.lstrip("“\"'*"))), n_words)
     return out
 
 
@@ -487,7 +500,8 @@ def chapter_bands(chapters: list[tuple[str, list[str]]]) -> dict:
             "comeback_toppers_per_10k_words"] + [f"devices_per_10k_words.{k}" for k in DEVICES] + [
                 "weak_intensifiers_narration_per_1k", "weak_intensifiers_dialogue_per_1k", "redundant_modifiers_per_1k",
                 "filter_constructions_per_1k", "felt_plus_emotion_per_1k", "of_chains_per_1k", "generic_verbs_per_1k",
-                "weak_paragraph_endings_pct", "nonvisual_senses_count"]
+                "weak_paragraph_endings_pct", "nonvisual_senses_count", "named_emotion_per_1k", "it_seemed_per_1k",
+                "rationed_ai_words_per_1k", "participle_pileups_per_1k", "participle_openers_per_1k"]
     vals = {k: [] for k in keys}
     for _, paras in chapters:
         if sum(len(words(p)) for p in paras) < 800:
@@ -613,7 +627,8 @@ def md_report(report: dict) -> str:
     a("|---|---|")
     for k in ["weak_intensifiers_narration_per_1k", "weak_intensifiers_dialogue_per_1k", "redundant_modifiers_per_1k",
               "filter_constructions_per_1k", "felt_plus_emotion_per_1k", "of_chains_per_1k", "generic_verbs_per_1k",
-              "weak_paragraph_endings_pct"]:
+              "weak_paragraph_endings_pct", "named_emotion_per_1k", "it_seemed_per_1k", "rationed_ai_words_per_1k",
+              "participle_pileups_per_1k", "participle_openers_per_1k"]:
         a(f"| {k} | {c[k]} |")
     a("\nWeak intensifiers = very/really/just/slightly/suddenly/quite/somewhat/rather/totally/utterly/truly/extremely/incredibly. "
       "Weak paragraph ending = last word is a function word (it, of, to, up, there, them…) or an -ly adverb. "

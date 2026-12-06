@@ -49,8 +49,8 @@ from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
-from analyze_metrics import (LC_PATTERNS, QUOTE_RE, WEAK_END_WORDS, compute_metrics, device_stats,  # noqa: E402
-                             senses_present, split_sentences, words)
+from analyze_metrics import (LC_PATTERNS, PARTICIPLE_OPEN, PARTICIPLE_TRAIL, QUOTE_RE, WEAK_END_WORDS,  # noqa: E402
+                             compute_metrics, device_stats, senses_present, split_sentences, words)
 import textio  # noqa: E402
 import register_retrospective  # noqa: E402
 
@@ -175,6 +175,7 @@ BANNED = [
     (r"\b(?:barely|only) above a whisper\b", "'barely above a whisper'"),
     (r"\bsent (?:a )?shivers? down\b", "'sent shivers down'"),
     (r"\b(?:unspoken|silent) (?:understanding|promise|question)\b", "'unspoken understanding/promise'"),
+    (r"\bunspoken\b(?! (?:understanding|promise|question))", "'unspoken' (0 uses in 330k words of the books)"),
     (r"\b(?:a|the) (?:dance|ballet) of\b", "'a dance of'"),
     (r"\bintricate\b", "'intricate'"),
     (r"\bkaleidoscope\b", "'kaleidoscope'"),
@@ -234,6 +235,14 @@ def line_flags(text: str) -> list[str]:
         narr = QUOTE_RE.sub(" ", low)
         for m in re.finditer(LC_PATTERNS["weak_intensifiers"], narr, re.I):
             flags.append(f"L{i}: intensifier in narration '{m.group(0)}' — keep only if it's the POV's idiom")
+        for m in re.finditer(LC_PATTERNS["named_emotion"], narr, re.I):
+            flags.append(f"L{i}: named emotion '{m.group(0)}' (books: about 1 per 5,000 words) — keep only if naming it does "
+                         "work (denial, irony, the POV's own blunt word); otherwise show the behavior")
+        for m in re.finditer(LC_PATTERNS["it_seemed"], narr, re.I):
+            flags.append(f"L{i}: 'it seemed' — fine for real uncertainty; if the POV can perceive it, put it on the page directly")
+        for m in re.finditer(LC_PATTERNS["rationed_ai_words"], low, re.I):
+            flags.append(f"L{i}: rationed word '{m.group(0)}' (books: ~2 per 100k, literal only) — "
+                         "literal use is fine once; figurative use is an AI tic")
     # sentence-level checks
     paras = [p for p in re.split(r"\n\s*\n", text) if p.strip()]
     sents = [s for p in paras for s in split_sentences(re.sub(r"\s+", " ", p))]
@@ -253,6 +262,16 @@ def line_flags(text: str) -> list[str]:
             i += 5
         else:
             i += 1
+    openers = 0
+    for j, s in enumerate(sents):
+        if len(PARTICIPLE_TRAIL.findall(s)) >= 2:
+            flags.append(f"Participle pile-up at sentence {j + 1}: “{s[:80]}…” (books: about 1 per 3,700 words) — "
+                         "give one of the actions its own verb or sentence")
+        if PARTICIPLE_OPEN.match(s.lstrip("“\"'*")):
+            openers += 1
+    if openers > max(2, round(1.6 * n_words / 1000)):
+        flags.append(f"{openers} sentences open on an -ing phrase ('Turning, he…'); the books' ceiling is about 1.6 per "
+                     "1,000 words — recast some as plain subject-verb")
     for j, s in enumerate(sents):
         if lens[j] >= 40:
             flags.append(f"40+ word sentence ({lens[j]}w) at sentence {j + 1}: “{s[:70]}…” — fine only as an overload chain")
@@ -355,6 +374,8 @@ def audit(path: Path, baseline: dict) -> dict:
     for dk, rate in dev["devices_per_10k_words"].items():
         band = bands.get(f"devices_per_10k_words.{dk}", {})
         cap = max(band.get("p90", 0) or 0, 2 * corpus_dev.get(dk, 0), 10000.0 / max(m["words"], 1))  # allow one use
+        if dk == "narrator_explains_subtext":  # loosened: 2 per ~3,000 words (CREATIVE_PARTNER §3)
+            cap = max(cap, 10000.0 * max(2, m["words"] / 1500) / max(m["words"], 1))
         cnt = dev["device_counts"][dk]
         over = rate > cap and cnt >= 2
         ledger.append({"device": dk, "count": cnt, "per_10k": rate, "books_per_10k": corpus_dev.get(dk, 0),

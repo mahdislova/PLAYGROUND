@@ -150,6 +150,91 @@ def split_dialogue(para: str) -> tuple[str, str]:
     return dlg, nar
 
 
+DLG_STOP = set("""the a an i you it to of and is that he she was in my your me not no be do don't it's i'm what
+""".split())
+
+
+def _content(u: str) -> set:
+    return {w.lower().strip(".,?!—…*'\"") for w in u.split()} - DLG_STOP - {""}
+
+
+def dialogue_line_stats(paragraphs: list[str]) -> dict:
+    """Spoken-line shape: length per dialogue paragraph, short-volley runs, comeback toppers."""
+    seq = []  # (paragraph index, utterance text)
+    for i, para in enumerate(paragraphs):
+        u = " ".join(QUOTE_RE.findall(para)).replace("“", "").replace("”", "").replace('"', "")
+        if u.strip():
+            seq.append((i, u))
+    lens = [len(words(u)) for _, u in seq]
+    runs = cur = 0
+    prev = -2
+    for (i, u), n in zip(seq, lens):
+        if n <= 5:
+            cur = cur + 1 if i == prev + 1 else 1
+            if cur == 4:
+                runs += 1
+        else:
+            cur = 0
+        prev = i
+    toppers = sum(1 for (i, a), (j, b) in zip(seq, seq[1:])
+                  if j == i + 1 and len(words(a)) <= 6 and len(words(b)) <= 6 and _content(a) & _content(b))
+    n_words = sum(len(words(p)) for p in paragraphs) or 1
+    nl = len(lens) or 1
+    return {
+        "dialogue_line_words": dist_summary(lens),
+        "pct_dialogue_lines_le5_words": pct(sum(1 for n in lens if n <= 5), nl),
+        "pct_dialogue_lines_ge15_words": pct(sum(1 for n in lens if n >= 15), nl),
+        "dialogue_lines_question_pct": pct(sum(1 for _, u in seq if "?" in u), nl),
+        "short_volley_runs_per_10k_words": round(10000.0 * runs / n_words, 2),
+        "comeback_toppers_per_10k_words": round(10000.0 * toppers / n_words, 2),
+    }
+
+
+DEVICES = {
+    # signature moves that turn into a template when overused; rates per 10k words
+    "the_way_comparison": r"\bthe way (?:you|a|an|people|men|women|he|she|they|big|one|someone|somebody|shops)\b",
+    "which_was_sting": r", which was (?:worse|exactly|the|what|a|all|why)\b",
+    "anaphora_fragment_triple": None,   # 3 consecutive sentences, same first word, each <= 4 words
+    "polysyndeton_chain": None,         # one sentence with 4+ " and "
+    "italic_only_paragraph": None,      # whole paragraph is an italic thought
+    "two_short_sentence_close": None,   # section/scene ends on two sentences of <= 8 words
+    "narrator_explains_subtext": r"\b(?:There it was|It wasn't a question|wasn't a question, so|didn't answer it|which was the point|"
+                                 r"she'd been waiting for (?:it|that)|he'd been waiting for (?:it|that))\b",
+    "not_x_but_y": r"\b(?:It|This|That) (?:wasn't|was not|isn't)\b[^.?!]{0,60}[.?!] (?:It|This|That) was\b",
+}
+
+
+def device_stats(paragraphs: list[str], section_breaks: list[int] | None = None) -> dict:
+    n_words = sum(len(words(p)) for p in paragraphs) or 1
+    counts = {k: 0 for k in DEVICES}
+    text = "\n\n".join(paragraphs)
+    for k, pat in DEVICES.items():
+        if pat:
+            counts[k] = len(re.findall(pat, norm(text)))
+    sents_all = []
+    for para in paragraphs:
+        ss = split_sentences(para)
+        sents_all.extend(ss)
+        for s_ in ss:
+            if len(re.findall(r"\band\b", s_)) >= 4:
+                counts["polysyndeton_chain"] += 1
+        if re.fullmatch(r"\*[^*]+\*[.!?]?", para.strip()):
+            counts["italic_only_paragraph"] += 1
+    for a, b, c in zip(sents_all, sents_all[1:], sents_all[2:]):
+        wa, wb, wc = words(a), words(b), words(c)
+        if wa and wb and wc and max(len(wa), len(wb), len(wc)) <= 4 and wa[0] == wb[0] == wc[0]:
+            counts["anaphora_fragment_triple"] += 1
+    ends = section_breaks or []
+    ends = sorted(set(ends + [len(paragraphs) - 1]))
+    for idx in ends:
+        if 0 <= idx < len(paragraphs):
+            ss = split_sentences(paragraphs[idx])
+            if len(ss) >= 2 and all(len(words(x)) <= 8 for x in ss[-2:]):
+                counts["two_short_sentence_close"] += 1
+    return {"devices_per_10k_words": {k: round(10000.0 * v / n_words, 2) for k, v in counts.items()},
+            "device_counts": counts}
+
+
 # --------------------------------------------------------------------------
 # Core metric computation (shared with audit_draft.py)
 # --------------------------------------------------------------------------
@@ -300,6 +385,8 @@ def compute_metrics(paragraphs: list[str], detail: bool = True) -> dict:
         "contractions_per_1k_dialogue_words": per_k(contractions_dlg, dlg_word_count),
         "contractions_per_1k_narration_words": per_k(contractions_nar, nar_word_count),
     }
+    m.update(dialogue_line_stats(paragraphs))
+    m.update(device_stats(paragraphs))
     if detail:
         verbs = Counter()
         sens = Counter()
@@ -336,7 +423,10 @@ def chapter_bands(chapters: list[tuple[str, list[str]]]) -> dict:
             "punctuation_per_1k_words.semicolon", "conjunction_openers_total_pct", "sttr_1000",
             "contractions_per_1k_dialogue_words", "similes_per_1k_words", "exclamations_per_1k_words",
             "dialogue_tag_distribution_pct.said_asked", "dialogue_tag_distribution_pct.action_beat",
-            "dialogue_tag_distribution_pct.untagged", "italic_spans_per_1k_words", "mean_adjacent_length_delta"]
+            "dialogue_tag_distribution_pct.untagged", "italic_spans_per_1k_words", "mean_adjacent_length_delta",
+            "dialogue_line_words.mean", "dialogue_line_words.median", "pct_dialogue_lines_le5_words",
+            "pct_dialogue_lines_ge15_words", "dialogue_lines_question_pct", "short_volley_runs_per_10k_words",
+            "comeback_toppers_per_10k_words"] + [f"devices_per_10k_words.{k}" for k in DEVICES]
     vals = {k: [] for k in keys}
     for _, paras in chapters:
         if sum(len(words(p)) for p in paras) < 800:
@@ -434,6 +524,14 @@ def md_report(report: dict) -> str:
       f"action beat only **{d['action_beat']}%**, untagged **{d['untagged']}%**.")
     a(f"- Contractions: **{c['contractions_per_1k_dialogue_words']} per 1,000 dialogue words**, "
       f"**{c['contractions_per_1k_narration_words']} per 1,000 narration words** (narration contracts too — close third).")
+    dl = c["dialogue_line_words"]
+    a(f"- **Spoken line length** (words of speech per dialogue paragraph): mean **{dl['mean']}**, median **{dl['median']}**, "
+      f"p25 {dl['p25']}, p75 {dl['p75']}, p90 {dl['p90']}.")
+    a(f"- Spoken lines of 5 words or fewer: **{c['pct_dialogue_lines_le5_words']}%**; 15+ words: **{c['pct_dialogue_lines_ge15_words']}%**; "
+      f"lines containing a question: **{c['dialogue_lines_question_pct']}%**.")
+    a(f"- Short-volley runs (4+ consecutive dialogue paragraphs of ≤5 spoken words): **{c['short_volley_runs_per_10k_words']} per 10k words**.")
+    a(f"- Comeback toppers (two consecutive ≤6-word lines sharing a content word, e.g. \"They do that.\" / \"I know they do that.\"): "
+      f"**{c['comeback_toppers_per_10k_words']} per 10k words**.")
     a("- Speech verbs actually used: " + ", ".join(f"{w} ({n})" for w, n in c["speech_verbs_used"]) + "\n")
 
     a("## 5. Chapter-level tolerance bands (used by the audit)\n")
@@ -442,6 +540,13 @@ def md_report(report: dict) -> str:
     for k, v in report["chapter_bands"].items():
         if v:
             a(f"| {k} | {v['p10']} | {v['median']} | {v['p90']} |")
+    a("\n## 6. Device ledger (signature moves per 10k words, whole corpus)\n")
+    a("These are the voice's recognisable moves. Each is fine in its place; a draft that uses any of them far above the "
+      "books' rate reads as a template. The audit flags anything above the chapter p90.\n")
+    a("| Device | per 10k words |")
+    a("|---|---|")
+    for k, v in c["devices_per_10k_words"].items():
+        a(f"| {k} | {v} |")
     a("\n## Method notes\n")
     a("- Text comes from the EPUB spine (chapters, prologue, epilogue only; front matter, maps, teaser excluded). "
       "`<em>` is kept as `*italics*`.")

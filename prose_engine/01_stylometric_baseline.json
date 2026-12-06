@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-06T01:35:28",
+  "generated": "2026-12-06T07:33:52",
   "sources": [
     {
       "file": "Shadow's Edge - Brent Weeks.epub",
@@ -141,6 +141,43 @@
     },
     "contractions_per_1k_dialogue_words": 60.38,
     "contractions_per_1k_narration_words": 26.64,
+    "dialogue_line_words": {
+      "n": 5526,
+      "mean": 17.21,
+      "median": 9.0,
+      "stdev": 24.3,
+      "p10": 2,
+      "p25": 4,
+      "p75": 19,
+      "p90": 43,
+      "min": 1,
+      "max": 296
+    },
+    "pct_dialogue_lines_le5_words": 34.22,
+    "pct_dialogue_lines_ge15_words": 32.5,
+    "dialogue_lines_question_pct": 34.42,
+    "short_volley_runs_per_10k_words": 0.63,
+    "comeback_toppers_per_10k_words": 1.9,
+    "devices_per_10k_words": {
+      "the_way_comparison": 0.66,
+      "which_was_sting": 0.09,
+      "anaphora_fragment_triple": 0.45,
+      "polysyndeton_chain": 1.57,
+      "italic_only_paragraph": 5.06,
+      "two_short_sentence_close": 0.0,
+      "narrator_explains_subtext": 0.12,
+      "not_x_but_y": 0.42
+    },
+    "device_counts": {
+      "the_way_comparison": 22,
+      "which_was_sting": 3,
+      "anaphora_fragment_triple": 15,
+      "polysyndeton_chain": 52,
+      "italic_only_paragraph": 168,
+      "two_short_sentence_close": 0,
+      "narrator_explains_subtext": 4,
+      "not_x_but_y": 14
+    },
     "top_50_verbs_narration": [
       [
         "said",
@@ -1150,7 +1187,44 @@
           "untagged": 25.57
         },
         "contractions_per_1k_dialogue_words": 57.72,
-        "contractions_per_1k_narration_words": 27.23
+        "contractions_per_1k_narration_words": 27.23,
+        "dialogue_line_words": {
+          "n": 2674,
+          "mean": 16.32,
+          "median": 8.0,
+          "stdev": 22.87,
+          "p10": 2,
+          "p25": 4,
+          "p75": 18,
+          "p90": 40,
+          "min": 1,
+          "max": 258
+        },
+        "pct_dialogue_lines_le5_words": 35.49,
+        "pct_dialogue_lines_ge15_words": 30.52,
+        "dialogue_lines_question_pct": 36.28,
+        "short_volley_runs_per_10k_words": 0.43,
+        "comeback_toppers_per_10k_words": 1.71,
+        "devices_per_10k_words": {
+          "the_way_comparison": 0.73,
+          "which_was_sting": 0.12,
+          "anaphora_fragment_triple": 0.18,
+          "polysyndeton_chain": 1.77,
+          "italic_only_paragraph": 5.19,
+          "two_short_sentence_close": 0.0,
+          "narrator_explains_subtext": 0.0,
+          "not_x_but_y": 0.55
+        },
+        "device_counts": {
+          "the_way_comparison": 12,
+          "which_was_sting": 2,
+          "anaphora_fragment_triple": 3,
+          "polysyndeton_chain": 29,
+          "italic_only_paragraph": 85,
+          "two_short_sentence_close": 0,
+          "narrator_explains_subtext": 0,
+          "not_x_but_y": 9
+        }
       }
     },
     {
@@ -1281,7 +1355,44 @@
           "untagged": 31.94
         },
         "contractions_per_1k_dialogue_words": 62.64,
-        "contractions_per_1k_narration_words": 26.04
+        "contractions_per_1k_narration_words": 26.04,
+        "dialogue_line_words": {
+          "n": 2852,
+          "mean": 18.05,
+          "median": 9.0,
+          "stdev": 25.54,
+          "p10": 2,
+          "p25": 4,
+          "p75": 20,
+          "p90": 45,
+          "min": 1,
+          "max": 296
+        },
+        "pct_dialogue_lines_le5_words": 33.03,
+        "pct_dialogue_lines_ge15_words": 34.36,
+        "dialogue_lines_question_pct": 32.68,
+        "short_volley_runs_per_10k_words": 0.83,
+        "comeback_toppers_per_10k_words": 2.08,
+        "devices_per_10k_words": {
+          "the_way_comparison": 0.6,
+          "which_was_sting": 0.06,
+          "anaphora_fragment_triple": 0.71,
+          "polysyndeton_chain": 1.37,
+          "italic_only_paragraph": 4.94,
+          "two_short_sentence_close": 0.0,
+          "narrator_explains_subtext": 0.24,
+          "not_x_but_y": 0.3
+        },
+        "device_counts": {
+          "the_way_comparison": 10,
+          "which_was_sting": 1,
+          "anaphora_fragment_triple": 12,
+          "polysyndeton_chain": 23,
+          "italic_only_paragraph": 83,
+          "two_short_sentence_close": 0,
+          "narrator_explains_subtext": 4,
+          "not_x_but_y": 5
+        }
       }
     }
   ],
@@ -1561,6 +1672,186 @@
       "p90": 8.17,
       "min": 5.53,
       "max": 9.5
+    },
+    "dialogue_line_words.mean": {
+      "n": 136,
+      "mean": 16.86,
+      "median": 16.03,
+      "stdev": 6.59,
+      "p10": 9.86,
+      "p25": 12.07,
+      "p75": 20.33,
+      "p90": 26.79,
+      "min": 4,
+      "max": 41.75
+    },
+    "dialogue_line_words.median": {
+      "n": 136,
+      "mean": 9.16,
+      "median": 8.0,
+      "stdev": 3.81,
+      "p10": 6,
+      "p25": 7,
+      "p75": 10.0,
+      "p90": 13.5,
+      "min": 4,
+      "max": 39.5
+    },
+    "pct_dialogue_lines_le5_words": {
+      "n": 136,
+      "mean": 34.26,
+      "median": 34.5,
+      "stdev": 10.55,
+      "p10": 21.57,
+      "p25": 26.83,
+      "p75": 40.82,
+      "p90": 46.67,
+      "min": 7.14,
+      "max": 64.29
+    },
+    "pct_dialogue_lines_ge15_words": {
+      "n": 136,
+      "mean": 32.45,
+      "median": 32.17,
+      "stdev": 11.65,
+      "p10": 18.67,
+      "p25": 26.32,
+      "p75": 38.71,
+      "p90": 47.06,
+      "min": 0.0,
+      "max": 75.0
+    },
+    "dialogue_lines_question_pct": {
+      "n": 136,
+      "mean": 32.77,
+      "median": 33.33,
+      "stdev": 10.7,
+      "p10": 20.69,
+      "p25": 27.27,
+      "p75": 40.0,
+      "p90": 43.9,
+      "min": 0.0,
+      "max": 55.88
+    },
+    "short_volley_runs_per_10k_words": {
+      "n": 136,
+      "mean": 0.63,
+      "median": 0.0,
+      "stdev": 1.84,
+      "p10": 0.0,
+      "p25": 0.0,
+      "p75": 0.0,
+      "p90": 3.19,
+      "min": 0.0,
+      "max": 12.71
+    },
+    "comeback_toppers_per_10k_words": {
+      "n": 136,
+      "mean": 1.9,
+      "median": 0.0,
+      "stdev": 2.86,
+      "p10": 0.0,
+      "p25": 0.0,
+      "p75": 3.68,
+      "p90": 6.23,
+      "min": 0.0,
+      "max": 13.43
+    },
+    "devices_per_10k_words.the_way_comparison": {
+      "n": 136,
+      "mean": 0.71,
+      "median": 0.0,
+      "stdev": 1.78,
+      "p10": 0.0,
+      "p25": 0.0,
+      "p75": 0.0,
+      "p90": 3.58,
+      "min": 0.0,
+      "max": 7.83
+    },
+    "devices_per_10k_words.which_was_sting": {
+      "n": 136,
+      "mean": 0.11,
+      "median": 0.0,
+      "stdev": 0.79,
+      "p10": 0.0,
+      "p25": 0.0,
+      "p75": 0.0,
+      "p90": 0.0,
+      "min": 0.0,
+      "max": 6.85
+    },
+    "devices_per_10k_words.anaphora_fragment_triple": {
+      "n": 136,
+      "mean": 0.52,
+      "median": 0.0,
+      "stdev": 2.14,
+      "p10": 0.0,
+      "p25": 0.0,
+      "p75": 0.0,
+      "p90": 0.0,
+      "min": 0.0,
+      "max": 19.07
+    },
+    "devices_per_10k_words.polysyndeton_chain": {
+      "n": 136,
+      "mean": 1.68,
+      "median": 0.0,
+      "stdev": 2.99,
+      "p10": 0.0,
+      "p25": 0.0,
+      "p75": 3.09,
+      "p90": 6.48,
+      "min": 0.0,
+      "max": 18.63
+    },
+    "devices_per_10k_words.italic_only_paragraph": {
+      "n": 136,
+      "mean": 4.38,
+      "median": 0.0,
+      "stdev": 8.79,
+      "p10": 0.0,
+      "p25": 0.0,
+      "p75": 5.5,
+      "p90": 11.62,
+      "min": 0.0,
+      "max": 79.43
+    },
+    "devices_per_10k_words.two_short_sentence_close": {
+      "n": 136,
+      "mean": 1.26,
+      "median": 0.0,
+      "stdev": 2.16,
+      "p10": 0.0,
+      "p25": 0.0,
+      "p75": 2.71,
+      "p90": 4.99,
+      "min": 0.0,
+      "max": 9.1
+    },
+    "devices_per_10k_words.narrator_explains_subtext": {
+      "n": 136,
+      "mean": 0.13,
+      "median": 0.0,
+      "stdev": 0.81,
+      "p10": 0.0,
+      "p25": 0.0,
+      "p75": 0.0,
+      "p90": 0.0,
+      "min": 0.0,
+      "max": 6.85
+    },
+    "devices_per_10k_words.not_x_but_y": {
+      "n": 136,
+      "mean": 0.44,
+      "median": 0.0,
+      "stdev": 1.46,
+      "p10": 0.0,
+      "p25": 0.0,
+      "p75": 0.0,
+      "p90": 0.0,
+      "min": 0.0,
+      "max": 7.83
     }
   }
 }

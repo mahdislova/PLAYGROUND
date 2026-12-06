@@ -9,10 +9,11 @@ This engine is measured from *The Way of Shadows* and *Shadow's Edge* (Brent Wee
 | `02_craft_forensics.md` | Phase 2. A 15-scene qualitative analysis covering distance, subtext, pacing, imagery and the anti-style. |
 | `03_exemplar_bank.md` | Phase 3. 21 anchored passages in four modes, with key lines and annotations. |
 | `extract_exemplars.py` | Resolves those anchors against your own EPUBs into `exemplars_full.local.md` (git-ignored). |
-| `STYLE_BIBLE.md` | The rulebook: behavioral constraints with numeric bands, plus the two-pass verification. |
-| `SYSTEM_PROMPT.md` | A paste-anywhere master prompt (about 2,500 tokens) with original demonstration passages and a self-critique checklist. |
+| `STYLE_BIBLE.md` | The rulebook: behavioral constraints with numeric bands, plus the three-pass verification. |
+| `CREATIVE_PARTNER.md` | The inner writer: voice cards, a variation ledger, a device budget and a sense check, so following the rules doesn't become a template of its own. |
+| `SYSTEM_PROMPT.md` | A paste-anywhere master prompt (about 3,300 tokens) with the creative-partner protocol, original demonstration passages and a self-critique checklist. |
 | `SKILL.md` | A Claude Code Skill, mirrored at `.claude/skills/my-prose-engine/SKILL.md`. |
-| `audit_draft.py` | Linter. Scores a draft from 0 to 100 against the baseline and flags banned phrases and rhythm problems. |
+| `audit_draft.py` | Linter. Scores a draft from 0 to 100 against the baseline, including dialogue shape (spoken-line length, clipped volleys, comeback toppers), and keeps a device ledger that flags signature moves used as a template. |
 | `textio.py` | Shared loader for EPUB, TXT and MD. |
 
 ## Quick start
@@ -42,11 +43,12 @@ python3 prose_engine/analyze_metrics.py manuscripts/
 
 | Text | Audit score |
 |---|---|
-| 136 source chapters of 800+ words (in-sample) | 83–100, median 96 |
-| The `SYSTEM_PROMPT.md` demonstration passages | 97.6 |
+| 136 source chapters of 800+ words (in-sample) | 82–100, median 96 |
+| The `SYSTEM_PROMPT.md` demonstration passages | 98.9 |
+| First sample chapter (robotic dialogue), before the dialogue checks existed | 98 then, 82.7 now |
 | A typical generic AI fantasy passage | 55 (17 banned-phrase hits) |
 
-Because the bands come from the same chapters, the in-sample range is a sanity check, not proof that the audit generalizes. The score measures surface statistics. It can't tell whether the prose is good, so Pass 2 of the verification (the craft checklist) is not optional.
+Because the bands come from the same chapters, the in-sample range is a sanity check, not proof that the audit generalizes. The score measures surface statistics. It can't tell whether the prose is good, so Passes 2 and 3 of the verification (the craft checklist and the creative-partner read) are not optional. The first sample chapter proved this: it scored 98 with dialogue nobody would speak.
 
 ## Copyright note
 

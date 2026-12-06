@@ -4,222 +4,176 @@ The boy on Mara Venn's table had good teeth and a hole in him the size of a barl
 
 She found it on her second pass. The first pass was for the family, if the family ever asked, and it went in the order her mother had taught her: hands, nails, neck, mouth, belly, feet. Hands told you what a man did for his bread. Nails told you what he'd been doing when he stopped. Pim Asterly's hands were soft, a captain's son's hands, with ink on the right middle finger where a pen had rested. His nails were clean. Somebody had cleaned them before he came to her, and done it badly, and missed the blood in the quick of the left thumb. The gray sweat didn't make you bleed under your nails.
 
-Mara lifted the boy's arm. He was stiff already, and she had to lean on the elbow until something gave with a wet crack. There, under the arm, between the fifth rib and the sixth, was the barleycorn. A narrow blade, in and out, angled up toward the heart. Whoever had done it had done it from behind, with his left hand, and he'd only needed to do it once.
+Mara lifted the boy's arm. He was stiff already, and she had to lean on the elbow until something gave with a wet crack. There, under the arm, between the fifth rib and the sixth, was the barleycorn. A narrow blade, in and out, angled up toward the heart. Whoever had done it had stood behind him and used his left hand, and he'd only needed the once.
 
-She knew that hand. She'd washed a fair amount of its work over the years, and it was always this tidy.
+She knew that hand. She'd washed a fair amount of its work over the years.
 
-"Well," she told Pim Asterly, "you didn't die of the sweat." Pim didn't argue. That was the nice thing about her customers.
+"Well, love, you didn't die of the sweat," she told Pim Asterly. "I don't suppose you'll tell me who it was." Pim didn't. That was the nice thing about her customers. They never argued, and they never asked for a discount.
 
-The note had come with the body that morning, tucked into the shroud with a silver half-crown, which was three times her fee. *Gray sweat. Wash him, sew him, sell it. The captain thanks you.* The captain didn't write his own notes. The captain didn't write much of anything. Halloran Asterly had built the Chain from two barges and a temper, and he'd never needed his letters to count what he was owed.
-
-So the half-crown wasn't a fee. It was a fee and a warning, and the warning was the larger part.
+The note had come with the body that morning, tucked into the shroud with a silver half-crown, three times her fee. *Gray sweat. Wash him, sew him, sell it. The captain thanks you.* The captain didn't write his own notes. Halloran Asterly had built the Chain from two barges and a temper, and he'd never needed his letters to count what he was owed. So the half-crown was a fee and a warning both, and she didn't need to read to know which part was larger.
 
 Mara put the arm down. She filled the basin from the kettle, cut it with cold from the cistern until she could hold her wrist in it, and started over.
 
-Washing the dead was simple work, if you didn't make it complicated. Warm water. Lye soap, a little. A cloth for the face and a rougher cloth for everything else. You started at the head and worked down, because water ran down, and you didn't want to wash a man's feet and then wipe his face with the same rag. Her mother had taught her that. Her mother had also taught her to talk to them while she worked, because a body you talked to was a body you were careful with.
+Washing the dead was simple work if you didn't make it complicated. Warm water, a little lye soap, a soft cloth for the face and a rough one for everything else. You started at the head and worked down because water ran down, and you didn't wash a man's feet and then wipe his face with the same rag. Her mother had also taught her to talk to them while she worked. A body you talked to was a body you were careful with.
 
-"You've got your father's chin," Mara said. "That's a shame. Lift. There."
+"You've got your father's chin. I'm sorry about that. Lift for me—there we are."
 
-The water in the basin went pink, then brown, then pink again. She changed it twice and worked on.
+The water went pink, then brown, then pink again. She changed it twice.
 
-When he was clean, she threaded her finest needle with gut and closed the barleycorn. Six stitches, small, tight, tucked under the fold of the arm where nobody but another washer would ever look. Then she rubbed a little of the gray clay into the skin around his mouth and eyes. The sweat left a man looking like he'd been dusted with ash. By the time she was done, Pim Asterly looked exactly like four hundred other people in Lower Saltreach that summer.
-
-He looked like he'd died of nothing in particular, which was exactly what the captain was paying for.
+When he was clean she threaded her finest needle with gut and closed the barleycorn, six small stitches tucked under the fold of the arm where nobody but another washer would think to look. Then she worked a little gray clay into the skin around his eyes and mouth, because the sweat left people looking like they'd been dusted with ash, and the family would expect ash. By noon Pim Asterly looked like four hundred other people in Lower Saltreach that summer, and nobody would ever give him a second glance, and that was what a silver half-crown bought you in this city.
 
 ---
 
-His mother came at noon. Mara heard her before she saw her. A good pair of boots on the steps, and then a pause on the landing, the kind of pause people made when they'd decided to knock and their hand hadn't heard yet.
+His mother came up the stairs slowly. Mara heard good boots on every step and a long pause on the landing, the kind people made when they'd decided to knock and their hand hadn't caught up.
 
 "It's open," Mara called.
 
-Lady Asterly wasn't a lady, but the Chain called her that, and nobody had ever got rich correcting the Chain. She was small and straight-backed, with a river-woman's forearms under a merchant's sleeves. She carried a shirt over her arm. White linen, good, folded in thirds the way shops folded them.
+Lady Asterly wasn't a lady, but the Chain called her that, and nobody had ever got rich correcting the Chain. She was small and straight-backed, with a river-woman's forearms under a merchant's sleeves, and she was carrying a white linen shirt folded in thirds over her arm.
 
-"I brought his shirt," she said. "For the burning. He liked this one."
+"I'm sorry, I should have sent someone first. I didn't know if there were hours. Are there hours? Halloran said the burning's not till tomorrow, at the Saltgate, but he didn't say if I could come here, and I didn't want to ask him. He's—" She stopped. "I brought his shirt. He liked this one. It was his grandfather's, really, we had it cut down for him. Will he be wearing his own clothes, or do you have something?"
 
-"Put it on the stool," Mara said.
+"He'll wear whatever you bring him," Mara said. "Put it on the stool."
 
-Lady Asterly didn't put it on the stool. She unfolded it, looked at it, and folded it again in thirds. She smoothed the collar with her thumb.
+Lady Asterly didn't put it on the stool. She shook it out and looked at it, as if the shirt might have changed on the way over, and folded it again in thirds. She smoothed the collar with her thumb.
 
-"Can I see him?" she asked.
+"Can I see him?"
 
-"You can."
+"You can. I'll only turn the sheet down to his chin, mind. That's for you, not for him."
 
-"Was it the sweat?"
+"Was it quick? The sweat. People say it's quick at the end, but people say all sorts of things."
 
-Mara wiped her hands on her apron. It was a reasonable question. It was the only question, really, and the woman had walked up four flights of stairs with a shirt to ask it.
+Mara wiped her hands on her apron. It was the only question, really, and the woman had climbed four flights of stairs with a shirt over her arm to ask it.
 
-"He was clean when he came to me," Mara said. "Cleaner than most."
+"He didn't suffer long," she said. That much was true. The barleycorn didn't leave time for long.
 
-"That isn't what I asked."
+"That's not what I asked, though, is it." Lady Asterly almost smiled. "Halloran does that. Answers the question next to the one you asked. I always know when he's doing it, he goes very polite." She looked past Mara at the shape under the sheet and her voice came out flat and plain. "I'm frightened to look at him. Isn't that stupid? I wiped his arse for three years and I'm frightened to look at his face."
 
-"No," Mara said. "It's what I know."
+"It's not stupid. Most people are." Mara folded the sheet back to the boy's chin and no further. The gray clay looked right. She'd done good work, and for the first time in a long while she wished she hadn't.
 
-Lady Asterly looked at her for a long time. Then she looked past her at the table, at the shape under the sheet, and her face did something Mara had seen a thousand times and never once got used to. It didn't crumple. People thought grief crumpled you. Mostly it just made you very careful, because you were carrying something full to the brim and couldn't spill a drop.
+Lady Asterly touched one finger to Pim's cheek and took it straight back.
 
-"Halloran says it was the sweat," Lady Asterly said.
+"He's so cold."
 
-"Then that's what it was," Mara said.
+"That's normal. It doesn't mean anything, it's just the blood settling."
 
-"You'd tell me," Lady Asterly said. Her thumb found the collar of the shirt again.
+"I know it's normal, I'm not a child." The woman pressed her lips together. "I'm sorry. That was rude. You've been kind." She put the shirt on the stool at last. "He had a ring. Silver, very plain, his grandfather's as well. He never took it off. Was it with him when they brought him?"
 
-It wasn't a question, so Mara didn't answer it. She folded back the sheet to the boy's chin and no further. The gray clay looked right. She'd done good work.
+Mara thought of the boy's soft right hand and the pale band of skin on the third finger where something had sat for years and wasn't sitting there now.
 
-Lady Asterly put one finger on Pim's cheek and took it away again quickly, the way you'd test a hot iron on laundry day.
+"There was nothing on him when he came to me," she said. "Only the shroud."
 
-"He's cold," she said.
+"Then Halloran's lads have it. I'll ask." Lady Asterly pulled on her gloves, finger by finger, and went to the door. "Make sure he wears the shirt. Please. He'd hate to go in a sack."
 
-"They do that," Mara said.
-
-"I know they do that." The woman's voice went sharp, and then flat again. "I know. I'm sorry." She put the shirt on the stool at last, still folded. "Make sure he wears it."
-
-"He'll wear it," Mara said.
-
-When she'd gone, Mara stood by the table for a while. She thought about the blood under the thumbnail. A boy who fought back. A boy who'd got a hand on somebody before the barleycorn found him.
-
-*Not your business. Your business is water and soap and a half-crown.*
-
-She took the shirt off the stool. She unfolded it, refolded it in thirds, and set it back exactly where it had been.
+When she'd gone, Mara stood for a while by the table. She took the shirt off the stool, shook it out, refolded it in thirds and set it back exactly where it had been.
 
 ---
 
-Duro came at dusk, which was worse. He didn't knock. Duro never had. He came in sideways, the way big men learn to come through small doors, and he brought a loaf of black bread under his arm, the way he used to.
+"Mar? You decent? I'm coming up whether you are or not, my knees won't do these stairs twice."
 
-"Mara," he said.
+Duro came in sideways, the way big men learn to come through small doors, with a loaf of black bread under his arm. He'd always brought bread. In the winter they'd had together, he'd brought it every night, as if she might otherwise forget he'd been invited.
 
-"Duro." She didn't get up from the washstand.
+"Look at you," he said. "Nine years and you still keep this place like a chapel. I passed Old Merrit's on the way, did you know he's taken up with the fishwife from Tanner's Row? Seventy if he's a day. I said, Merrit, you'll die on the job, and he said, Duro, I can think of worse places." He set the bread on the table by the door, well away from the table with the sheet. Twelve years running knives for the Chain and he still wouldn't put food near the dead. "Captain sends his thanks, by the way. He'd have come himself, only you know how he is about stairs."
 
-"Brought bread." He held it up, as proof.
+"The captain overpaid me," Mara said.
 
-"I can see that," she said.
+"Grieving men always overpay. You know that better than I do. You'd be rich if you washed nothing but sons." He pulled out the stool, saw the shirt on it, and moved the shirt carefully to the bread table before he sat. He didn't refold it. He'd never been able to fold anything. "Your latch is still loose. I could hear it from the street."
 
-He put it on the table by the door, well away from the other table. He'd always been particular about that. Twelve years running knives for the Chain and he still wouldn't set food near the dead. He looked older. They both did. His beard had gone salt at the corners of his mouth, and he'd started holding his left shoulder a little high, the way men did when a joint had begun to send them bills.
+"My latch has been loose for nine years, Duro."
 
-"Captain's grateful," he said.
+"I know. It used to wake me." He was already up again, already kneeling at the door, a little horn of blade oil in his hand. He'd started favoring his left shoulder, and his beard had gone salt at the corners. He worked the latch up and down and dripped oil into the hinge and worked it again. "Remember when I tried to sweep your chimney? Gods. Half the street out in their nightshirts, and you on the roof with a bucket calling me every name you knew, and some I don't think you did."
 
-"The captain overpaid," Mara said.
+"I remember the roof needing new slates."
 
-"The captain's grieving. Grieving men overpay." He smiled. It was the same smile, which was the trouble with Duro. Everything else about him had gone hard and gray, and the smile hadn't got the news. "You'd know. You've buried enough of them."
+"I paid for the slates."
 
-"I don't bury them," she said. "I wash them. The burning's on the other side of the river."
+"You paid for the first three, and then you went downriver for a month and I paid for the rest."
 
-"There she is," Duro said. He pulled out the stool, saw the shirt on it, and moved the shirt to the bread table before he sat. He did it carefully. He didn't refold it. "Your latch is loose."
+He laughed. He had a good laugh, the same as it had always been, and it was the only part of him that hadn't gone gray. "Did the boy say anything?" he asked, without turning round. "When they brought him up. Sometimes they hang on a bit, don't they? Say things."
 
-"My latch has been loose for nine years."
+"Not by the time they get to me. By the time they get to me they've said everything they're going to." Mara picked up a cloth and wiped the clean basin. "Who brought him? I didn't know the lads."
 
-"I noticed nine years ago." He got up again. He took a little horn of oil out of his coat, the kind knife-men carried for their blades, and went to work on the door. He knelt to it. He worked the latch up and down, dripped oil into the hinge, worked it again. It was the most domestic thing she'd seen him do since the winter they'd shared a bed and he'd tried to fix her chimney and set the roof on fire.
+"New ones. Captain's got a lot of new ones this summer, the sweat took half the old crew." Up went the latch and down, smooth now. "Why, were they rough with him? I'll have a word."
 
-"Did the boy say anything?" Duro asked, with his back to her.
+"They cleaned his nails for him," she said. "Badly. Missed one. If the captain's paying for clean, someone should tell them."
 
-There it was. Mara had been waiting for it since the bread.
+His hands stopped on the latch, for no longer than it took to breathe in, and then started again. The latch, which had squealed every time she opened it for nine years, slid without a sound.
 
-"The boy was dead, Duro. It's a condition. Limits the conversation."
+"You've a sharp eye," he said. "Always did have. Here's the thing, Mar." He stood and wiped his fingers on a rag, one at a time. "The captain's had a bad week. Son dead of the sweat, wife half out of her mind, the Reds sniffing round his barges. Man in that state, he wants everything tidy. He wants the son washed and burned and grieved over proper and nobody saying anything daft at the Saltgate. You understand? Nobody's asking you for anything but what you already did. You did lovely work. He'll be grateful a long time."
 
-"Before. When they brought him. Was he talking? Sometimes they talk."
+"Will he."
 
-"Not when they come to me. When they come to me they've finished talking." She picked up a cloth and wiped the clean basin. "Who brought him?"
-
-"Couple of the captain's lads," he said.
-
-"Which lads?" Mara asked, wringing out her cloth.
-
-"Does it matter?" Up and down went the latch, patient as a pump handle.
-
-"I'd like to know who to thank for the nails."
-
-His hands stopped on the latch. Only for a moment. A man who didn't know him wouldn't have seen it. Then they started again, up and down, up and down, and the latch, which had squealed every time she opened it for nine years, slid without a sound.
-
-"What about the nails?" he asked.
-
-"Somebody cleaned them. Badly." She wrung out the cloth. "Thought you'd want to know your lads were sloppy. Captain's paying for clean."
-
-Duro stood. He wiped the oil from his fingers on a rag, finger by finger, and put the rag and the horn back in his coat. Then he looked at her, really looked, the way he used to look across a room when he was deciding whether he'd go home with her or go home at all.
-
-"You sew him up?" he asked.
+"He will. So will I." He looked at her then, really looked. He used to look at her like that across the Anchor's taproom, deciding whether to come over. "Did you sew him up?"
 
 "Six stitches. You'd never find them."
 
-"I'd find them," he said, and he didn't smile when he said it.
+"I'd find them," he said.
 
-"You'd know where to look," Mara said.
+"I know you would."
 
-The room got very quiet. Out on the river a barge bell was ringing the change of tide, three and three and one.
+Out on the river a barge bell rang the change of tide, three and three and one. Duro listened to it, and then he laughed again, softer, almost sorry.
 
-Duro laughed. It was a real laugh, and that was the worst thing in it. "Gods, I missed you," he said. "Nobody talks to me like that anymore. They're all too scared."
+"Gods, I've missed you. Nobody talks to me like that anymore. They're all too frightened."
 
-"I'm scared, Duro," she said.
+"I'm frightened, Duro."
 
-"No, you're not." He picked up the bread, looked at it, put it down again. "Eat that. You're getting thin." At the door he stopped, and opened it, and closed it, and opened it again, testing his work. Silent. He nodded, satisfied, the way a carpenter nods. "Good night, Mara."
-
-"Good night," she said.
-
-When he was gone, she sat down on the stool he'd moved the shirt from and stayed there a long time. She didn't touch the bread.
+"No, you're not. You never were, that was the trouble." He opened the door and shut it and opened it again, testing his work, and nodded at the silence like a carpenter pleased with a joint. "Eat that bread. You're getting thin, and I want you looking well at the burning."
 
 ---
 
-She didn't sleep. She sat in the dark with her back against the wall and the turning hook across her knees.
+She didn't sleep. She sat on the floor with her back to the wall and the turning hook across her knees and argued with herself, and lost.
 
-Every washer had one. It was an iron bar as long as her forearm, with a blunt hook at the end, for rolling a body that was too heavy to lift. You slid the hook under the far shoulder and pulled, and the dead came over toward you like a sack of meal. Mara had used it every day for twenty years and never once thought of it as a weapon until tonight. It was a stupid weapon. It was the only one she had.
+Every washer had a turning hook. It was an iron bar the length of her forearm with a blunt hook at one end, for rolling a body that was too heavy to lift. You slid it under the far shoulder and pulled, and the dead came over toward you like a sack of meal. She'd used it every day for twenty years. She had never once thought of it as a weapon. It was a stupid weapon. It was what she had.
 
-The shirt was still folded on the bread table. She could see the white of it in the dark.
+*He fixed your latch because it was loose. He's a fixer. He fixed half your roof.*
 
-*He wouldn't. Not Duro.*
+But he'd asked about the boy twice. He'd told her the captain wanted nobody saying anything daft, and he'd talked about the burning in the voice he used for promises he meant to break. And he'd oiled the latch. A man who came to kill you didn't usually spend a quarter of an hour on your hinges first. Unless he meant to come back. Unless he'd lain awake one whole winter listening to that latch squeal every time she went out to the privy, and remembered.
 
-But Duro had oiled the latch. That was what she kept coming back to.
-
-Not the half-crown, not the nails, not the left-handed barleycorn. A man who came to kill you didn't usually spend a quarter of an hour on your hinges first. Unless he wanted to come back later. Unless he'd listened to that latch squeal for one whole winter, nine years ago, and remembered it.
-
-The tide bell rang midnight. Then nothing, for a long time. Then she heard boots on the stairs, slow, a big man trying to be light, favoring the left side.
+The tide bell rang midnight. The candle by Pim's head burned down to a stub. Sometime after that she heard boots on the stairs, slow and heavy and trying to be light, favoring the left side.
 
 She waited for the latch to squeal. It didn't.
 
-The door opened on a silence she had never heard in that room. Air moved. The candle on the far table, the one she'd left burning by Pim's head, leaned and steadied. A shape filled the doorway and stopped there, letting its eyes learn the room. Duro had taught her that once, half drunk, in bed. *Never walk into dark. Let the dark walk into you.*
+The door opened on a silence that room had never had. The candle flame leaned and steadied. A big shape stood in the doorway and let its eyes learn the dark. He'd taught her that himself, half drunk, in bed. *Never walk into a dark room, Mar. Let the room come to you.*
 
-He was looking at the bed. The bed was empty. Mara came off the wall and swung the hook at his knee.
+He looked at the bed, and the bed was empty, and Mara came up off the floor and swung the hook at his knee.
 
-She was a washer, not a fighter. She knew exactly one thing about bodies that fighters didn't, which was where they came apart. The knee was a hinge like any other. The hook hit the side of it, and the leg went the wrong way, and Duro went down with a grunt that was more surprise than pain. The pain would come later.
+She wasn't a fighter. She knew exactly one thing fighters didn't, which was where bodies came apart, and a knee was a hinge like any other. The hook took him on the outside of the joint. The leg folded the wrong way and Duro went down with a grunt that was more surprise than pain. The pain would arrive later, if he lived to collect it.
 
-He rolled—of course he rolled. Twelve years of knives didn't fall over and stay there. His hand came up with the blade already in it, a thin one—a barleycorn blade—and he cut at her ankle as he came up on his good knee. She felt it open the leather of her boot. She didn't feel the skin, not yet. She swung again and missed, and the hook rang off the floorboards.
+He rolled. Twelve years of knives didn't fall over and stay there. His hand came up with a blade already in it, a thin one, and he cut at her ankle as he came up on his good knee. She felt it part the leather of her boot, though not the skin, not yet. Her second swing missed, and the hook rang off the boards.
 
-Then he was on her with all his weight, and they went over together into the washstand. The basin went and the kettle went and cold water and lye soap and rags and needle and gut and her mother's good clay jar all came down on them in the dark. She was on her back in an inch of soapy water with Duro's forearm across her throat. His breath was in her face, garlic and cheap wine and something sweet.
+Then he had her by the apron and they went over together into the washstand, and the basin and the kettle and the cold water and the soap and the rags and the needles and her mother's clay jar all came down on them in the dark, and she was on her back in an inch of soapy water with his forearm across her throat and his breath in her face, wine and garlic and something sweet.
 
-"Should've let it go," he said. He sounded tired. "Should've just taken the money, Mara."
+"You should have taken the money," he said. He sounded tired more than anything. "I told him you would. I told him, she's sensible, Mara, she'll take the money and she'll wash the boy and she'll never say a word. I went to bat for you. You know that? I went to bat for you, and then you had to go and mention the bloody nails."
 
-She couldn't answer. She didn't have the air. So she did what she'd done every day for twenty years. She slid the hook under his far shoulder, set it in the hollow under the arm, and pulled.
+She couldn't answer. She didn't have the air for it. So she did what she'd done every day for twenty years. She found his far shoulder with the hook, set it in the hollow under his arm and pulled.
 
-The dead came over toward you when you did that. The living did too, if they weren't expecting it. Duro rolled off her and into the water, and she came up on top of him with her knees on his chest. She found the knife hand by feel. She put her whole weight on the wrist until something gave.
+The living came over too. Duro rolled off her into the water and she came up on top with both knees on his chest. She found his knife hand by feel and put her whole weight on the wrist until something gave. He made a sound. She'd never heard it from him before, not even the night of the chimney, when he'd come off the roof onto the woodpile.
 
-He made a sound then.
+"The boy got a hand on you," she said. She was surprised how steady she sounded. "Didn't he? He scratched you. Left side. He had you under his thumbnail."
 
-"The boy got a hand on you," she said. She was surprised how steady her voice was. "Didn't he? Left side. I saw it under his nail."
+"He was selling the barge routes to the Reds. The captain's own son, Mar. For some girl in Redwater with a ring on her finger now that isn't hers." Duro was breathing hard. "Halloran cried. Sat in his counting room and cried like I've never seen a man cry. Then he wiped his face and told me to make it quick. So I made it quick."
 
-"He was going to talk to the Reds," Duro said. "Captain's own son. Going to sell the barge routes for a girl in Redwater. The captain cried, Mara—sat there and cried—and then he told me to do it quick."
+"You did. I've seen slower butchers."
 
-"You did do it quick," she said.
+"I'm good at quick," he said, and then, quieter, "I'm sorry. For what it's worth. I'd have made yours quick too."
 
-"I'm good at quick."
+They stayed like that a moment, in the cold water in the dark, her knees on his chest and his heart going under them. It was the closest they'd been in nine years. Hers was going faster.
 
-"I know."
+"Well?" he said. "Go on, then, if you're going to."
 
-They stayed like that for a moment, in the dark, in the cold water, her knees on his chest and his breath going in and out under her. It was the closest they'd been in nine years. She could feel his heart. It was going fast. Hers was going faster.
-
-"You going to do it?" he asked.
-
-She thought about the shirt, folded in thirds. She thought about a small woman putting one finger on a cold cheek and taking it away again.
+She thought of a small woman pulling her gloves on finger by finger, asking for a ring that was on some girl's hand in Redwater.
 
 "Gods damn you, Duro," she said. "You fixed my latch."
 
-She did it the way the barleycorn had been done. Under the arm, between the fifth rib and the sixth, angled up. With his own knife. She only needed to do it once.
-
-He didn't say anything else. They mostly didn't, at the end, whatever the songs claimed.
+She did it the way the barleycorn had been done, under the arm between the fifth rib and the sixth, angled up, with his own knife. She only needed the once.
 
 ---
 
-When the shaking stopped, Mara got up and lit the lamp. Her ankle was bleeding into her boot, and the floor was a lake. Her mother's clay jar was in four pieces under the washstand, and that, of everything, made her want to sit down in the water and cry.
+When the shaking stopped, Mara got up and lit the lamp. Her ankle was bleeding into her boot and the floor was a lake. Her mother's jar was in four pieces under the washstand, and of everything in the room, that was what made her want to sit down in the water and cry.
 
-She didn't. She picked up the pieces and put them on the bread table, next to the black bread and the white shirt.
+She didn't. Instead she gathered the pieces and put them on the bread table beside the black loaf and the white shirt, and set the kettle on the fire. She found her fine needle in the water by lamplight, threaded it, and sat on the stool to sew her own ankle first. Five stitches. Not her best work, but nobody was paying for it.
 
-Then she fetched the kettle and set it on the fire. She found the fine needle in the water by the light of the lamp, and the spool of gut, and threaded it, and sat down on the stool to sew her own ankle first. Five stitches. Not her best.
+Pim Asterly lay gray-faced and patient under his sheet. Duro lay in the water with his eyes open and his wrist bent the wrong way, and in the morning his lads would come looking for him, or the captain's would, or both.
 
-Pim Asterly lay under his sheet on the far table, gray-faced and patient, wearing nothing yet. Duro lay on the floor in the water with his eyes open and his left wrist bent the wrong way.
+The kettle began to tick. Mara rolled up her sleeves.
 
-Mara looked from one to the other while the kettle began to tick. Two to wash now. Only one was paid for.
+Two to wash now. Only one was paid for.

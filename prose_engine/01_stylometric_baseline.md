@@ -1,6 +1,6 @@
 # 01 — Stylometric Baseline
 
-Generated 2026-12-06T01:35:28 by `analyze_metrics.py`. Sources: *Shadow's Edge* (73 chapters, 163,669 words), *The Way of Shadows* (67 chapters, 168,057 words).
+Generated 2026-12-06T07:33:52 by `analyze_metrics.py`. Sources: *Shadow's Edge* (73 chapters, 163,669 words), *The Way of Shadows* (67 chapters, 168,057 words).
 
 All counts are measured, not estimated. Method notes are at the end. The `chapter_bands` block in the JSON (p10–p90 across chapters) is what `audit_draft.py` scores against.
 
@@ -74,6 +74,10 @@ Filter-word breakdown (per 1,000 words): felt 0.97, feel 0.48, feels 0.02, feeli
 - Paragraphs containing dialogue: **57.16%**.
 - Dialogue paragraph attribution: said/asked **45.68%**, other speech verb **6.71%**, action beat only **18.74%**, untagged **28.86%**.
 - Contractions: **60.38 per 1,000 dialogue words**, **26.64 per 1,000 narration words** (narration contracts too — close third).
+- **Spoken line length** (words of speech per dialogue paragraph): mean **17.21**, median **9.0**, p25 4, p75 19, p90 43.
+- Spoken lines of 5 words or fewer: **34.22%**; 15+ words: **32.5%**; lines containing a question: **34.42%**.
+- Short-volley runs (4+ consecutive dialogue paragraphs of ≤5 spoken words): **0.63 per 10k words**.
+- Comeback toppers (two consecutive ≤6-word lines sharing a content word, e.g. "They do that." / "I know they do that."): **1.9 per 10k words**.
 - Speech verbs actually used: said (2185), asked (577), told (146), say (101), laughed (97), began (74), called (66), shouted (54), screamed (40), ask (37), finished (33), whispered (33), cried (32), breathed (32), continued (31), roared (27), snapped (26), demanded (26), sighed (23), answered (21)
 
 ## 5. Chapter-level tolerance bands (used by the audit)
@@ -103,6 +107,36 @@ Filter-word breakdown (per 1,000 words): felt 0.97, feel 0.48, feels 0.02, feeli
 | dialogue_tag_distribution_pct.untagged | 6.67 | 26.44 | 40.48 |
 | italic_spans_per_1k_words | 0.0 | 1.8 | 4.29 |
 | mean_adjacent_length_delta | 5.99 | 6.91 | 8.17 |
+| dialogue_line_words.mean | 9.86 | 16.03 | 26.79 |
+| dialogue_line_words.median | 6 | 8.0 | 13.5 |
+| pct_dialogue_lines_le5_words | 21.57 | 34.5 | 46.67 |
+| pct_dialogue_lines_ge15_words | 18.67 | 32.17 | 47.06 |
+| dialogue_lines_question_pct | 20.69 | 33.33 | 43.9 |
+| short_volley_runs_per_10k_words | 0.0 | 0.0 | 3.19 |
+| comeback_toppers_per_10k_words | 0.0 | 0.0 | 6.23 |
+| devices_per_10k_words.the_way_comparison | 0.0 | 0.0 | 3.58 |
+| devices_per_10k_words.which_was_sting | 0.0 | 0.0 | 0.0 |
+| devices_per_10k_words.anaphora_fragment_triple | 0.0 | 0.0 | 0.0 |
+| devices_per_10k_words.polysyndeton_chain | 0.0 | 0.0 | 6.48 |
+| devices_per_10k_words.italic_only_paragraph | 0.0 | 0.0 | 11.62 |
+| devices_per_10k_words.two_short_sentence_close | 0.0 | 0.0 | 4.99 |
+| devices_per_10k_words.narrator_explains_subtext | 0.0 | 0.0 | 0.0 |
+| devices_per_10k_words.not_x_but_y | 0.0 | 0.0 | 0.0 |
+
+## 6. Device ledger (signature moves per 10k words, whole corpus)
+
+These are the voice's recognisable moves. Each is fine in its place; a draft that uses any of them far above the books' rate reads as a template. The audit flags anything above the chapter p90.
+
+| Device | per 10k words |
+|---|---|
+| the_way_comparison | 0.66 |
+| which_was_sting | 0.09 |
+| anaphora_fragment_triple | 0.45 |
+| polysyndeton_chain | 1.57 |
+| italic_only_paragraph | 5.06 |
+| two_short_sentence_close | 0.0 |
+| narrator_explains_subtext | 0.12 |
+| not_x_but_y | 0.42 |
 
 ## Method notes
 

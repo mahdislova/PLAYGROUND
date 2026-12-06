@@ -11,10 +11,16 @@ What it does
      (analyze_metrics.compute_metrics), so numbers are comparable.
   2. Scores each metric against the baseline's chapter-level band (p10–p90
      across 140 chapters). Inside the band = 100. Outside, the score falls
-     linearly and reaches 0 one band-width beyond the edge.
+     linearly and reaches 0 one band-width beyond the edge. Dialogue shape
+     (spoken-line length, clipped-line share, short-volley runs, comeback
+     toppers) is scored when the draft has 8+ spoken lines.
   3. Combines the scores with weights into a stylometry score, then blends it
      75/25 with a phrase-cleanliness score (banned AI-isms and "-ly" dialogue
-     tags per 1,000 words; 4+ per 1k scores 0) into the 0–100 match score.
+     tags per 1,000 words, plus overused signature devices from the device
+     ledger; 4+ per 1k scores 0) into the 0–100 match score.
+
+The score measures surface statistics only. It cannot hear whether people
+sound like people. CREATIVE_PARTNER.md covers what it can't.
   4. Lists line-level flags: banned AI-isms, "It wasn't X. It was Y." overuse,
      monotone stretches (5+ sentences of similar length), repeated sentence
      openers, 40+ word sentences, fancy dialogue tags with -ly adverbs.
@@ -35,7 +41,7 @@ from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
-from analyze_metrics import compute_metrics, split_sentences, words  # noqa: E402
+from analyze_metrics import compute_metrics, device_stats, split_sentences, words  # noqa: E402
 import textio  # noqa: E402
 
 # metric key -> (label, weight, what to do when high, what to do when low)
@@ -90,12 +96,43 @@ SCORED = {
                                                  "using fancy tags or beats for everything; 'said' is the default"),
     "italic_spans_per_1k_words": ("Italic spans per 1k", 1,
                                   "too many italics; keep for retorts, refrains, panic", "fine"),
+    "dialogue_line_words.mean": ("Mean words per spoken line", 3,
+                                 "speeches running long; fine for a confession, otherwise trim",
+                                 "dialogue is clipped telegraphese; let people talk in full sentences, ramble, explain, fumble"),
+    "pct_dialogue_lines_le5_words": ("% spoken lines of ≤5 words", 2,
+                                     "too many clipped lines; 'No.' / 'Liar.' is a spice, not the register",
+                                     "fine"),
+    "pct_dialogue_lines_ge15_words": ("% spoken lines of 15+ words", 2,
+                                      "fine", "almost nobody says a full thought; give people real sentences"),
+    "dialogue_lines_question_pct": ("% spoken lines with a question", 1,
+                                    "interrogation-heavy; fine for an interrogation",
+                                    "people aren't asking each other anything; real talk is full of questions"),
+    "short_volley_runs_per_10k_words": ("Short-volley runs per 10k (4+ lines of ≤5 words in a row)", 2,
+                                        "screenplay ping-pong; break runs with a longer line or a beat", "fine"),
+    "comeback_toppers_per_10k_words": ("Comeback toppers per 10k (short line echoed and flipped)", 3,
+                                       "every reply is a comeback; answer the question, miss it, or wander instead",
+                                       "fine"),
 }
 
-LOW_IS_FINE = {"adverb_ly_per_1k_words", "filter_core_per_1k_words", "punctuation_per_1k_words.semicolon",
+DIALOGUE_KEYS = {"dialogue_line_words.mean", "pct_dialogue_lines_le5_words", "pct_dialogue_lines_ge15_words",
+                 "dialogue_lines_question_pct", "short_volley_runs_per_10k_words", "comeback_toppers_per_10k_words"}
+
+DEVICE_LABELS = {
+    "the_way_comparison": "'the way X…' comparisons",
+    "which_was_sting": "', which was…' stings",
+    "anaphora_fragment_triple": "triple same-word fragments (\"Couldn't X. Couldn't Y. Couldn't Z.\")",
+    "polysyndeton_chain": "'and… and… and…' chains",
+    "italic_only_paragraph": "italic-thought paragraphs",
+    "two_short_sentence_close": "scenes closing on two short sentences",
+    "narrator_explains_subtext": "narrator explaining the subtext (\"There it was.\", \"It wasn't a question\")",
+    "not_x_but_y": "'It wasn't X. It was Y.'",
+}
+
+LOW_IS_FINE = {"pct_dialogue_lines_le5_words", "short_volley_runs_per_10k_words", "comeback_toppers_per_10k_words",
+               "adverb_ly_per_1k_words", "filter_core_per_1k_words", "punctuation_per_1k_words.semicolon",
                "similes_per_1k_words", "exclamations_per_1k_words", "italic_spans_per_1k_words",
                "punctuation_per_1k_words.em_dash"}
-HIGH_IS_FINE = {"contractions_per_1k_dialogue_words"}
+HIGH_IS_FINE = {"contractions_per_1k_dialogue_words", "pct_dialogue_lines_ge15_words"}
 
 BANNED = [
     (r"breath (?:he|she|they|I) (?:didn't|did not) know", "the 'breath they didn't know they were holding' cliché"),
@@ -203,6 +240,21 @@ def audit(path: Path, baseline: dict) -> dict:
     paras = [p for _, ps in chapters for p in ps]
     text = path.read_text(encoding="utf-8", errors="replace") if path.suffix.lower() != ".epub" else "\n\n".join(paras)
     m = compute_metrics(paras, detail=False)
+    # section breaks (---, ***, * * *, #) for the scene-close device count
+    breaks, k = [], -1
+    for block in re.split(r"\n\s*\n", text):
+        b = block.strip()
+        if not b:
+            continue
+        if re.fullmatch(r"(?:-{3,}|\*{3,}|(?:\* ){2,}\*|#+.*)", b):
+            if k >= 0:
+                breaks.append(k)
+            continue
+        if re.fullmatch(r"[\W\d]+", b):
+            continue
+        k += 1
+    dev = device_stats(paras, breaks)
+    n_dlg_lines = m["dialogue_line_words"].get("n", 0) if m.get("dialogue_line_words") else 0
     bands = baseline["chapter_bands"]
     rows, total_w, total = [], 0, 0.0
     for key, (label, weight, hi_fix, lo_fix) in SCORED.items():
@@ -212,6 +264,8 @@ def audit(path: Path, baseline: dict) -> dict:
         val = get(m, key)
         if key.startswith("dialogue_tag_distribution") and m["dialogue_paragraph_pct"] == 0:
             continue
+        if key in DIALOGUE_KEYS and n_dlg_lines < 8:
+            continue  # too little dialogue to judge its shape
         if key == "sttr_1000" and m["words"] < 1000:
             continue  # TTR is length-dependent; not comparable below one 1,000-word window
         sc, status = score_metric(val, band, key)
@@ -222,13 +276,25 @@ def audit(path: Path, baseline: dict) -> dict:
         total_w += weight
     metric_score = round(total / total_w, 1) if total_w else 0.0
     flags = line_flags(text)
-    banned_hits = sum(1 for f in flags if "banned phrase" in f or "-ly adverb" in f)
+    corpus_dev = baseline["corpus"].get("devices_per_10k_words", {})
+    ledger = []
+    for dk, rate in dev["devices_per_10k_words"].items():
+        band = bands.get(f"devices_per_10k_words.{dk}", {})
+        cap = max(band.get("p90", 0) or 0, 2 * corpus_dev.get(dk, 0), 10000.0 / max(m["words"], 1))  # allow one use
+        cnt = dev["device_counts"][dk]
+        over = rate > cap and cnt >= 2
+        ledger.append({"device": dk, "count": cnt, "per_10k": rate, "books_per_10k": corpus_dev.get(dk, 0),
+                       "over_budget": over})
+        if over:
+            flags.append(f"Device overuse: {DEVICE_LABELS[dk]} ×{cnt} ({rate}/10k vs books {corpus_dev.get(dk, 0)}/10k) "
+                         "— the move has become a template; keep the best one, rewrite the rest differently")
+    banned_hits = sum(1 for f in flags if "banned phrase" in f or "-ly adverb" in f or "Device overuse" in f)
     per_k = 1000.0 * banned_hits / max(1, m["words"])
     cleanliness = round(max(0.0, 100.0 - 25.0 * per_k), 1)  # 4 hits per 1k words = 0
     overall = round(0.75 * metric_score + 0.25 * cleanliness, 1)
     return {"file": str(path), "words": m["words"], "score": overall, "metric_score": metric_score,
             "phrase_cleanliness": cleanliness, "banned_hits": banned_hits, "metrics": rows,
-            "filter_core_per_500_words": m["filter_core_per_500_words"], "flags": flags,
+            "filter_core_per_500_words": m["filter_core_per_500_words"], "flags": flags, "device_ledger": ledger,
             "short_sample": m["words"] < 800}
 
 
@@ -254,6 +320,12 @@ def print_report(r: dict) -> None:
         print("\nFIXES (worst first):")
         for row in sorted(fixes, key=lambda x: x["score"]):
             print(f"  - {row['label']}: {row['fix']}")
+    used = [d for d in r["device_ledger"] if d["count"]]
+    if used:
+        print("\nDEVICE LEDGER (count in draft · per 10k · books per 10k):")
+        for d in used:
+            mark = "! " if d["over_budget"] else "  "
+            print(f"  {mark}{DEVICE_LABELS[d['device']]}: {d['count']} · {d['per_10k']} · {d['books_per_10k']}")
     print(f"\nCore filter words per 500 words: {r['filter_core_per_500_words']} (baseline 1.81; cap 2.5)")
     if r["flags"]:
         print(f"\nLINE FLAGS ({len(r['flags'])}):")

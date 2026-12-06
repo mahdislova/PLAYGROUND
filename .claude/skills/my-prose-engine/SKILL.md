@@ -1,6 +1,6 @@
 ---
 name: my-prose-engine
-description: Use when drafting, rewriting, continuing or editing fiction in the gritty, darkly funny close-third Night Angel voice (Brent Weeks' The Way of Shadows / Shadow's Edge), or when asked to audit a chapter against that voice. Loads the measured style bible, exemplar bank and creative-partner protocol, drafts from the characters, then runs a mandatory three-pass verification (stylometric audit, craft checklist, creative-partner read) before delivering prose.
+description: Use when drafting, rewriting, continuing or editing fiction in the gritty, darkly funny close-third Night Angel voice (Brent Weeks' The Way of Shadows / Shadow's Edge), or when asked to audit a chapter against that voice. Loads the measured style bible, exemplar bank, creative-partner protocol and line-craft guide, drafts from the characters, then runs a mandatory three-pass verification (stylometric audit, craft checklist, creative-partner read) before delivering prose.
 ---
 
 # My Prose Engine (Night Angel voice)
@@ -13,6 +13,7 @@ Be honest about what it is. The engine is built from published Brent Weeks novel
 
 1. **Read `prose_engine/STYLE_BIBLE.md` in full.** It holds the rules and target bands.
 1a. **Read `prose_engine/CREATIVE_PARTNER.md` in full.** The partner is the inner writer that keeps the prose human and varied. Rules followed to the letter become a template, and the partner decides where to bend them. It outranks the bible and the audit whenever it can name a reason (never on banned phrases or canon).
+1b. **Read `prose_engine/LINE_CRAFT.md` in full.** It sets each sentence's intention: specific nouns and verbs, no distancing frames, earned modifiers, punctuation that means something, stressed endings, friction inside lines, two non-visual senses per scene, and paragraphs that frame, escalate and land.
 2. **Read `prose_engine/03_exemplar_bank.md`.** It has the anchors, key lines and annotations, organized by mode:
    - A: kinetic
    - B: subtext dialogue
@@ -42,6 +43,7 @@ Settle these before drafting. Don't show them unless asked.
   - similes **under about 2.7 per 1,000 words**
   - the device budget respected
   - **zero banned phrases**
+- **Line-craft revision (LINE_CRAFT §5), before the audit:** (1) specificity and cut, (2) cadence and friction, (3) voice preservation.
 - **REWRITE:** keep every plot fact and line of meaning; change only the execution.
 - **EDIT:** return the violations by quoted line, ranked rhythm, then dialogue humanity, then subtext, then imagery, then word-level. Follow with the corrected passage.
 

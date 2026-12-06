@@ -10,8 +10,9 @@ This engine is measured from *The Way of Shadows* and *Shadow's Edge* (Brent Wee
 | `03_exemplar_bank.md` | Phase 3. 21 anchored passages in four modes, with key lines and annotations. |
 | `extract_exemplars.py` | Resolves those anchors against your own EPUBs into `exemplars_full.local.md` (git-ignored). |
 | `STYLE_BIBLE.md` | The rulebook: behavioral constraints with numeric bands, plus the three-pass verification. |
+| `LINE_CRAFT.md` | Sentence-level tension: specificity, distance, earned modifiers, punctuation as meaning, stressed endings, friction inside lines, paragraph handoff, sensory friction. Each rule is reconciled against the measured books. |
 | `CREATIVE_PARTNER.md` | The inner writer: voice cards, a variation ledger, a device budget and a sense check, so following the rules doesn't become a template of its own. |
-| `SYSTEM_PROMPT.md` | A paste-anywhere master prompt (about 3,300 tokens) with the creative-partner protocol, original demonstration passages and a self-critique checklist. |
+| `SYSTEM_PROMPT.md` | A paste-anywhere master prompt (about 3,800 tokens) with the creative-partner protocol, original demonstration passages and a self-critique checklist. |
 | `SKILL.md` | A Claude Code Skill, mirrored at `.claude/skills/my-prose-engine/SKILL.md`. |
 | `audit_draft.py` | Linter. Scores a draft from 0 to 100 against the baseline, including dialogue shape (spoken-line length, clipped volleys, comeback toppers), and keeps a device ledger that flags signature moves used as a template. |
 | `textio.py` | Shared loader for EPUB, TXT and MD. |

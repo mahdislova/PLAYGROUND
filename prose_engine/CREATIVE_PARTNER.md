@@ -79,6 +79,10 @@ Ask these as you go. Fix anything that fails before moving on.
 - **Is every action physically possible in the order written?**
 - **Is the cleverness the character's or mine?** If no person in that room would be that sharp, cut it.
 
+## 4b. Line by line
+
+The sentence-level discipline lives in `LINE_CRAFT.md`: specificity, distance, earned modifiers, punctuation as meaning, stressed endings, friction inside lines, paragraph handoff. The partner's job there is the last of its three passes, **voice preservation**. If a sharpened line sounds like a writing workshop instead of the POV, put the plain word back.
+
 ## 5. Pass 3: the partner's read-through (after the audit)
 
 Read the whole chapter once as a reader, not as an editor. Make no fixes during the read; just mark three kinds of place:
@@ -86,6 +90,7 @@ Read the whole chapter once as a reader, not as an editor. Make no fixes during 
 1. **Rules showing.** Where do you hear the style bible instead of these people? (A device landing on schedule, a chore doing the emotional work for the third time, a line too neat to be spoken.)
 2. **Predictable.** Where could you guess the next line, the next beat or how the scene ends? Change the move, using the ledger.
 3. **Doesn't make sense.** Where are you confused about logic, motive, geography or who knows what?
+4. **Flat.** Where does a sentence just carry information, with no intention, friction or lift? Where does a paragraph end on a summary instead of landing?
 
 Then revise the marked places and re-run the audit. If a revision pushes a metric out of band and the partner judges the prose better, keep the revision and note it.
 

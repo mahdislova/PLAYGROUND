@@ -2,7 +2,7 @@
 
 The boy on Mara Venn's table had good teeth and a hole in him the size of a barleycorn.
 
-She found it on her second pass. The first pass was for the family, if the family ever asked, and it went in the order her mother had taught her: hands, nails, neck, mouth, belly, feet. Hands told you what a man did for his bread. Nails told you what he'd been doing when he stopped. Pim Asterly's hands were soft, a captain's son's hands, with ink on the right middle finger where a pen had rested. His nails were clean. Somebody had cleaned them before he came to her, and done it badly, and missed the blood in the quick of the left thumb. The gray sweat didn't make you bleed under your nails.
+She found it on her second pass. The first pass was for the family, if the family ever asked, and it ran in the order her mother had taught her: hands, nails, neck, mouth, belly, feet. Hands told you what a man did for his bread; nails told you what he'd been doing when he stopped. Pim Asterly's hands were soft, a captain's son's hands, with ink on the right middle finger where a pen had rested. His nails were clean. Somebody had cleaned them before he came to her, and done it badly, and missed the blood in the quick of the left thumb. The gray sweat didn't make you bleed under your nails.
 
 Mara lifted the boy's arm. He was stiff already, and she had to lean on the elbow until something gave with a wet crack. There, under the arm, between the fifth rib and the sixth, was the barleycorn. A narrow blade, in and out, angled up toward the heart. Whoever had done it had stood behind him and used his left hand, and he'd only needed the once.
 
@@ -14,7 +14,7 @@ The note had come with the body that morning, tucked into the shroud with a silv
 
 Mara put the arm down. She filled the basin from the kettle, cut it with cold from the cistern until she could hold her wrist in it, and started over.
 
-Washing the dead was simple work if you didn't make it complicated. Warm water, a little lye soap, a soft cloth for the face and a rough one for everything else. You started at the head and worked down because water ran down, and you didn't wash a man's feet and then wipe his face with the same rag. Her mother had also taught her to talk to them while she worked. A body you talked to was a body you were careful with.
+Washing the dead was simple work if you didn't make it complicated. Warm water, a little lye soap, a soft cloth for the face and a rough one for everything else. You started at the head and worked down because water ran down, and you didn't wash a man's feet and then wipe his face with the same rag. Her mother had also taught her to talk to them while she worked. A body you talked to got careful hands.
 
 "You've got your father's chin. I'm sorry about that. Lift for me—there we are."
 
@@ -28,13 +28,13 @@ His mother came up the stairs slowly. Mara heard good boots on every step and a 
 
 "It's open," Mara called.
 
-Lady Asterly wasn't a lady, but the Chain called her that, and nobody had ever got rich correcting the Chain. She was small and straight-backed, with a river-woman's forearms under a merchant's sleeves, and she was carrying a white linen shirt folded in thirds over her arm.
+Lady Asterly wasn't a lady, but the Chain called her that, and nobody had ever got rich correcting the Chain. She was small and straight-backed, with a river-woman's forearms under a merchant's sleeves, and she smelled of the river and of rosewater, the second laid on carefully over the first. Over her arm she carried a white linen shirt folded in thirds.
 
 "I'm sorry, I should have sent someone first. I didn't know if there were hours. Are there hours? Halloran said the burning's not till tomorrow, at the Saltgate, but he didn't say if I could come here, and I didn't want to ask him. He's—" She stopped. "I brought his shirt. He liked this one. It was his grandfather's, really, we had it cut down for him. Will he be wearing his own clothes, or do you have something?"
 
 "He'll wear whatever you bring him," Mara said. "Put it on the stool."
 
-Lady Asterly didn't put it on the stool. She shook it out and looked at it, as if the shirt might have changed on the way over, and folded it again in thirds. She smoothed the collar with her thumb.
+Lady Asterly didn't put it on the stool. She shook it out and studied it, as if the shirt might have changed on the way over, and folded it again in thirds. She smoothed the collar with her thumb.
 
 "Can I see him?"
 
@@ -42,11 +42,11 @@ Lady Asterly didn't put it on the stool. She shook it out and looked at it, as i
 
 "Was it quick? The sweat. People say it's quick at the end, but people say all sorts of things."
 
-Mara wiped her hands on her apron. It was the only question, really, and the woman had climbed four flights of stairs with a shirt over her arm to ask it.
+Mara wiped her hands on her apron. It was the only question, really, and the woman had carried it up four flights of stairs along with the shirt.
 
 "He didn't suffer long," she said. That much was true. The barleycorn didn't leave time for long.
 
-"That's not what I asked, though, is it." Lady Asterly almost smiled. "Halloran does that. Answers the question next to the one you asked. I always know when he's doing it, he goes very polite." She looked past Mara at the shape under the sheet and her voice came out flat and plain. "I'm frightened to look at him. Isn't that stupid? I wiped his arse for three years and I'm frightened to look at his face."
+"That's not what I asked, though, is it." Lady Asterly almost smiled. "Halloran does that. Answers the question next to the one you asked. I always know when he's doing it, he goes very polite." She found the shape under the sheet over Mara's shoulder, and her voice came out flat and plain. "I'm frightened to look at him. Isn't that stupid? I wiped his arse for three years and I'm frightened to look at his face."
 
 "It's not stupid. Most people are." Mara folded the sheet back to the boy's chin and no further. The gray clay looked right. She'd done good work, and for the first time in a long while she wished she hadn't.
 
@@ -62,7 +62,7 @@ Mara thought of the boy's soft right hand and the pale band of skin on the third
 
 "There was nothing on him when he came to me," she said. "Only the shroud."
 
-"Then Halloran's lads have it. I'll ask." Lady Asterly pulled on her gloves, finger by finger, and went to the door. "Make sure he wears the shirt. Please. He'd hate to go in a sack."
+"Then Halloran's lads have it. I'll ask." Lady Asterly pulled on her gloves, finger by finger, and stopped at the door with her hand on the latch. "Make sure he wears the shirt. Please. He'd hate to go in a sack."
 
 When she'd gone, Mara stood for a while by the table. She took the shirt off the stool, shook it out, refolded it in thirds and set it back exactly where it had been.
 
@@ -76,7 +76,7 @@ Duro came in sideways, the way big men learn to come through small doors, with a
 
 "The captain overpaid me," Mara said.
 
-"Grieving men always overpay. You know that better than I do. You'd be rich if you washed nothing but sons." He pulled out the stool, saw the shirt on it, and moved the shirt carefully to the bread table before he sat. He didn't refold it. He'd never been able to fold anything. "Your latch is still loose. I could hear it from the street."
+"Grieving men always overpay. You know that better than I do. You'd be rich if you washed nothing but sons." He pulled out the stool, saw the shirt on it, and lifted the shirt by its shoulders, holding it away from himself, to lay it on the bread table before he sat. He didn't refold it. He'd never been able to fold anything. "Your latch is still loose. I could hear it from the street."
 
 "My latch has been loose for nine years, Duro."
 
@@ -102,7 +102,7 @@ His hands stopped on the latch, for no longer than it took to breathe in, and th
 
 "Will he."
 
-"He will. So will I." He looked at her then, really looked. He used to look at her like that across the Anchor's taproom, deciding whether to come over. "Did you sew him up?"
+"He will. So will I." He turned from the door and settled his eyes on her and kept them there. He used to look at her like that across the Anchor's taproom, deciding whether to come over. "Did you sew him up?"
 
 "Six stitches. You'd never find them."
 
@@ -126,7 +126,7 @@ Every washer had a turning hook. It was an iron bar the length of her forearm wi
 
 *He fixed your latch because it was loose. He's a fixer. He fixed half your roof.*
 
-But he'd asked about the boy twice. He'd told her the captain wanted nobody saying anything daft, and he'd talked about the burning in the voice he used for promises he meant to break. And he'd oiled the latch. A man who came to kill you didn't usually spend a quarter of an hour on your hinges first. Unless he meant to come back. Unless he'd lain awake one whole winter listening to that latch squeal every time she went out to the privy, and remembered.
+But he'd asked about the boy twice. He'd told her the captain wanted nobody saying anything daft, and he'd talked about the burning in the voice he used for promises he meant to break. And he'd oiled the latch. A man who came to kill you didn't usually spend a quarter of an hour on your hinges first. Unless he meant to come back—unless he'd lain awake one whole winter listening to that latch squeal every time she went out to the privy, and remembered.
 
 The tide bell rang midnight. The candle by Pim's head burned down to a stub. Sometime after that she heard boots on the stairs, slow and heavy and trying to be light, favoring the left side.
 
@@ -134,7 +134,7 @@ She waited for the latch to squeal. It didn't.
 
 The door opened on a silence that room had never had. The candle flame leaned and steadied. A big shape stood in the doorway and let its eyes learn the dark. He'd taught her that himself, half drunk, in bed. *Never walk into a dark room, Mar. Let the room come to you.*
 
-He looked at the bed, and the bed was empty, and Mara came up off the floor and swung the hook at his knee.
+His head turned toward the bed, and the bed was empty, and Mara came up off the floor and swung the hook at his knee.
 
 She wasn't a fighter. She knew exactly one thing fighters didn't, which was where bodies came apart, and a knee was a hinge like any other. The hook took him on the outside of the joint. The leg folded the wrong way and Duro went down with a grunt that was more surprise than pain. The pain would arrive later, if he lived to collect it.
 
@@ -168,9 +168,9 @@ She did it the way the barleycorn had been done, under the arm between the fifth
 
 ---
 
-When the shaking stopped, Mara got up and lit the lamp. Her ankle was bleeding into her boot and the floor was a lake. Her mother's jar was in four pieces under the washstand, and of everything in the room, that was what made her want to sit down in the water and cry.
+When the shaking stopped, Mara got up and lit the lamp. Her ankle was bleeding into her boot, warm and then cold, and the floor was a lake that stank of lye and lamp oil and something coppery underneath. Her mother's jar was in four pieces under the washstand, and of everything in the room, that was what made her want to sit down in the water and cry.
 
-She didn't. Instead she gathered the pieces and put them on the bread table beside the black loaf and the white shirt, and set the kettle on the fire. She found her fine needle in the water by lamplight, threaded it, and sat on the stool to sew her own ankle first. Five stitches. Not her best work, but nobody was paying for it.
+She didn't. Instead she gathered the pieces and put them on the bread table beside the black loaf and the white shirt, and set the kettle on the fire. She found her fine needle in the water by lamplight, threaded it, and sat on the stool to sew her own ankle first. Five stitches. Her own skin fought the needle harder than any of her customers' ever had. Not her best work, but nobody was paying for it.
 
 Pim Asterly lay gray-faced and patient under his sheet. Duro lay in the water with his eyes open and his wrist bent the wrong way, and in the morning his lads would come looking for him, or the captain's would, or both.
 

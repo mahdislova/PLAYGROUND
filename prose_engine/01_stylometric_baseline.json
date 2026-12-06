@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-06T07:33:52",
+  "generated": "2026-12-06T13:42:36",
   "sources": [
     {
       "file": "Shadow's Edge - Brent Weeks.epub",
@@ -178,6 +178,16 @@
       "narrator_explains_subtext": 4,
       "not_x_but_y": 14
     },
+    "weak_intensifiers_per_1k": 4.39,
+    "redundant_modifiers_per_1k": 0.04,
+    "filter_constructions_per_1k": 0.38,
+    "felt_plus_emotion_per_1k": 0.04,
+    "of_chains_per_1k": 0.08,
+    "generic_verbs_per_1k": 4.24,
+    "weak_intensifiers_narration_per_1k": 3.71,
+    "weak_intensifiers_dialogue_per_1k": 6.09,
+    "weak_paragraph_endings_pct": 15.6,
+    "nonvisual_senses_count": 4,
     "top_50_verbs_narration": [
       [
         "said",
@@ -1224,7 +1234,17 @@
           "two_short_sentence_close": 0,
           "narrator_explains_subtext": 0,
           "not_x_but_y": 9
-        }
+        },
+        "weak_intensifiers_per_1k": 4.19,
+        "redundant_modifiers_per_1k": 0.03,
+        "filter_constructions_per_1k": 0.39,
+        "felt_plus_emotion_per_1k": 0.04,
+        "of_chains_per_1k": 0.06,
+        "generic_verbs_per_1k": 4.09,
+        "weak_intensifiers_narration_per_1k": 3.47,
+        "weak_intensifiers_dialogue_per_1k": 6.14,
+        "weak_paragraph_endings_pct": 15.0,
+        "nonvisual_senses_count": 4
       }
     },
     {
@@ -1392,7 +1412,17 @@
           "two_short_sentence_close": 0,
           "narrator_explains_subtext": 4,
           "not_x_but_y": 5
-        }
+        },
+        "weak_intensifiers_per_1k": 4.59,
+        "redundant_modifiers_per_1k": 0.05,
+        "filter_constructions_per_1k": 0.37,
+        "felt_plus_emotion_per_1k": 0.04,
+        "of_chains_per_1k": 0.1,
+        "generic_verbs_per_1k": 4.37,
+        "weak_intensifiers_narration_per_1k": 3.95,
+        "weak_intensifiers_dialogue_per_1k": 6.04,
+        "weak_paragraph_endings_pct": 16.18,
+        "nonvisual_senses_count": 4
       }
     }
   ],
@@ -1852,6 +1882,114 @@
       "p90": 0.0,
       "min": 0.0,
       "max": 7.83
+    },
+    "weak_intensifiers_narration_per_1k": {
+      "n": 136,
+      "mean": 3.81,
+      "median": 3.5,
+      "stdev": 1.88,
+      "p10": 1.63,
+      "p25": 2.61,
+      "p75": 4.9,
+      "p90": 6.31,
+      "min": 0.0,
+      "max": 10.67
+    },
+    "weak_intensifiers_dialogue_per_1k": {
+      "n": 136,
+      "mean": 5.47,
+      "median": 5.28,
+      "stdev": 3.91,
+      "p10": 0.0,
+      "p25": 2.63,
+      "p75": 7.97,
+      "p90": 11.03,
+      "min": 0.0,
+      "max": 16.47
+    },
+    "redundant_modifiers_per_1k": {
+      "n": 136,
+      "mean": 0.04,
+      "median": 0.0,
+      "stdev": 0.13,
+      "p10": 0.0,
+      "p25": 0.0,
+      "p75": 0.0,
+      "p90": 0.0,
+      "min": 0.0,
+      "max": 0.8
+    },
+    "filter_constructions_per_1k": {
+      "n": 136,
+      "mean": 0.37,
+      "median": 0.33,
+      "stdev": 0.4,
+      "p10": 0.0,
+      "p25": 0.0,
+      "p75": 0.63,
+      "p90": 0.87,
+      "min": 0.0,
+      "max": 1.7
+    },
+    "felt_plus_emotion_per_1k": {
+      "n": 136,
+      "mean": 0.04,
+      "median": 0.0,
+      "stdev": 0.14,
+      "p10": 0.0,
+      "p25": 0.0,
+      "p75": 0.0,
+      "p90": 0.0,
+      "min": 0.0,
+      "max": 1.02
+    },
+    "of_chains_per_1k": {
+      "n": 136,
+      "mean": 0.08,
+      "median": 0.0,
+      "stdev": 0.19,
+      "p10": 0.0,
+      "p25": 0.0,
+      "p75": 0.0,
+      "p90": 0.34,
+      "min": 0.0,
+      "max": 1.0
+    },
+    "generic_verbs_per_1k": {
+      "n": 136,
+      "mean": 4.2,
+      "median": 4.09,
+      "stdev": 1.79,
+      "p10": 2.27,
+      "p25": 2.96,
+      "p75": 5.3,
+      "p90": 6.49,
+      "min": 0.62,
+      "max": 10.5
+    },
+    "weak_paragraph_endings_pct": {
+      "n": 136,
+      "mean": 15.44,
+      "median": 15.35,
+      "stdev": 4.81,
+      "p10": 10.0,
+      "p25": 12.2,
+      "p75": 18.03,
+      "p90": 21.43,
+      "min": 3.77,
+      "max": 29.63
+    },
+    "nonvisual_senses_count": {
+      "n": 136,
+      "mean": 2.87,
+      "median": 3.0,
+      "stdev": 0.87,
+      "p10": 2,
+      "p25": 2,
+      "p75": 3,
+      "p90": 4,
+      "min": 1,
+      "max": 4
     }
   }
 }

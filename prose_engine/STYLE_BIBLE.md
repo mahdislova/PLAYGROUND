@@ -1,6 +1,6 @@
 # STYLE BIBLE — Night Angel Voice
 
-These are rules for drafting, rewriting and editing. **Read `CREATIVE_PARTNER.md` alongside them.** These rules describe the books' averages. Followed to the letter, they become a template of their own. The partner decides where to bend them.
+These are rules for drafting, rewriting and editing. **Read `CREATIVE_PARTNER.md` and `LINE_CRAFT.md` alongside them.** These rules describe the books' averages. Followed to the letter, they become a template of their own. The partner decides where to bend them.
 
 Each rule comes from `01_stylometric_baseline` (numbers), `02_craft_forensics` (mechanics) or `03_exemplar_bank` (models). Where a number is given, it is the measured baseline. **Targets are bands, not points.** One scene can sit at the edge of a band. A whole chapter should land inside.
 
@@ -191,5 +191,7 @@ breath he didn't know he was holding · something shifted · a beat (as a pause)
 7. Is every simile concrete and drawn from farm, household, animal, combat or body?
 8. Do the scene endings differ in type?
 9. Zero banned phrases? Device ledger within budget?
+
+**Before Pass 1, run the line-craft revision** (`LINE_CRAFT.md` §5): specificity and cut, then cadence and friction, then voice preservation. The audit also checks the measurable parts: redundant modifiers and felt+emotion (zero tolerance), distancing frames, intensifiers in narration, generic verbs, weak paragraph endings, and two non-visual senses per scene.
 
 **Pass 3: creative partner** (`CREATIVE_PARTNER.md` §5). Read once as a reader and mark where the rules show, where it's predictable, and where it doesn't make sense. Revise those places. The partner may overrule a metric when it can name a reason; say so in the delivery note.

@@ -41,7 +41,8 @@ from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
-from analyze_metrics import compute_metrics, device_stats, split_sentences, words  # noqa: E402
+from analyze_metrics import (LC_PATTERNS, QUOTE_RE, WEAK_END_WORDS, compute_metrics, device_stats,  # noqa: E402
+                             senses_present, split_sentences, words)
 import textio  # noqa: E402
 
 # metric key -> (label, weight, what to do when high, what to do when low)
@@ -112,6 +113,16 @@ SCORED = {
     "comeback_toppers_per_10k_words": ("Comeback toppers per 10k (short line echoed and flipped)", 3,
                                        "every reply is a comeback; answer the question, miss it, or wander instead",
                                        "fine"),
+    "weak_intensifiers_narration_per_1k": ("Weak intensifiers in narration per 1k (very/really/just/suddenly…)", 1,
+                                           "cut decorative intensifiers from narration; keep them in a character's mouth or idiom",
+                                           "fine"),
+    "weak_paragraph_endings_pct": ("% paragraphs ending on a weak word (it/of/them/-ly…)", 2,
+                                   "too many paragraphs trail off; land them on a stressed noun, verb or image unless the "
+                                   "trailing is deliberate (hesitation, dread)", "fine"),
+    "generic_verbs_per_1k": ("Generic verbs per 1k (walked/went/moved/looked/got)", 1,
+                             "too many category verbs; where the motion carries character, name the motion", "fine"),
+    "filter_constructions_per_1k": ("Filter constructions per 1k (watched as / it felt like / could see the…)", 1,
+                                    "put the reader inside the perception; cut the distancing frame", "fine"),
 }
 
 DIALOGUE_KEYS = {"dialogue_line_words.mean", "pct_dialogue_lines_le5_words", "pct_dialogue_lines_ge15_words",
@@ -128,7 +139,8 @@ DEVICE_LABELS = {
     "not_x_but_y": "'It wasn't X. It was Y.'",
 }
 
-LOW_IS_FINE = {"pct_dialogue_lines_le5_words", "short_volley_runs_per_10k_words", "comeback_toppers_per_10k_words",
+LOW_IS_FINE = {"weak_intensifiers_narration_per_1k", "weak_paragraph_endings_pct", "generic_verbs_per_1k",
+               "filter_constructions_per_1k", "pct_dialogue_lines_le5_words", "short_volley_runs_per_10k_words", "comeback_toppers_per_10k_words",
                "adverb_ly_per_1k_words", "filter_core_per_1k_words", "punctuation_per_1k_words.semicolon",
                "similes_per_1k_words", "exclamations_per_1k_words", "italic_spans_per_1k_words",
                "punctuation_per_1k_words.em_dash"}
@@ -202,6 +214,17 @@ def line_flags(text: str) -> list[str]:
                 flags.append(f"L{i}: banned phrase {label}: “…{line[max(0, m.start() - 30):m.end() + 30].strip()}…”")
         if FANCY_TAG.search(line):
             flags.append(f"L{i}: dialogue tag + -ly adverb (use 'said' and a beat): “{line.strip()[:90]}…”")
+    # line craft: every instance of the zero-tolerance patterns, with line numbers
+    lc_labels = {"redundant_modifiers": "redundant modifier", "felt_plus_emotion": "'felt + emotion' (show the symptom)",
+                 "filter_constructions": "distancing filter construction", "of_chains": "'of the X of the Y' clutter"}
+    for i, line in enumerate(lines, 1):
+        low = line.replace("’", "'")
+        for key, label in lc_labels.items():
+            for m in re.finditer(LC_PATTERNS[key], low, re.I):
+                flags.append(f"L{i}: {label}: “…{line[max(0, m.start() - 25):m.end() + 25].strip()}…”")
+        narr = QUOTE_RE.sub(" ", low)
+        for m in re.finditer(LC_PATTERNS["weak_intensifiers"], narr, re.I):
+            flags.append(f"L{i}: intensifier in narration '{m.group(0)}' — keep only if it's the POV's idiom")
     # sentence-level checks
     paras = [p for p in re.split(r"\n\s*\n", text) if p.strip()]
     sents = [s for p in paras for s in split_sentences(re.sub(r"\s+", " ", p))]
@@ -254,6 +277,23 @@ def audit(path: Path, baseline: dict) -> dict:
             continue
         k += 1
     dev = device_stats(paras, breaks)
+    # per-scene sensory friction (sections split on the same breaks)
+    scenes, start = [], 0
+    for b in breaks + [len(paras) - 1]:
+        if b >= start:
+            scenes.append(paras[start:b + 1])
+            start = b + 1
+    scene_senses = []
+    for n_scene, sc in enumerate(scenes, 1):
+        found = senses_present("\n\n".join(sc))
+        scene_senses.append({"scene": n_scene, "nonvisual_senses": found})
+    weak_ends = []
+    for para in paras:
+        ss = split_sentences(para)
+        if ss and words(ss[-1]):
+            last = words(ss[-1])[-1].lower()
+            if last in WEAK_END_WORDS or (last.endswith("ly") and len(last) > 4):
+                weak_ends.append(ss[-1][-60:])
     n_dlg_lines = m["dialogue_line_words"].get("n", 0) if m.get("dialogue_line_words") else 0
     bands = baseline["chapter_bands"]
     rows, total_w, total = [], 0, 0.0
@@ -276,6 +316,11 @@ def audit(path: Path, baseline: dict) -> dict:
         total_w += weight
     metric_score = round(total / total_w, 1) if total_w else 0.0
     flags = line_flags(text)
+    for sc in scene_senses:
+        if len(sc["nonvisual_senses"]) < 2:
+            got = ", ".join(f"{k}: {'/'.join(v[:3])}" for k, v in sc["nonvisual_senses"].items()) or "none"
+            flags.append(f"Scene {sc['scene']}: fewer than two non-visual senses ({got}) — anchor it in sound, smell, "
+                         "touch/temperature or taste (every source chapter has 2+). Lexicon is rough: confirm by reading.")
     corpus_dev = baseline["corpus"].get("devices_per_10k_words", {})
     ledger = []
     for dk, rate in dev["devices_per_10k_words"].items():
@@ -288,13 +333,15 @@ def audit(path: Path, baseline: dict) -> dict:
         if over:
             flags.append(f"Device overuse: {DEVICE_LABELS[dk]} ×{cnt} ({rate}/10k vs books {corpus_dev.get(dk, 0)}/10k) "
                          "— the move has become a template; keep the best one, rewrite the rest differently")
-    banned_hits = sum(1 for f in flags if "banned phrase" in f or "-ly adverb" in f or "Device overuse" in f)
+    banned_hits = sum(1 for f in flags if "banned phrase" in f or "-ly adverb" in f or "Device overuse" in f
+                      or "redundant modifier" in f or "'felt + emotion'" in f)
     per_k = 1000.0 * banned_hits / max(1, m["words"])
     cleanliness = round(max(0.0, 100.0 - 25.0 * per_k), 1)  # 4 hits per 1k words = 0
     overall = round(0.75 * metric_score + 0.25 * cleanliness, 1)
     return {"file": str(path), "words": m["words"], "score": overall, "metric_score": metric_score,
             "phrase_cleanliness": cleanliness, "banned_hits": banned_hits, "metrics": rows,
             "filter_core_per_500_words": m["filter_core_per_500_words"], "flags": flags, "device_ledger": ledger,
+            "scene_senses": scene_senses, "weak_paragraph_endings": weak_ends,
             "short_sample": m["words"] < 800}
 
 
@@ -326,6 +373,14 @@ def print_report(r: dict) -> None:
         for d in used:
             mark = "! " if d["over_budget"] else "  "
             print(f"  {mark}{DEVICE_LABELS[d['device']]}: {d['count']} · {d['per_10k']} · {d['books_per_10k']}")
+    print("\nSENSES BY SCENE (non-visual words found):")
+    for sc in r["scene_senses"]:
+        got = "; ".join(f"{k}: {', '.join(v[:4])}" for k, v in sc["nonvisual_senses"].items()) or "none"
+        print(f"  scene {sc['scene']}: {got}")
+    if r["weak_paragraph_endings"]:
+        print(f"\nPARAGRAPHS ENDING ON A WEAK WORD ({len(r['weak_paragraph_endings'])}) — fine if the trailing is meant:")
+        for e in r["weak_paragraph_endings"][:12]:
+            print(f"  …{e}")
     print(f"\nCore filter words per 500 words: {r['filter_core_per_500_words']} (baseline 1.81; cap 2.5)")
     if r["flags"]:
         print(f"\nLINE FLAGS ({len(r['flags'])}):")

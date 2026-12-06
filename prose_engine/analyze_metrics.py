@@ -235,6 +235,63 @@ def device_stats(paragraphs: list[str], section_breaks: list[int] | None = None)
             "device_counts": counts}
 
 
+# ---- line craft (specificity, distance, modifiers, endings, senses) ----
+LC_PATTERNS = {
+    "weak_intensifiers": r"\b(?:very|really|just|slightly|suddenly|quite|somewhat|rather|totally|utterly|truly|extremely|incredibly)\b",
+    "redundant_modifiers": r"\b(?:whisper(?:ed|s)? (?:quietly|softly)|shout(?:ed|s)? loudly|yell(?:ed|s)? loudly|clench(?:ed|es)? (?:tightly|hard)|"
+                           r"nod(?:ded|s)? (?:his|her|their) head|shrug(?:ged|s)? (?:his|her|their) shoulders|blink(?:ed|s)? (?:his|her|their) eyes|"
+                           r"ran quickly|crept quietly|smiled happily|completely (?:destroyed|finished|empty|silent)|totally (?:destroyed|empty)|"
+                           r"absolutely (?:certain|sure|essential)|end result|free gift|past history|return(?:ed)? back|rose up|fell down|"
+                           r"sank down|lifted up|added (?:in|on) (?:addition|extra))\b",
+    "filter_constructions": r"\b(?:watched as|noticed that|realized that|realised that|it felt like|felt as if|felt as though|"
+                            r"could see (?:that|the)|could hear (?:the|that)|could feel (?:the|that|his|her)|seemed to be|"
+                            r"found (?:himself|herself|themselves) \w+ing)\b",
+    "felt_plus_emotion": r"\bfelt (?:so |very |a little |a bit )?(?:anxious|nervous|sad|happy|angry|scared|afraid|frightened|worried|"
+                         r"guilty|ashamed|lonely|excited|relieved|confused|overwhelmed|uneasy|calm|hopeful|hopeless)\b",
+    "of_chains": r"\bof (?:the|a|an|his|her|their) \w+ of (?:the|a|an|his|her|their)\b",
+    "generic_verbs": r"\b(?:walked|went|moved|looked|got)\b",
+}
+WEAK_END_WORDS = set("it of to up there then in on at for with by from him her them me us you that this the a an and but or as "
+                     "out off down over".split())
+SENSE_LEX = {
+    "sound": set("""creak creaked creaking ring rang ringing hiss hissed thud thudded clatter clattered scream screamed whisper whispered
+bell bells crack cracked snap snapped silence silent quiet loud gurgle squeal squealed rattle rattled groan groaned grunt grunted
+thump bang banged echo echoed tick ticked roar roared shout shouted hum hummed drip dripped splash splashed crunch crunched scrape
+scraped footsteps knock knocked rustle rustled wheeze wheezed""".split()),
+    "smell": set("""smell smelled smelt stink stank stench reek reeked scent garlic smoke smoky perfume rot rotten rotting sour musk urine
+sewage brimstone lye tallow vinegar""".split()),
+    "touch_temperature": set("""cold warm hot wet damp rough smooth slick sticky heavy weight ice icy numb grip gripped chill chilled
+cool soft slimy greasy gritty itch itched sting stung ache ached squeezed clammy scalding sodden""".split()),
+    "taste": set("taste tasted tongue bitter salty sweet coppery bile".split()),
+}
+
+
+def senses_present(text: str) -> dict:
+    ws = {w.lower() for w in words(text)}
+    return {k: sorted(ws & lex) for k, lex in SENSE_LEX.items() if ws & lex}
+
+
+def line_craft_stats(paragraphs: list[str]) -> dict:
+    n_words = sum(len(words(p)) for p in paragraphs) or 1
+    nar = " ".join(QUOTE_RE.sub(" ", p) for p in paragraphs)
+    dlg = " ".join(" ".join(QUOTE_RE.findall(p)) for p in paragraphs)
+    n_nar, n_dlg = max(1, len(words(nar))), max(1, len(words(dlg)))
+    out = {}
+    for k, pat in LC_PATTERNS.items():
+        out[f"{k}_per_1k"] = per_k(len(re.findall(pat, norm("\n\n".join(paragraphs)), re.I)), n_words)
+    out["weak_intensifiers_narration_per_1k"] = per_k(len(re.findall(LC_PATTERNS["weak_intensifiers"], norm(nar), re.I)), n_nar)
+    out["weak_intensifiers_dialogue_per_1k"] = per_k(len(re.findall(LC_PATTERNS["weak_intensifiers"], norm(dlg), re.I)), n_dlg)
+    ends = []
+    for para in paragraphs:
+        ss = split_sentences(para)
+        if ss and words(ss[-1]):
+            last = words(ss[-1])[-1].lower()
+            ends.append(last in WEAK_END_WORDS or (last.endswith("ly") and len(last) > 4))
+    out["weak_paragraph_endings_pct"] = pct(sum(ends), len(ends))
+    out["nonvisual_senses_count"] = len(senses_present("\n\n".join(paragraphs)))
+    return out
+
+
 # --------------------------------------------------------------------------
 # Core metric computation (shared with audit_draft.py)
 # --------------------------------------------------------------------------
@@ -387,6 +444,7 @@ def compute_metrics(paragraphs: list[str], detail: bool = True) -> dict:
     }
     m.update(dialogue_line_stats(paragraphs))
     m.update(device_stats(paragraphs))
+    m.update(line_craft_stats(paragraphs))
     if detail:
         verbs = Counter()
         sens = Counter()
@@ -426,7 +484,10 @@ def chapter_bands(chapters: list[tuple[str, list[str]]]) -> dict:
             "dialogue_tag_distribution_pct.untagged", "italic_spans_per_1k_words", "mean_adjacent_length_delta",
             "dialogue_line_words.mean", "dialogue_line_words.median", "pct_dialogue_lines_le5_words",
             "pct_dialogue_lines_ge15_words", "dialogue_lines_question_pct", "short_volley_runs_per_10k_words",
-            "comeback_toppers_per_10k_words"] + [f"devices_per_10k_words.{k}" for k in DEVICES]
+            "comeback_toppers_per_10k_words"] + [f"devices_per_10k_words.{k}" for k in DEVICES] + [
+                "weak_intensifiers_narration_per_1k", "weak_intensifiers_dialogue_per_1k", "redundant_modifiers_per_1k",
+                "filter_constructions_per_1k", "felt_plus_emotion_per_1k", "of_chains_per_1k", "generic_verbs_per_1k",
+                "weak_paragraph_endings_pct", "nonvisual_senses_count"]
     vals = {k: [] for k in keys}
     for _, paras in chapters:
         if sum(len(words(p)) for p in paras) < 800:
@@ -547,6 +608,16 @@ def md_report(report: dict) -> str:
     a("|---|---|")
     for k, v in c["devices_per_10k_words"].items():
         a(f"| {k} | {v} |")
+    a("\n## 7. Line craft (specificity, distance, modifiers, endings, senses)\n")
+    a("| Measure | Whole corpus |")
+    a("|---|---|")
+    for k in ["weak_intensifiers_narration_per_1k", "weak_intensifiers_dialogue_per_1k", "redundant_modifiers_per_1k",
+              "filter_constructions_per_1k", "felt_plus_emotion_per_1k", "of_chains_per_1k", "generic_verbs_per_1k",
+              "weak_paragraph_endings_pct"]:
+        a(f"| {k} | {c[k]} |")
+    a("\nWeak intensifiers = very/really/just/slightly/suddenly/quite/somewhat/rather/totally/utterly/truly/extremely/incredibly. "
+      "Weak paragraph ending = last word is a function word (it, of, to, up, there, them…) or an -ly adverb. "
+      "Every source chapter uses at least two non-visual senses (sound, smell, touch/temperature, taste).")
     a("\n## Method notes\n")
     a("- Text comes from the EPUB spine (chapters, prologue, epilogue only; front matter, maps, teaser excluded). "
       "`<em>` is kept as `*italics*`.")

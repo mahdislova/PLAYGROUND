@@ -14,7 +14,7 @@ This engine is measured from *The Way of Shadows* and *Shadow's Edge* (Brent Wee
 | `REGISTER_RETROSPECTIVE.md` | A second register for memory passages, built from a reference passage the user supplied: ring structure, concrete-before-abstract, cumulative cascades, a connective spine, owned interpretation, and landing on the heaviest word. It has its own audit checks (`--register retrospective`) and an original demonstration. |
 | `register_retrospective.py` | The structural checks for that register, used by `audit_draft.py`. |
 | `CREATIVE_PARTNER.md` | The inner writer: voice cards, a variation ledger, a device budget and a sense check, so following the rules doesn't become a template of its own. |
-| `SYSTEM_PROMPT.md` | A paste-anywhere master prompt (about 3,800 tokens) with the creative-partner protocol, original demonstration passages and a self-critique checklist. |
+| `SYSTEM_PROMPT.md` | A paste-anywhere master prompt (about 4,000 tokens) with the creative-partner protocol, original demonstration passages and a self-critique checklist. |
 | `SKILL.md` | A Claude Code Skill, mirrored at `.claude/skills/my-prose-engine/SKILL.md`. |
 | `audit_draft.py` | Linter. Scores a draft from 0 to 100 against the baseline, including dialogue shape (spoken-line length, clipped volleys, comeback toppers), and keeps a device ledger that flags signature moves used as a template. |
 | `textio.py` | Shared loader for EPUB, TXT and MD. |

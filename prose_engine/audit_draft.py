@@ -1,0 +1,287 @@
+#!/usr/bin/env python3
+"""Score a draft against the Night Angel stylometric baseline.
+
+Usage:
+    python3 prose_engine/audit_draft.py DRAFT.md [DRAFT2.txt ...]
+            [--baseline prose_engine/01_stylometric_baseline.json]
+            [--json] [--min-score 70]
+
+What it does
+  1. Measures the draft with the same code that built the baseline
+     (analyze_metrics.compute_metrics), so numbers are comparable.
+  2. Scores each metric against the baseline's chapter-level band (p10–p90
+     across 140 chapters). Inside the band = 100. Outside, the score falls
+     linearly and reaches 0 one band-width beyond the edge.
+  3. Combines the scores with weights into a stylometry score, then blends it
+     75/25 with a phrase-cleanliness score (banned AI-isms and "-ly" dialogue
+     tags per 1,000 words; 4+ per 1k scores 0) into the 0–100 match score.
+  4. Lists line-level flags: banned AI-isms, "It wasn't X. It was Y." overuse,
+     monotone stretches (5+ sentences of similar length), repeated sentence
+     openers, 40+ word sentences, fancy dialogue tags with -ly adverbs.
+
+Exit status is 1 when any file scores below --min-score (default 0 = never),
+so the script can gate a pipeline.
+
+Drafts under ~800 words give noisy numbers; the report says so.
+"""
+from __future__ import annotations
+
+import argparse
+import json
+import re
+import statistics as st
+import sys
+from pathlib import Path
+
+HERE = Path(__file__).resolve().parent
+sys.path.insert(0, str(HERE))
+from analyze_metrics import compute_metrics, split_sentences, words  # noqa: E402
+import textio  # noqa: E402
+
+# metric key -> (label, weight, what to do when high, what to do when low)
+SCORED = {
+    "burstiness_cv": ("Sentence-length burstiness (CV)", 3,
+                      "rhythm is erratic; check for run-ons next to fragments everywhere",
+                      "sentences too uniform; mix 2–5 word punches with 18–25 word cumulative lines"),
+    "sentence_length.mean": ("Mean sentence length", 3,
+                             "sentences too long; split, cut subordinate clauses, end on a short line",
+                             "too choppy; let narration breathe with an occasional 20+ word sentence"),
+    "pct_fragments_1_5": ("% sentences of 1–5 words", 2,
+                          "too many fragments; keep them for impact and spoken volleys",
+                          "not enough short punches; add terse reaction lines and one-line verdicts"),
+    "pct_long_30_plus": ("% sentences of 30+ words", 1,
+                         "too many long sentences; keep 30+ for overload chains and exposition",
+                         "no long sentences at all; allow one polysyndetic 'and… and…' line per scene of chaos"),
+    "mean_adjacent_length_delta": ("Mean jump between adjacent sentences", 2,
+                                   "length swings are extreme", "neighbouring sentences are the same length; vary them"),
+    "adverb_ly_per_1k_words": ("-ly adverbs per 1k", 2,
+                               "cut -ly adverbs, especially on dialogue tags; use a stronger verb or a beat",
+                               "fine — fewer adverbs than baseline is rarely a problem"),
+    "filter_core_per_1k_words": ("Core filter words per 1k (felt/saw/heard/noticed/wondered/seemed/realized)", 2,
+                                 "too many filter words; render the thing perceived directly",
+                                 "fine — but don't contort sentences to avoid 'saw'"),
+    "dialogue_word_pct": ("Dialogue share of words (%)", 1,
+                          "dialogue-heavy; check the scene isn't talking heads — add blocking and objects",
+                          "almost no dialogue; fine for action/exposition, otherwise let people talk"),
+    "pct_one_sentence_paragraphs": ("% one-sentence paragraphs", 2,
+                                    "over-lineated; merge reaction lines back into their paragraphs",
+                                    "paragraphs too blocky; give turns and verdicts their own line"),
+    "paragraph_words.mean": ("Mean paragraph length (words)", 2,
+                             "paragraphs too long; break at each shift of attention",
+                             "paragraphs too thin; let exposition and action build in 3–5 sentence blocks"),
+    "punctuation_per_1k_words.em_dash": ("Em-dashes per 1k", 1,
+                                         "em-dash overuse (an AI tell); convert most to commas or full stops",
+                                         "few interruptions; fine, but em-dashes are the house interruption mark"),
+    "punctuation_per_1k_words.semicolon": ("Semicolons per 1k", 1,
+                                           "too many semicolons; use a full stop or an em-dash", "fine"),
+    "conjunction_openers_total_pct": ("% sentences opening And/But/So/Then", 1,
+                                      "conjunction openers becoming a tic", "add an occasional 'But' or 'Then' turn"),
+    "sttr_1000": ("Vocabulary variety (STTR)", 1,
+                  "vocabulary is ornate; prefer plain, concrete words", "vocabulary repetitive; vary nouns and verbs"),
+    "contractions_per_1k_dialogue_words": ("Contractions per 1k dialogue words", 1,
+                                           "fine", "dialogue too formal; contract it, roughen it"),
+    "similes_per_1k_words": ("Similes per 1k", 1,
+                             "simile overload; keep one concrete, homely comparison per beat",
+                             "fine — similes are optional"),
+    "exclamations_per_1k_words": ("Exclamation marks per 1k", 1,
+                                  "too many exclamations; flatten narration", "fine"),
+    "dialogue_tag_distribution_pct.said_asked": ("% dialogue paras tagged said/asked", 1,
+                                                 "over-tagged; drop tags where the speaker is obvious",
+                                                 "using fancy tags or beats for everything; 'said' is the default"),
+    "italic_spans_per_1k_words": ("Italic spans per 1k", 1,
+                                  "too many italics; keep for retorts, refrains, panic", "fine"),
+}
+
+LOW_IS_FINE = {"adverb_ly_per_1k_words", "filter_core_per_1k_words", "punctuation_per_1k_words.semicolon",
+               "similes_per_1k_words", "exclamations_per_1k_words", "italic_spans_per_1k_words",
+               "punctuation_per_1k_words.em_dash"}
+HIGH_IS_FINE = {"contractions_per_1k_dialogue_words"}
+
+BANNED = [
+    (r"breath (?:he|she|they|I) (?:didn't|did not) know", "the 'breath they didn't know they were holding' cliché"),
+    (r"\bsomething shifted\b", "'something shifted'"),
+    (r"\b(?:a|one) beat\b(?! (?:cop|up|him|her))", "'a beat' as a pause"),
+    (r"\bsymphon(?:y|ies)\b", "'symphony'"),
+    (r"\btapestry of\b", "'tapestry of' (figurative)"),
+    (r"\ba (?:mix|mixture) of\b", "'a mix of [emotions]'"),
+    (r"\borbs?\b", "'orbs' for eyes"),
+    (r"\bdelv(?:e|ed|es|ing)\b", "'delve'"),
+    (r"\bresonat(?:e|ed|es|ing)\b", "'resonate'"),
+    (r"\bnavigat(?:e|ed|es|ing)\b(?! (?:the|a) (?:river|channel|ship|boat))", "'navigate' (figurative)"),
+    (r"\btestament to\b", "'a testament to'"),
+    (r"\bpalpable\b", "'palpable'"),
+    (r"\bvisceral\b", "'visceral'"),
+    (r"\bthe weight of (?:it all|everything|his|her|their|the world|what|unspoken)", "'the weight of [abstraction]'"),
+    (r"\bjaw (?:tighten(?:ed|ing)|clench(?:ed|ing)|set)\b", "'jaw tightened/clenched'"),
+    (r"\bin that moment\b", "'in that moment'"),
+    (r"\b(?:barely|only) above a whisper\b", "'barely above a whisper'"),
+    (r"\bsent (?:a )?shivers? down\b", "'sent shivers down'"),
+    (r"\b(?:unspoken|silent) (?:understanding|promise|question)\b", "'unspoken understanding/promise'"),
+    (r"\b(?:a|the) (?:dance|ballet) of\b", "'a dance of'"),
+    (r"\bintricate\b", "'intricate'"),
+    (r"\bkaleidoscope\b", "'kaleidoscope'"),
+    (r"\bethereal\b", "'ethereal'"),
+    (r"\bnestled\b", "'nestled'"),
+    (r"\b(?:heart|chest) (?:swelled|tightened)\b", "'heart swelled / chest tightened'"),
+    (r"\bprocess(?:ed|ing)? (?:it|this|that|what|the|his|her)\b", "therapy verb 'process'"),
+    (r"\bfelt seen\b|\bholding space\b|\bboundaries\b|\bvalidat(?:e|ed|ion)\b|\btrauma\b", "therapy vocabulary"),
+    (r"\bminutes? (?:that )?felt like hours\b|\bstretched (?:into|like) an eternity\b", "time-stretch cliché"),
+    (r"\bloud (?:in|against) the silence\b|\bdeafening silence\b|\bsilence (?:hung|stretched)\b", "silence cliché"),
+    (r"\b(?:if|as) (?:only )?to (?:say|prove)\b", "'as if to say'"),
+]
+
+FANCY_TAG = re.compile(r"[”\"],? (?:he|she|they|I|[A-Z][a-z]+) (?:said|asked|replied|whispered|murmured|added) "
+                       r"\w+ly\b|\b(?:said|asked|replied|whispered|murmured) \w+ly[,.]")
+
+
+def get(m: dict, key: str):
+    v = m
+    for part in key.split("."):
+        v = v.get(part, 0) if isinstance(v, dict) else 0
+    return v
+
+
+def score_metric(value: float, band: dict, key: str) -> tuple[float, str]:
+    lo, hi = band["p10"], band["p90"]
+    width = max(hi - lo, 1e-9)
+    if lo <= value <= hi:
+        return 100.0, "in band"
+    if value < lo:
+        if key in LOW_IS_FINE:
+            return 100.0, "below band (fine)"
+        return max(0.0, 100.0 * (1 - (lo - value) / width)), "LOW"
+    if key in HIGH_IS_FINE:
+        return 100.0, "above band (fine)"
+    return max(0.0, 100.0 * (1 - (value - hi) / width)), "HIGH"
+
+
+def line_flags(text: str) -> list[str]:
+    flags = []
+    lines = text.splitlines()
+    for i, line in enumerate(lines, 1):
+        low = line.replace("’", "'")
+        for pat, label in BANNED:
+            for m in re.finditer(pat, low, re.I):
+                flags.append(f"L{i}: banned phrase {label}: “…{line[max(0, m.start() - 30):m.end() + 30].strip()}…”")
+        if FANCY_TAG.search(line):
+            flags.append(f"L{i}: dialogue tag + -ly adverb (use 'said' and a beat): “{line.strip()[:90]}…”")
+    # sentence-level checks
+    paras = [p for p in re.split(r"\n\s*\n", text) if p.strip()]
+    sents = [s for p in paras for s in split_sentences(re.sub(r"\s+", " ", p))]
+    lens = [len(words(s)) for s in sents]
+    not_x = sum(1 for a, b in zip(sents, sents[1:])
+                if re.match(r"(It|This|That|He|She|They)(?: was|'s|’s) not\b|(It|This|That) (?:wasn't|isn't|wasn’t|isn’t)\b", a)
+                and re.match(r"(It|This|That|He|She|They)(?: was|'s|’s| is)\b", b))
+    n_words = sum(lens) or 1
+    if not_x:
+        flags.append(f"'It wasn't X. It was Y.' used {not_x}× (baseline ≈4.5 per 100k words, about one per 20k; "
+                     "allowed once, at a chapter's peak recognition — never as a paragraph tic)")
+    i = 0
+    while i < len(lens) - 4:
+        window = lens[i:i + 5]
+        if max(window) - min(window) <= 4 and st.mean(window) > 6:
+            flags.append(f"Monotone stretch at sentence {i + 1}: lengths {window} — break with a fragment or a long line")
+            i += 5
+        else:
+            i += 1
+    for j, s in enumerate(sents):
+        if lens[j] >= 40:
+            flags.append(f"40+ word sentence ({lens[j]}w) at sentence {j + 1}: “{s[:70]}…” — fine only as an overload chain")
+    run, prev = 1, None
+    for j, s in enumerate(sents):
+        w = words(s)
+        first = w[0] if w else ""
+        run = run + 1 if first == prev else 1
+        if run == 3:
+            flags.append(f"Three sentences in a row open with “{first}” (sentence {j - 1}) — vary the openers")
+        prev = first
+    return flags
+
+
+def audit(path: Path, baseline: dict) -> dict:
+    chapters = textio.load(path)
+    paras = [p for _, ps in chapters for p in ps]
+    text = path.read_text(encoding="utf-8", errors="replace") if path.suffix.lower() != ".epub" else "\n\n".join(paras)
+    m = compute_metrics(paras, detail=False)
+    bands = baseline["chapter_bands"]
+    rows, total_w, total = [], 0, 0.0
+    for key, (label, weight, hi_fix, lo_fix) in SCORED.items():
+        band = bands.get(key)
+        if not band:
+            continue
+        val = get(m, key)
+        if key.startswith("dialogue_tag_distribution") and m["dialogue_paragraph_pct"] == 0:
+            continue
+        if key == "sttr_1000" and m["words"] < 1000:
+            continue  # TTR is length-dependent; not comparable below one 1,000-word window
+        sc, status = score_metric(val, band, key)
+        fix = hi_fix if status == "HIGH" else lo_fix if status == "LOW" else ""
+        rows.append({"metric": key, "label": label, "value": val, "p10": band["p10"], "median": band["median"],
+                     "p90": band["p90"], "score": round(sc, 1), "status": status, "fix": fix, "weight": weight})
+        total += sc * weight
+        total_w += weight
+    metric_score = round(total / total_w, 1) if total_w else 0.0
+    flags = line_flags(text)
+    banned_hits = sum(1 for f in flags if "banned phrase" in f or "-ly adverb" in f)
+    per_k = 1000.0 * banned_hits / max(1, m["words"])
+    cleanliness = round(max(0.0, 100.0 - 25.0 * per_k), 1)  # 4 hits per 1k words = 0
+    overall = round(0.75 * metric_score + 0.25 * cleanliness, 1)
+    return {"file": str(path), "words": m["words"], "score": overall, "metric_score": metric_score,
+            "phrase_cleanliness": cleanliness, "banned_hits": banned_hits, "metrics": rows,
+            "filter_core_per_500_words": m["filter_core_per_500_words"], "flags": flags,
+            "short_sample": m["words"] < 800}
+
+
+def grade(score: float) -> str:
+    return ("A — reads as the baseline voice" if score >= 90 else "B — close; fix the flagged metrics" if score >= 80
+            else "C — recognisable but drifting" if score >= 65 else "D — off-voice; revise against STYLE_BIBLE.md")
+
+
+def print_report(r: dict) -> None:
+    print(f"\n=== {r['file']} — {r['words']:,} words ===")
+    if r["short_sample"]:
+        print("(under 800 words: treat the numbers as rough)")
+    print(f"MATCH SCORE: {r['score']}/100  ->  {grade(r['score'])}")
+    print(f"  (stylometry {r['metric_score']} × 0.75  +  phrase cleanliness {r['phrase_cleanliness']} × 0.25; "
+          f"{r['banned_hits']} banned-phrase/tag hits)\n")
+    print(f"{'metric':<58}{'draft':>9}{'band p10–p90':>18}{'score':>7}")
+    for row in sorted(r["metrics"], key=lambda x: x["score"]):
+        band = f"{row['p10']}–{row['p90']}"
+        mark = "  " if row["score"] >= 100 else "! "
+        print(f"{mark}{row['label'][:56]:<56}{row['value']:>9}{band:>18}{row['score']:>7.0f}")
+    fixes = [row for row in r["metrics"] if row["fix"]]
+    if fixes:
+        print("\nFIXES (worst first):")
+        for row in sorted(fixes, key=lambda x: x["score"]):
+            print(f"  - {row['label']}: {row['fix']}")
+    print(f"\nCore filter words per 500 words: {r['filter_core_per_500_words']} (baseline 1.81; cap 2.5)")
+    if r["flags"]:
+        print(f"\nLINE FLAGS ({len(r['flags'])}):")
+        for f in r["flags"][:60]:
+            print(f"  - {f}")
+        if len(r["flags"]) > 60:
+            print(f"  … {len(r['flags']) - 60} more (use --json for all)")
+    else:
+        print("\nLINE FLAGS: none")
+
+
+def main() -> None:
+    ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    ap.add_argument("drafts", nargs="+")
+    ap.add_argument("--baseline", default=str(HERE / "01_stylometric_baseline.json"))
+    ap.add_argument("--json", action="store_true", help="print machine-readable JSON instead of the report")
+    ap.add_argument("--min-score", type=float, default=0.0, help="exit 1 if any draft scores below this")
+    args = ap.parse_args()
+    baseline = json.loads(Path(args.baseline).read_text())
+    results = [audit(Path(d), baseline) for d in args.drafts]
+    if args.json:
+        print(json.dumps(results, indent=2, ensure_ascii=False))
+    else:
+        for r in results:
+            print_report(r)
+    if any(r["score"] < args.min_score for r in results):
+        sys.exit(1)
+
+
+if __name__ == "__main__":
+    main()

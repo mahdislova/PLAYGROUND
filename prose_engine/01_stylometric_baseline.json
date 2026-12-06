@@ -1,0 +1,1566 @@
+{
+  "generated": "2026-12-06T01:35:28",
+  "sources": [
+    {
+      "file": "Shadow's Edge - Brent Weeks.epub",
+      "title": "Shadow's Edge",
+      "chapters": 73,
+      "words": 163669
+    },
+    {
+      "file": "The Way of Shadows - Brent Weeks.epub",
+      "title": "The Way of Shadows",
+      "chapters": 67,
+      "words": 168057
+    }
+  ],
+  "corpus": {
+    "words": 331726,
+    "sentences": 32448,
+    "paragraphs": 9670,
+    "sentence_length": {
+      "n": 32448,
+      "mean": 10.22,
+      "median": 8.0,
+      "stdev": 7.47,
+      "p10": 3,
+      "p25": 5,
+      "p75": 14,
+      "p90": 20,
+      "min": 1,
+      "max": 78
+    },
+    "narration_sentence_length": {
+      "n": 25744,
+      "mean": 11.0,
+      "median": 9.0,
+      "stdev": 7.72,
+      "p10": 3,
+      "p25": 5,
+      "p75": 15,
+      "p90": 21,
+      "min": 1,
+      "max": 78
+    },
+    "burstiness_cv": 0.73,
+    "mean_adjacent_length_delta": 6.9,
+    "pct_fragments_1_5": 30.71,
+    "pct_long_30_plus": 2.32,
+    "sentence_length_buckets_pct": {
+      "1-5": 30.71,
+      "6-10": 30.9,
+      "11-15": 18.74,
+      "16-20": 10.19,
+      "21-29": 7.14,
+      "30-39": 1.81,
+      "40+": 0.51
+    },
+    "paragraph_words": {
+      "n": 9670,
+      "mean": 34.3,
+      "median": 26.0,
+      "stdev": 30.99,
+      "p10": 5,
+      "p25": 11,
+      "p75": 49,
+      "p90": 75,
+      "min": 1,
+      "max": 298
+    },
+    "paragraph_sentences_buckets_pct": {
+      "1 sentence": 22.09,
+      "2-3 sentences": 41.75,
+      "4-6 sentences": 26.26,
+      "7+ sentences": 9.91
+    },
+    "pct_one_sentence_paragraphs": 22.09,
+    "punctuation_per_1k_words": {
+      "em_dash": 3.94,
+      "semicolon": 0.52,
+      "colon": 0.64,
+      "parenthetical": 0.03
+    },
+    "italic_spans_per_1k_words": 2.21,
+    "italic_thought_paragraphs_pct": 1.79,
+    "ellipses_per_1k_words": 0.92,
+    "exclamations_per_1k_words": 2.02,
+    "similes_per_1k_words": 1.59,
+    "narration_questions_per_1k_words": 1.68,
+    "conjunction_openers_pct_of_sentences": {
+      "And": 1.24,
+      "But": 2.27,
+      "So": 0.89,
+      "Or": 0.24,
+      "Yet": 0.02,
+      "Then": 1.01
+    },
+    "conjunction_openers_total_pct": 5.67,
+    "pronoun_openers_pct": 21.91,
+    "ttr_raw": 0.0424,
+    "sttr_1000": 0.4316,
+    "adverb_ly_per_1k_words": 10.01,
+    "filter_words_per_1k_words": 11.43,
+    "filter_core_per_1k_words": 3.62,
+    "filter_core_per_500_words": 1.81,
+    "filter_word_counts_per_1k": {
+      "felt": 0.97,
+      "feel": 0.48,
+      "feels": 0.02,
+      "feeling": 0.19,
+      "saw": 1.12,
+      "see": 1.45,
+      "sees": 0.02,
+      "heard": 0.54,
+      "hear": 0.26,
+      "hears": 0.0,
+      "noticed": 0.13,
+      "notice": 0.11,
+      "wondered": 0.14,
+      "wonder": 0.08,
+      "seemed": 0.52,
+      "seem": 0.1,
+      "seems": 0.05,
+      "realized": 0.2,
+      "realize": 0.04,
+      "realised": 0.0,
+      "watched": 0.2,
+      "knew": 1.29,
+      "thought": 1.28,
+      "decided": 0.13,
+      "smelled": 0.05,
+      "looked": 2.03
+    },
+    "filter_words_in_narration_per_1k_narr_words": 13.16,
+    "dialogue_word_pct": 28.67,
+    "dialogue_paragraph_pct": 57.16,
+    "dialogue_tag_distribution_pct": {
+      "said_asked": 45.68,
+      "other_speech_verb": 6.71,
+      "action_beat": 18.74,
+      "untagged": 28.86
+    },
+    "contractions_per_1k_dialogue_words": 60.38,
+    "contractions_per_1k_narration_words": 26.64,
+    "top_50_verbs_narration": [
+      [
+        "said",
+        2185
+      ],
+      [
+        "looked",
+        665
+      ],
+      [
+        "asked",
+        577
+      ],
+      [
+        "knew",
+        360
+      ],
+      [
+        "made",
+        328
+      ],
+      [
+        "saw",
+        324
+      ],
+      [
+        "thought",
+        317
+      ],
+      [
+        "felt",
+        306
+      ],
+      [
+        "turned",
+        275
+      ],
+      [
+        "came",
+        207
+      ],
+      [
+        "left",
+        204
+      ],
+      [
+        "stood",
+        202
+      ],
+      [
+        "pulled",
+        198
+      ],
+      [
+        "took",
+        192
+      ],
+      [
+        "tried",
+        179
+      ],
+      [
+        "wanted",
+        178
+      ],
+      [
+        "let",
+        169
+      ],
+      [
+        "seemed",
+        169
+      ],
+      [
+        "went",
+        167
+      ],
+      [
+        "held",
+        161
+      ],
+      [
+        "put",
+        150
+      ],
+      [
+        "told",
+        146
+      ],
+      [
+        "grabbed",
+        145
+      ],
+      [
+        "stopped",
+        143
+      ],
+      [
+        "smiled",
+        142
+      ],
+      [
+        "cut",
+        137
+      ],
+      [
+        "killed",
+        134
+      ],
+      [
+        "got",
+        133
+      ],
+      [
+        "heard",
+        131
+      ],
+      [
+        "walked",
+        129
+      ],
+      [
+        "found",
+        124
+      ],
+      [
+        "started",
+        122
+      ],
+      [
+        "stepped",
+        118
+      ],
+      [
+        "opened",
+        111
+      ],
+      [
+        "shook",
+        108
+      ],
+      [
+        "dropped",
+        107
+      ],
+      [
+        "ground",
+        106
+      ],
+      [
+        "moved",
+        105
+      ],
+      [
+        "fell",
+        103
+      ],
+      [
+        "sat",
+        99
+      ],
+      [
+        "lost",
+        98
+      ],
+      [
+        "caught",
+        97
+      ],
+      [
+        "laughed",
+        97
+      ],
+      [
+        "set",
+        95
+      ],
+      [
+        "hit",
+        94
+      ],
+      [
+        "meant",
+        92
+      ],
+      [
+        "drew",
+        92
+      ],
+      [
+        "kept",
+        90
+      ],
+      [
+        "passed",
+        89
+      ],
+      [
+        "stared",
+        87
+      ]
+    ],
+    "top_50_sensory_adjectives": [
+      [
+        "black",
+        223
+      ],
+      [
+        "dead",
+        175
+      ],
+      [
+        "red",
+        108
+      ],
+      [
+        "white",
+        93
+      ],
+      [
+        "dark",
+        82
+      ],
+      [
+        "blue",
+        73
+      ],
+      [
+        "cold",
+        70
+      ],
+      [
+        "thick",
+        64
+      ],
+      [
+        "hot",
+        59
+      ],
+      [
+        "low",
+        52
+      ],
+      [
+        "thin",
+        49
+      ],
+      [
+        "invisible",
+        49
+      ],
+      [
+        "gray",
+        46
+      ],
+      [
+        "broken",
+        43
+      ],
+      [
+        "dying",
+        42
+      ],
+      [
+        "green",
+        41
+      ],
+      [
+        "heavy",
+        38
+      ],
+      [
+        "warm",
+        34
+      ],
+      [
+        "sick",
+        34
+      ],
+      [
+        "burning",
+        33
+      ],
+      [
+        "bloody",
+        30
+      ],
+      [
+        "brown",
+        29
+      ],
+      [
+        "silver",
+        29
+      ],
+      [
+        "silent",
+        28
+      ],
+      [
+        "tired",
+        27
+      ],
+      [
+        "sharp",
+        25
+      ],
+      [
+        "pale",
+        24
+      ],
+      [
+        "glowing",
+        24
+      ],
+      [
+        "golden",
+        24
+      ],
+      [
+        "bright",
+        20
+      ],
+      [
+        "dirty",
+        20
+      ],
+      [
+        "visible",
+        20
+      ],
+      [
+        "cool",
+        19
+      ],
+      [
+        "wet",
+        19
+      ],
+      [
+        "frozen",
+        19
+      ],
+      [
+        "quiet",
+        18
+      ],
+      [
+        "torn",
+        17
+      ],
+      [
+        "soft",
+        16
+      ],
+      [
+        "bitter",
+        15
+      ],
+      [
+        "blind",
+        14
+      ],
+      [
+        "blond",
+        14
+      ],
+      [
+        "exhausted",
+        14
+      ],
+      [
+        "yellow",
+        13
+      ],
+      [
+        "foul",
+        13
+      ],
+      [
+        "raw",
+        12
+      ],
+      [
+        "ringing",
+        11
+      ],
+      [
+        "ragged",
+        10
+      ],
+      [
+        "sweet",
+        10
+      ],
+      [
+        "metallic",
+        10
+      ],
+      [
+        "rank",
+        10
+      ]
+    ],
+    "sensory_domain_share_pct": {
+      "sight": 45.28,
+      "touch": 24.33,
+      "body_pain": 20.14,
+      "sound": 6.23,
+      "smell_taste": 4.02
+    },
+    "top_40_content_words": [
+      [
+        "kylar",
+        2325
+      ],
+      [
+        "said",
+        2185
+      ],
+      [
+        "logan",
+        806
+      ],
+      [
+        "looked",
+        665
+      ],
+      [
+        "man",
+        642
+      ],
+      [
+        "eyes",
+        634
+      ],
+      [
+        "durzo",
+        578
+      ],
+      [
+        "asked",
+        577
+      ],
+      [
+        "face",
+        499
+      ],
+      [
+        "time",
+        439
+      ],
+      [
+        "azoth",
+        432
+      ],
+      [
+        "blint",
+        428
+      ],
+      [
+        "vi",
+        402
+      ],
+      [
+        "men",
+        396
+      ],
+      [
+        "hand",
+        393
+      ],
+      [
+        "elene",
+        371
+      ],
+      [
+        "knew",
+        360
+      ],
+      [
+        "jarl",
+        350
+      ],
+      [
+        "away",
+        340
+      ],
+      [
+        "made",
+        328
+      ],
+      [
+        "saw",
+        324
+      ],
+      [
+        "thought",
+        317
+      ],
+      [
+        "something",
+        312
+      ],
+      [
+        "never",
+        311
+      ],
+      [
+        "felt",
+        306
+      ],
+      [
+        "sword",
+        304
+      ],
+      [
+        "solon",
+        294
+      ],
+      [
+        "momma",
+        293
+      ],
+      [
+        "see",
+        290
+      ],
+      [
+        "door",
+        277
+      ],
+      [
+        "head",
+        276
+      ],
+      [
+        "turned",
+        275
+      ],
+      [
+        "way",
+        272
+      ],
+      [
+        "first",
+        260
+      ],
+      [
+        "every",
+        259
+      ],
+      [
+        "hands",
+        255
+      ],
+      [
+        "around",
+        255
+      ],
+      [
+        "master",
+        254
+      ],
+      [
+        "k",
+        253
+      ],
+      [
+        "long",
+        252
+      ]
+    ],
+    "top_25_sentence_openers": [
+      [
+        "He",
+        2823
+      ],
+      [
+        "The",
+        2505
+      ],
+      [
+        "I",
+        1410
+      ],
+      [
+        "It",
+        1390
+      ],
+      [
+        "Kylar",
+        1111
+      ],
+      [
+        "She",
+        1028
+      ],
+      [
+        "You",
+        750
+      ],
+      [
+        "But",
+        736
+      ],
+      [
+        "If",
+        535
+      ],
+      [
+        "They",
+        458
+      ],
+      [
+        "What",
+        442
+      ],
+      [
+        "And",
+        401
+      ],
+      [
+        "Logan",
+        381
+      ],
+      [
+        "I'm",
+        363
+      ],
+      [
+        "He'd",
+        362
+      ],
+      [
+        "A",
+        361
+      ],
+      [
+        "His",
+        354
+      ],
+      [
+        "There",
+        342
+      ],
+      [
+        "Then",
+        328
+      ],
+      [
+        "No",
+        291
+      ],
+      [
+        "So",
+        290
+      ],
+      [
+        "That",
+        283
+      ],
+      [
+        "In",
+        276
+      ],
+      [
+        "Durzo",
+        234
+      ],
+      [
+        "It's",
+        224
+      ]
+    ],
+    "top_30_ly_adverbs": [
+      [
+        "really",
+        185
+      ],
+      [
+        "barely",
+        133
+      ],
+      [
+        "probably",
+        128
+      ],
+      [
+        "suddenly",
+        109
+      ],
+      [
+        "slowly",
+        101
+      ],
+      [
+        "finally",
+        95
+      ],
+      [
+        "quickly",
+        82
+      ],
+      [
+        "exactly",
+        70
+      ],
+      [
+        "actually",
+        59
+      ],
+      [
+        "immediately",
+        52
+      ],
+      [
+        "nearly",
+        50
+      ],
+      [
+        "obviously",
+        50
+      ],
+      [
+        "quietly",
+        49
+      ],
+      [
+        "surely",
+        48
+      ],
+      [
+        "usually",
+        47
+      ],
+      [
+        "instantly",
+        43
+      ],
+      [
+        "simply",
+        42
+      ],
+      [
+        "totally",
+        38
+      ],
+      [
+        "directly",
+        38
+      ],
+      [
+        "easily",
+        36
+      ],
+      [
+        "abruptly",
+        36
+      ],
+      [
+        "merely",
+        30
+      ],
+      [
+        "apparently",
+        29
+      ],
+      [
+        "gently",
+        28
+      ],
+      [
+        "completely",
+        27
+      ],
+      [
+        "especially",
+        27
+      ],
+      [
+        "perfectly",
+        24
+      ],
+      [
+        "silently",
+        23
+      ],
+      [
+        "certainly",
+        23
+      ],
+      [
+        "absolutely",
+        22
+      ]
+    ],
+    "speech_verbs_used": [
+      [
+        "said",
+        2185
+      ],
+      [
+        "asked",
+        577
+      ],
+      [
+        "told",
+        146
+      ],
+      [
+        "say",
+        101
+      ],
+      [
+        "laughed",
+        97
+      ],
+      [
+        "began",
+        74
+      ],
+      [
+        "called",
+        66
+      ],
+      [
+        "shouted",
+        54
+      ],
+      [
+        "screamed",
+        40
+      ],
+      [
+        "ask",
+        37
+      ],
+      [
+        "finished",
+        33
+      ],
+      [
+        "whispered",
+        33
+      ],
+      [
+        "cried",
+        32
+      ],
+      [
+        "breathed",
+        32
+      ],
+      [
+        "continued",
+        31
+      ],
+      [
+        "roared",
+        27
+      ],
+      [
+        "snapped",
+        26
+      ],
+      [
+        "demanded",
+        26
+      ],
+      [
+        "sighed",
+        23
+      ],
+      [
+        "answered",
+        21
+      ]
+    ]
+  },
+  "per_book": [
+    {
+      "title": "Shadow's Edge",
+      "metrics": {
+        "words": 163669,
+        "sentences": 15900,
+        "paragraphs": 4739,
+        "sentence_length": {
+          "n": 15900,
+          "mean": 10.29,
+          "median": 8.0,
+          "stdev": 7.47,
+          "p10": 3,
+          "p25": 5,
+          "p75": 14,
+          "p90": 20,
+          "min": 1,
+          "max": 77
+        },
+        "narration_sentence_length": {
+          "n": 12599,
+          "mean": 11.1,
+          "median": 9,
+          "stdev": 7.74,
+          "p10": 3,
+          "p25": 5,
+          "p75": 15,
+          "p90": 21,
+          "min": 1,
+          "max": 77
+        },
+        "burstiness_cv": 0.726,
+        "mean_adjacent_length_delta": 6.95,
+        "pct_fragments_1_5": 30.03,
+        "pct_long_30_plus": 2.28,
+        "sentence_length_buckets_pct": {
+          "1-5": 30.03,
+          "6-10": 30.92,
+          "11-15": 19.23,
+          "16-20": 10.17,
+          "21-29": 7.36,
+          "30-39": 1.75,
+          "40+": 0.53
+        },
+        "paragraph_words": {
+          "n": 4739,
+          "mean": 34.54,
+          "median": 25,
+          "stdev": 31.08,
+          "p10": 5,
+          "p25": 11,
+          "p75": 50,
+          "p90": 78,
+          "min": 1,
+          "max": 258
+        },
+        "paragraph_sentences_buckets_pct": {
+          "1 sentence": 21.88,
+          "2-3 sentences": 41.87,
+          "4-6 sentences": 26.29,
+          "7+ sentences": 9.96
+        },
+        "pct_one_sentence_paragraphs": 21.88,
+        "punctuation_per_1k_words": {
+          "em_dash": 4.33,
+          "semicolon": 0.49,
+          "colon": 0.69,
+          "parenthetical": 0.02
+        },
+        "italic_spans_per_1k_words": 1.63,
+        "italic_thought_paragraphs_pct": 1.75,
+        "ellipses_per_1k_words": 1.04,
+        "exclamations_per_1k_words": 1.7,
+        "similes_per_1k_words": 1.49,
+        "narration_questions_per_1k_words": 1.93,
+        "conjunction_openers_pct_of_sentences": {
+          "And": 1.08,
+          "But": 2.04,
+          "So": 0.89,
+          "Or": 0.23,
+          "Yet": 0.01,
+          "Then": 0.99
+        },
+        "conjunction_openers_total_pct": 5.25,
+        "pronoun_openers_pct": 22.4,
+        "ttr_raw": 0.0634,
+        "sttr_1000": 0.4341,
+        "adverb_ly_per_1k_words": 9.66,
+        "filter_words_per_1k_words": 11.6,
+        "filter_core_per_1k_words": 3.52,
+        "filter_core_per_500_words": 1.76,
+        "filter_word_counts_per_1k": {
+          "felt": 0.89,
+          "feel": 0.57,
+          "feels": 0.02,
+          "feeling": 0.19,
+          "saw": 1.17,
+          "see": 1.49,
+          "sees": 0.01,
+          "heard": 0.53,
+          "hear": 0.26,
+          "hears": 0.0,
+          "noticed": 0.07,
+          "notice": 0.12,
+          "wondered": 0.11,
+          "wonder": 0.07,
+          "seemed": 0.53,
+          "seem": 0.12,
+          "seems": 0.07,
+          "realized": 0.23,
+          "realize": 0.03,
+          "realised": 0.0,
+          "watched": 0.21,
+          "knew": 1.27,
+          "thought": 1.46,
+          "decided": 0.1,
+          "smelled": 0.06,
+          "looked": 2.01
+        },
+        "filter_words_in_narration_per_1k_narr_words": 13.22,
+        "dialogue_word_pct": 26.66,
+        "dialogue_paragraph_pct": 56.45,
+        "dialogue_tag_distribution_pct": {
+          "said_asked": 51.55,
+          "other_speech_verb": 6.69,
+          "action_beat": 16.19,
+          "untagged": 25.57
+        },
+        "contractions_per_1k_dialogue_words": 57.72,
+        "contractions_per_1k_narration_words": 27.23
+      }
+    },
+    {
+      "title": "The Way of Shadows",
+      "metrics": {
+        "words": 168057,
+        "sentences": 16548,
+        "paragraphs": 4931,
+        "sentence_length": {
+          "n": 16548,
+          "mean": 10.16,
+          "median": 8.0,
+          "stdev": 7.46,
+          "p10": 3,
+          "p25": 5,
+          "p75": 14,
+          "p90": 20,
+          "min": 1,
+          "max": 78
+        },
+        "narration_sentence_length": {
+          "n": 13145,
+          "mean": 10.91,
+          "median": 9,
+          "stdev": 7.69,
+          "p10": 3,
+          "p25": 5,
+          "p75": 15,
+          "p90": 21,
+          "min": 1,
+          "max": 78
+        },
+        "burstiness_cv": 0.735,
+        "mean_adjacent_length_delta": 6.85,
+        "pct_fragments_1_5": 31.36,
+        "pct_long_30_plus": 2.36,
+        "sentence_length_buckets_pct": {
+          "1-5": 31.36,
+          "6-10": 30.89,
+          "11-15": 18.26,
+          "16-20": 10.2,
+          "21-29": 6.93,
+          "30-39": 1.87,
+          "40+": 0.49
+        },
+        "paragraph_words": {
+          "n": 4931,
+          "mean": 34.08,
+          "median": 26,
+          "stdev": 30.9,
+          "p10": 5,
+          "p25": 11,
+          "p75": 48,
+          "p90": 73,
+          "min": 1,
+          "max": 298
+        },
+        "paragraph_sentences_buckets_pct": {
+          "1 sentence": 22.29,
+          "2-3 sentences": 41.63,
+          "4-6 sentences": 26.22,
+          "7+ sentences": 9.86
+        },
+        "pct_one_sentence_paragraphs": 22.29,
+        "punctuation_per_1k_words": {
+          "em_dash": 3.55,
+          "semicolon": 0.55,
+          "colon": 0.58,
+          "parenthetical": 0.03
+        },
+        "italic_spans_per_1k_words": 2.77,
+        "italic_thought_paragraphs_pct": 1.83,
+        "ellipses_per_1k_words": 0.8,
+        "exclamations_per_1k_words": 2.33,
+        "similes_per_1k_words": 1.7,
+        "narration_questions_per_1k_words": 1.43,
+        "conjunction_openers_pct_of_sentences": {
+          "And": 1.39,
+          "But": 2.48,
+          "So": 0.89,
+          "Or": 0.25,
+          "Yet": 0.02,
+          "Then": 1.03
+        },
+        "conjunction_openers_total_pct": 6.07,
+        "pronoun_openers_pct": 21.44,
+        "ttr_raw": 0.0598,
+        "sttr_1000": 0.4294,
+        "adverb_ly_per_1k_words": 10.35,
+        "filter_words_per_1k_words": 11.28,
+        "filter_core_per_1k_words": 3.72,
+        "filter_core_per_500_words": 1.86,
+        "filter_word_counts_per_1k": {
+          "felt": 1.04,
+          "feel": 0.39,
+          "feels": 0.02,
+          "feeling": 0.19,
+          "saw": 1.08,
+          "see": 1.41,
+          "sees": 0.03,
+          "heard": 0.56,
+          "hear": 0.26,
+          "hears": 0.0,
+          "noticed": 0.18,
+          "notice": 0.11,
+          "wondered": 0.17,
+          "wonder": 0.1,
+          "seemed": 0.51,
+          "seem": 0.08,
+          "seems": 0.04,
+          "realized": 0.18,
+          "realize": 0.05,
+          "realised": 0.0,
+          "watched": 0.2,
+          "knew": 1.31,
+          "thought": 1.11,
+          "decided": 0.16,
+          "smelled": 0.04,
+          "looked": 2.06
+        },
+        "filter_words_in_narration_per_1k_narr_words": 13.11,
+        "dialogue_word_pct": 30.63,
+        "dialogue_paragraph_pct": 57.84,
+        "dialogue_tag_distribution_pct": {
+          "said_asked": 40.18,
+          "other_speech_verb": 6.73,
+          "action_beat": 21.14,
+          "untagged": 31.94
+        },
+        "contractions_per_1k_dialogue_words": 62.64,
+        "contractions_per_1k_narration_words": 26.04
+      }
+    }
+  ],
+  "chapter_bands": {
+    "sentence_length.mean": {
+      "n": 136,
+      "mean": 10.39,
+      "median": 10.28,
+      "stdev": 1.2,
+      "p10": 8.91,
+      "p25": 9.54,
+      "p75": 11.16,
+      "p90": 12.08,
+      "min": 8.04,
+      "max": 13.62
+    },
+    "sentence_length.stdev": {
+      "n": 136,
+      "mean": 7.41,
+      "median": 7.33,
+      "stdev": 0.86,
+      "p10": 6.39,
+      "p25": 6.88,
+      "p75": 7.96,
+      "p90": 8.3,
+      "min": 5.18,
+      "max": 11.55
+    },
+    "burstiness_cv": {
+      "n": 136,
+      "mean": 0.72,
+      "median": 0.71,
+      "stdev": 0.07,
+      "p10": 0.633,
+      "p25": 0.677,
+      "p75": 0.762,
+      "p90": 0.795,
+      "min": 0.58,
+      "max": 0.915
+    },
+    "pct_fragments_1_5": {
+      "n": 136,
+      "mean": 29.9,
+      "median": 30.31,
+      "stdev": 6.68,
+      "p10": 20.62,
+      "p25": 25.0,
+      "p75": 34.43,
+      "p90": 38.38,
+      "min": 14.12,
+      "max": 45.24
+    },
+    "pct_long_30_plus": {
+      "n": 136,
+      "mean": 2.43,
+      "median": 2.22,
+      "stdev": 1.3,
+      "p10": 0.88,
+      "p25": 1.57,
+      "p75": 3.31,
+      "p90": 3.88,
+      "min": 0.0,
+      "max": 7.38
+    },
+    "adverb_ly_per_1k_words": {
+      "n": 136,
+      "mean": 10.11,
+      "median": 10.0,
+      "stdev": 2.66,
+      "p10": 7.07,
+      "p25": 8.1,
+      "p75": 11.84,
+      "p90": 13.69,
+      "min": 4.55,
+      "max": 19.11
+    },
+    "filter_core_per_1k_words": {
+      "n": 136,
+      "mean": 3.52,
+      "median": 3.51,
+      "stdev": 1.61,
+      "p10": 1.59,
+      "p25": 2.33,
+      "p75": 4.47,
+      "p90": 5.7,
+      "min": 0.56,
+      "max": 8.71
+    },
+    "filter_words_per_1k_words": {
+      "n": 136,
+      "mean": 11.34,
+      "median": 11.28,
+      "stdev": 2.82,
+      "p10": 7.76,
+      "p25": 9.45,
+      "p75": 13.01,
+      "p90": 15.04,
+      "min": 5.12,
+      "max": 19.93
+    },
+    "dialogue_word_pct": {
+      "n": 136,
+      "mean": 28.19,
+      "median": 26.18,
+      "stdev": 16.47,
+      "p10": 8.55,
+      "p25": 14.48,
+      "p75": 40.88,
+      "p90": 53.22,
+      "min": 0.92,
+      "max": 78.34
+    },
+    "pct_one_sentence_paragraphs": {
+      "n": 136,
+      "mean": 20.66,
+      "median": 20.16,
+      "stdev": 7.52,
+      "p10": 11.76,
+      "p25": 15.91,
+      "p75": 25.41,
+      "p90": 31.03,
+      "min": 0.0,
+      "max": 45.0
+    },
+    "paragraph_words.mean": {
+      "n": 136,
+      "mean": 36.12,
+      "median": 34.97,
+      "stdev": 8.03,
+      "p10": 26.83,
+      "p25": 30.37,
+      "p75": 40.79,
+      "p90": 47.05,
+      "min": 20.96,
+      "max": 60.52
+    },
+    "punctuation_per_1k_words.em_dash": {
+      "n": 136,
+      "mean": 3.94,
+      "median": 3.67,
+      "stdev": 1.91,
+      "p10": 1.79,
+      "p25": 2.73,
+      "p75": 5.12,
+      "p90": 6.4,
+      "min": 0.0,
+      "max": 10.04
+    },
+    "punctuation_per_1k_words.semicolon": {
+      "n": 136,
+      "mean": 0.54,
+      "median": 0.45,
+      "stdev": 0.63,
+      "p10": 0.0,
+      "p25": 0.0,
+      "p75": 0.74,
+      "p90": 1.34,
+      "min": 0.0,
+      "max": 3.11
+    },
+    "conjunction_openers_total_pct": {
+      "n": 136,
+      "mean": 5.67,
+      "median": 5.8,
+      "stdev": 1.84,
+      "p10": 3.34,
+      "p25": 4.44,
+      "p75": 6.67,
+      "p90": 8.13,
+      "min": 0.0,
+      "max": 10.96
+    },
+    "sttr_1000": {
+      "n": 136,
+      "mean": 0.43,
+      "median": 0.43,
+      "stdev": 0.02,
+      "p10": 0.4075,
+      "p25": 0.4183,
+      "p75": 0.4465,
+      "p90": 0.457,
+      "min": 0.38,
+      "max": 0.499
+    },
+    "contractions_per_1k_dialogue_words": {
+      "n": 136,
+      "mean": 61.25,
+      "median": 62.09,
+      "stdev": 18.15,
+      "p10": 40.28,
+      "p25": 53.23,
+      "p75": 70.42,
+      "p90": 83.08,
+      "min": 0.0,
+      "max": 105.63
+    },
+    "similes_per_1k_words": {
+      "n": 136,
+      "mean": 1.57,
+      "median": 1.5,
+      "stdev": 1.03,
+      "p10": 0.36,
+      "p25": 0.82,
+      "p75": 2.17,
+      "p90": 2.69,
+      "min": 0.0,
+      "max": 4.72
+    },
+    "exclamations_per_1k_words": {
+      "n": 136,
+      "mean": 1.94,
+      "median": 1.57,
+      "stdev": 1.8,
+      "p10": 0.0,
+      "p25": 0.59,
+      "p75": 2.78,
+      "p90": 4.06,
+      "min": 0.0,
+      "max": 10.97
+    },
+    "dialogue_tag_distribution_pct.said_asked": {
+      "n": 136,
+      "mean": 47.27,
+      "median": 46.67,
+      "stdev": 15.48,
+      "p10": 30.77,
+      "p25": 36.84,
+      "p75": 54.29,
+      "p90": 70.0,
+      "min": 0.0,
+      "max": 92.0
+    },
+    "dialogue_tag_distribution_pct.action_beat": {
+      "n": 136,
+      "mean": 18.92,
+      "median": 18.66,
+      "stdev": 9.16,
+      "p10": 7.41,
+      "p25": 14.29,
+      "p75": 23.08,
+      "p90": 31.25,
+      "min": 0.0,
+      "max": 50.0
+    },
+    "dialogue_tag_distribution_pct.untagged": {
+      "n": 136,
+      "mean": 25.67,
+      "median": 26.44,
+      "stdev": 13.14,
+      "p10": 6.67,
+      "p25": 16.67,
+      "p75": 35.62,
+      "p90": 40.48,
+      "min": 0.0,
+      "max": 68.42
+    },
+    "italic_spans_per_1k_words": {
+      "n": 136,
+      "mean": 2.07,
+      "median": 1.8,
+      "stdev": 1.65,
+      "p10": 0.0,
+      "p25": 1.01,
+      "p75": 2.88,
+      "p90": 4.29,
+      "min": 0.0,
+      "max": 9.36
+    },
+    "mean_adjacent_length_delta": {
+      "n": 136,
+      "mean": 6.99,
+      "median": 6.91,
+      "stdev": 0.8,
+      "p10": 5.99,
+      "p25": 6.4,
+      "p75": 7.43,
+      "p90": 8.17,
+      "min": 5.53,
+      "max": 9.5
+    }
+  }
+}

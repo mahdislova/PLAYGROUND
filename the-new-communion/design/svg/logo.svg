@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 600 600" width="600" height="600">
+  <!-- Red Lamp Books imprint mark: a gas lantern inside an iron ring, lettered on the rim. -->
+  <defs>
+    <path id="topArc" d="M 110 300 A 190 190 0 0 1 490 300"/>
+    <path id="botArc" d="M 92 300 A 208 208 0 0 0 508 300"/>
+    <radialGradient id="glow" cx="50%" cy="52%" r="40%">
+      <stop offset="0" stop-color="#e0a148" stop-opacity="0.9"/>
+      <stop offset="0.45" stop-color="#a8322a" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#a8322a" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <circle cx="300" cy="300" r="262" fill="none" stroke="#8a5a2b" stroke-width="10"/>
+  <circle cx="300" cy="300" r="244" fill="none" stroke="#8a5a2b" stroke-width="3"/>
+  <circle cx="300" cy="300" r="150" fill="none" stroke="#8a5a2b" stroke-width="3"/>
+  <text font-family="Cinzel" font-weight="700" font-size="50" fill="#8a5a2b" letter-spacing="10">
+    <textPath xlink:href="#topArc" startOffset="50%" text-anchor="middle">RED LAMP</textPath>
+  </text>
+  <text font-family="Cinzel" font-weight="700" font-size="40" fill="#8a5a2b" letter-spacing="14">
+    <textPath xlink:href="#botArc" startOffset="50%" text-anchor="middle" dominant-baseline="hanging">BOOKS</textPath>
+  </text>
+  <!-- rim studs -->
+  <g fill="#8a5a2b"><circle cx="92" cy="300" r="7"/><circle cx="508" cy="300" r="7"/></g>
+  <!-- glow -->
+  <circle cx="300" cy="312" r="140" fill="url(#glow)"/>
+  <!-- lantern -->
+  <g stroke="#2b2118" stroke-width="6" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M300 168 L 300 196" fill="none"/>
+    <circle cx="300" cy="160" r="10" fill="none"/>
+    <path d="M262 214 L 338 214 L 318 196 L 282 196 Z" fill="#2b2118"/>
+    <path d="M268 222 L 332 222 L 340 362 L 260 362 Z" fill="#a8322a" fill-opacity="0.92"/>
+    <path d="M300 222 L 300 362" fill="none" stroke-width="4"/>
+    <path d="M250 362 L 350 362 L 338 384 L 262 384 Z" fill="#2b2118"/>
+    <path d="M282 384 L 318 384 L 310 412 L 290 412 Z" fill="#2b2118"/>
+  </g>
+  <path d="M300 258 C 316 280, 322 296, 316 314 C 311 330, 289 330, 284 314 C 278 296, 284 280, 300 258 Z" fill="#f2c46b"/>
+  <path d="M300 284 C 306 294, 309 302, 306 312 C 303 320, 297 320, 294 312 C 291 302, 294 294, 300 284 Z" fill="#fff3d0"/>
+</svg>
